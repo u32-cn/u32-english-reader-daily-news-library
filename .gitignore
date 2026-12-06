@@ -1,0 +1,8 @@
+docs/
+*.log
+.DS_Store
+Thumbs.db
+__pycache__/
+.vtxf-ai-work/
+.workbuddy/
+.playwright-cli/
