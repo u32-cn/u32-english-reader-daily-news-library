@@ -1,0 +1,80 @@
+{
+  "title": "Dec 5 · Tianwen-2 Touches a Tiny Asteroid",
+  "pronunciation": {
+    "tianwen": "tien-wun",
+    "tianwen-2": "tien-wun two"
+  },
+  "sentences": [
+    {
+      "en": "On December 5, a Chinese spacecraft touched a small asteroid.",
+      "zh": "12 月 5 日，一艘中国探测器接触了一颗小行星。",
+      "words": {
+        "spacecraft": { "zh": "航天器；探测器", "pos": "n.", "ipa": "/ˈspeɪskræft/" },
+        "asteroid": { "zh": "小行星", "pos": "n.", "ipa": "/ˈæstərɔɪd/" }
+      },
+      "explanation": "来源：国家航天局（央视新闻），2026-12-05。\n\n**背景**：天问二号 2026 年 7 月与小行星 2016 HO3 交会，在轨探测半年后实施首次采样。"
+    },
+    {
+      "en": "Its name is Tianwen-2, and the asteroid is called 2016 HO3.",
+      "zh": "它叫天问二号，这颗小行星编号 2016 HO3。",
+      "words": {
+        "tianwen-2": { "zh": "天问二号（中国小行星探测任务）", "pos": "n." }
+      }
+    },
+    {
+      "en": "The spacecraft came down to about 30 metres above the rock.",
+      "zh": "探测器下降到距岩石约 30 米的低空。",
+      "words": {
+        "metres": { "zh": "米（长度单位）", "pos": "n.", "ipa": "/ˈmiːtərz/" },
+        "rock": { "zh": "岩石（这里指小行星表面）", "pos": "n.", "ipa": "/rɑːk/" }
+      }
+    },
+    {
+      "en": "Then it moved down slowly and touched the surface.",
+      "zh": "然后它缓慢下降，接触到了表面。",
+      "words": {
+        "surface": { "zh": "表面", "pos": "n.", "ipa": "/ˈsɜːrfɪs/" }
+      }
+    },
+    {
+      "en": "It picked up dust and small stones from the asteroid.",
+      "zh": "它从这颗小行星上采集了尘埃和小石块。",
+      "words": {
+        "picked up": { "zh": "采集；拾起", "pos": "v.", "ipa": "/pɪkt ʌp/" },
+        "dust": { "zh": "尘埃；尘土", "pos": "n.", "ipa": "/dʌst/" }
+      }
+    },
+    {
+      "en": "This is one of the smallest asteroids people have ever sampled.",
+      "zh": "这是人类采样过的最小小行星之一。",
+      "words": {
+        "sampled": { "zh": "采样（sample 的过去分词）", "pos": "v.", "ipa": "/ˈsæmpld/" }
+      }
+    },
+    {
+      "en": "The asteroid turns very fast, so the job was hard.",
+      "zh": "这颗小行星自转很快，所以任务难度很大。",
+      "words": {
+        "turns": { "zh": "自转；旋转", "pos": "v.", "ipa": "/tɜːrnz/" }
+      }
+    },
+    {
+      "en": "In April 2027, the spacecraft will bring the samples back to Earth.",
+      "zh": "2027 年 4 月，探测器将把样品带回地球。",
+      "words": {
+        "samples": { "zh": "样品", "pos": "n.", "ipa": "/ˈsæmplz/" }
+      }
+    },
+    {
+      "en": "Scientists want to study this dust.",
+      "zh": "科学家想研究这些尘埃。"
+    },
+    {
+      "en": "It may tell us how our solar system began.",
+      "zh": "它也许能告诉我们太阳系最初是怎么形成的。",
+      "words": {
+        "solar system": { "zh": "太阳系", "pos": "n.", "ipa": "/ˈsoʊlər ˈsɪstəm/" }
+      }
+    }
+  ]
+}

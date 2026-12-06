@@ -1,0 +1,34 @@
+# U32每日英语新闻库
+
+面向 U32 英语阅读器的每日推送资料库。真实新闻改写为 B1 水平的简短英文，每篇 8–12 句、90–150 词。
+
+## 接入
+
+索引文件（library v2）：
+
+```
+https://u32-english-reader-daily-news-library.u32.cn/library.json
+```
+
+本地调试：
+
+```bash
+cd docs && python -m http.server 8000
+# 阅读器添加 http://localhost:8000/library.json
+```
+
+## 结构
+
+- 系列 = 年份：`library/2026/index.json`
+- 书 = 月份：`library/2026/12/index.json`
+- 文章 = 当天每一条：`library/2026/12/2026-12-05-01-tianwen2-asteroid.json`
+
+文章格式为 en-reader/v1：`title` + `sentences[]`，每句含 `en`（必填）、`zh`、`words`、`explanation`。
+
+## 写稿规范
+
+见 `spec/news-guide.md`，生成提示词见 `spec/prompt.txt`。要点：只留五要素、一句一事实、单句 ≤14 词、数字与专名不改、首句 explanation 写来源。
+
+## 难度
+
+统一 B1。索引里的 `level` 字段固定 `B1`。

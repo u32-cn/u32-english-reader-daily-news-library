@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>U32每日英语新闻库</title>
+<style>
+  :root { --ink:#111; --sub:#5b6470; --line:#e5e7eb; --accent:#1a73e8; --bg:#fff; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+         font:16px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif; }
+  .wrap { max-width: 820px; margin: 0 auto; padding: 64px 24px 96px; }
+  h1 { font-size: 30px; margin: 0 0 8px; letter-spacing: -.01em; }
+  .lead { color: var(--sub); margin: 0 0 32px; }
+  .meta { display:flex; gap:20px; flex-wrap:wrap; margin: 0 0 40px; padding: 18px 20px;
+          border:1px solid var(--line); border-radius:10px; font-size:14px; color:var(--sub); }
+  .meta b { color: var(--ink); font-weight:600; }
+  h2 { font-size: 15px; text-transform: uppercase; letter-spacing: .08em;
+       color: var(--sub); font-weight: 600; margin: 40px 0 12px; }
+  code { background:#f6f7f9; border:1px solid var(--line); border-radius:5px;
+         padding:2px 6px; font-size:13px; word-break:break-all; }
+  ol { list-style:none; margin:0; padding:0; }
+  li { display:flex; gap:12px; padding:12px 0; border-bottom:1px solid var(--line); align-items:baseline; }
+  li .d { color:var(--sub); font-size:13px; min-width:64px; font-variant-numeric: tabular-nums; }
+  li .l { margin-left:auto; font-size:12px; color:var(--sub); border:1px solid var(--line);
+          border-radius:4px; padding:1px 6px; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .empty { color: var(--sub); font-size:14px; }
+  footer { margin-top:56px; padding-top:20px; border-top:1px solid var(--line);
+           color:var(--sub); font-size:13px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>U32每日英语新闻库</h1>
+  <p class="lead">真实新闻改写成 B1 水平的简短英文，每篇 8–12 句、90–150 词。时事、财经、科技、AI。</p>
+
+  <div class="meta">
+    <span>难度 <b>B1</b></span>
+    <span>每日更新</span>
+    <span>系列按年 · 书按月 · 文章按日</span>
+  </div>
+
+  <h2>在阅读器中接入</h2>
+  <p><code id="liburl">library.json</code></p>
+  <p style="color:#5b6470;font-size:14px">阅读器顶部「载入」→「资料库管理」→ 添加上面的地址。</p>
+
+  <h2>最新</h2>
+  <ol id="list"><li class="empty">加载中…</li></ol>
+
+  <footer>内容是改写稿，事实来自公开报道，首句解析里标注来源。</footer>
+</div>
+
+<script>
+const base = new URL('.', location.href);
+const abs = p => new URL(p, base).href;
+
+async function j(p) {
+  const r = await fetch(abs(p), { cache: 'no-store' });
+  if (!r.ok) throw new Error(p + ' ' + r.status);
+  return r.json();
+}
+
+(async () => {
+  document.getElementById('liburl').textContent = abs('library.json');
+  const list = document.getElementById('list');
+  try {
+    const root = await j('library.json');
+    const rows = [];
+    for (const s of (root.series || []).slice().reverse()) {
+      if (!s.index) continue;
+      const si = await j(s.index);
+      for (const b of (si.books || []).slice().reverse()) {
+        if (!b.index) continue;
+        const bpath = new URL(b.index, new URL(s.index, base)).href;
+        const bi = await (await fetch(bpath, { cache: 'no-store' })).json();
+        for (const a of (bi.articles || []).slice().reverse()) {
+          rows.push({ title: a.title || a.file, level: a.level || '', file: new URL(a.file, bpath).href });
+          if (rows.length >= 20) break;
+        }
+        if (rows.length >= 20) break;
+      }
+      if (rows.length >= 20) break;
+    }
+    if (!rows.length) { list.innerHTML = '<li class="empty">还没有文章。</li>'; return; }
+    list.innerHTML = rows.map(r => {
+      const m = /^([A-Z][a-z]{2} \d{1,2}) · (.*)$/.exec(r.title);
+      const d = m ? m[1] : '';
+      const t = m ? m[2] : r.title;
+      return `<li><span class="d">${d}</span><a href="${r.file}" target="_blank" rel="noopener">${t}</a>` +
+             (r.level ? `<span class="l">${r.level}</span>` : '') + `</li>`;
+    }).join('');
+  } catch (e) {
+    list.innerHTML = '<li class="empty">索引读取失败：' + e.message + '</li>';
+  }
+})();
+</script>
+</body>
+</html>

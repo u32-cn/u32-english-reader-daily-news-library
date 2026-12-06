@@ -1,0 +1,13 @@
+{
+  "name": "U32每日英语新闻库",
+  "version": 2,
+  "description": "面向 U32 英语阅读器的每日推送库：真实新闻改写为简短英文短文，按年份归档。",
+  "series": [
+    {
+      "name": "2026年",
+      "index": "library/2026/index.json",
+      "bookCount": 1,
+      "articleCount": 1
+    }
+  ]
+}
