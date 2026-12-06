@@ -1,0 +1,16 @@
+{
+  "name": "12月",
+  "articles": [
+    {
+      "title": "20261206 China Sets Rules for Reusable Rockets",
+      "level": "B1",
+      "file": "2026-12-06-01-reusable-rocket-standards.json"
+    },
+    {
+      "title": "20261206 Tesla Admits a Fault in Old Chips",
+      "level": "B1",
+      "file": "2026-12-06-02-tesla-hw3-fault.json"
+    }
+  ],
+  "articleCount": 2
+}

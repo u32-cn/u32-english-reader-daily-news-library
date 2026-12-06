@@ -1,0 +1,74 @@
+{
+  "title": "20261206 Tesla Admits a Fault in Old Chips",
+  "sentences": [
+    {
+      "en": "Tesla held a shareholder meeting on December 6.",
+      "zh": "特斯拉 12 月 6 日召开股东大会。",
+      "explanation": "来源：特斯拉股东大会（TechWeb），2026-12-06。\n\n**背景**：马斯克在会上承认，约 400 万辆搭载 HW3 计算平台的老车存在硬件缺陷，实际内存带宽只有 AI4 的约八分之一。",
+      "audio": "audio/2026-12-06-02-tesla-hw3-fault/001.mp3"
+    },
+    {
+      "en": "Its CEO Elon Musk talked about an old car computer.",
+      "zh": "公司首席执行官马斯克谈到了一款旧的车载计算机。",
+      "words": {
+        "ceo": { "zh": "首席执行官", "pos": "n.", "ipa": "/ˌsiː iː ˈoʊ/" }
+      },
+      "audio": "audio/2026-12-06-02-tesla-hw3-fault/002.mp3"
+    },
+    {
+      "en": "The computer is called HW3, and it came out in 2019.",
+      "zh": "这台计算机叫 HW3，2019 年推出。",
+      "words": {
+        "computer": { "zh": "计算机", "pos": "n.", "ipa": "/kəmˈpjuːtər/" }
+      },
+      "audio": "audio/2026-12-06-02-tesla-hw3-fault/003.mp3"
+    },
+    {
+      "en": "About four million Tesla cars use this old chip.",
+      "zh": "大约 400 万辆特斯拉汽车使用这枚旧芯片。",
+      "words": {
+        "chip": { "zh": "芯片", "pos": "n.", "ipa": "/tʃɪp/" }
+      },
+      "audio": "audio/2026-12-06-02-tesla-hw3-fault/004.mp3"
+    },
+    {
+      "en": "Tesla sold these cars between 2019 and 2023.",
+      "zh": "这些车是特斯拉在 2019 到 2023 年间卖出的。",
+      "audio": "audio/2026-12-06-02-tesla-hw3-fault/005.mp3"
+    },
+    {
+      "en": "Musk said the chip has a hardware fault.",
+      "zh": "马斯克表示这枚芯片存在硬件缺陷。",
+      "words": {
+        "fault": { "zh": "缺陷；故障", "pos": "n.", "ipa": "/fɔːlt/" }
+      },
+      "audio": "audio/2026-12-06-02-tesla-hw3-fault/006.mp3"
+    },
+    {
+      "en": "Its memory is about eight times slower than the newer chip.",
+      "zh": "它的内存速度约为新款芯片的八分之一。",
+      "words": {
+        "memory": { "zh": "内存", "pos": "n.", "ipa": "/ˈmeməri/" }
+      },
+      "audio": "audio/2026-12-06-02-tesla-hw3-fault/007.mp3"
+    },
+    {
+      "en": "In April, Musk said HW3 cannot run fully self-driving software.",
+      "zh": "今年 4 月，马斯克曾说 HW3 无法运行完全自动驾驶软件。",
+      "words": {
+        "self-driving": { "zh": "自动驾驶的", "pos": "adj.", "ipa": "/ˌself ˈdraɪvɪŋ/" }
+      },
+      "audio": "audio/2026-12-06-02-tesla-hw3-fault/008.mp3"
+    },
+    {
+      "en": "Tesla has not said how it will fix these cars.",
+      "zh": "特斯拉尚未说明将如何修复这些车辆。",
+      "audio": "audio/2026-12-06-02-tesla-hw3-fault/009.mp3"
+    },
+    {
+      "en": "It also did not say when it found the problem.",
+      "zh": "公司也没有说明是什么时候发现这个问题的。",
+      "audio": "audio/2026-12-06-02-tesla-hw3-fault/010.mp3"
+    }
+  ]
+}

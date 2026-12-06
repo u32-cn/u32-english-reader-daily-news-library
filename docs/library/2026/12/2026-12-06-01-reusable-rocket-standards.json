@@ -1,0 +1,76 @@
+{
+  "title": "20261206 China Sets Rules for Reusable Rockets",
+  "sentences": [
+    {
+      "en": "China's space agency published a new rule book on December 6.",
+      "zh": "中国国家航天局 12 月 6 日发布了一份新的标准文件。",
+      "words": {
+        "agency": { "zh": "机构；局", "pos": "n.", "ipa": "/ˈeɪdʒənsi/" }
+      },
+      "explanation": "来源：国家航天局（中国新闻网），2026-12-06。\n\n**背景**：这份《重复使用运载火箭标准体系（1.0 版）》当天发布，同日还公布了首批商业航天公共试验与中试验证平台目录。",
+      "audio": "audio/2026-12-06-01-reusable-rocket-standards/001.mp3"
+    },
+    {
+      "en": "It covers rockets that can fly into space more than once.",
+      "zh": "它针对的是能够多次飞入太空的火箭。",
+      "words": {
+        "covers": { "zh": "涵盖；针对", "pos": "v.", "ipa": "/ˈkʌvərz/" }
+      },
+      "audio": "audio/2026-12-06-01-reusable-rocket-standards/002.mp3"
+    },
+    {
+      "en": "The book has 10 main parts and 65 smaller ones.",
+      "zh": "文件包含 10 个一级板块和 65 个二级分支。",
+      "audio": "audio/2026-12-06-01-reusable-rocket-standards/003.mp3"
+    },
+    {
+      "en": "It covers design, testing, building, launching, landing and reuse.",
+      "zh": "内容覆盖设计、试验、制造、发射、回收和复用。",
+      "words": {
+        "launching": { "zh": "发射", "pos": "v.", "ipa": "/ˈlɔːntʃɪŋ/" },
+        "reuse": { "zh": "重复使用", "pos": "n.", "ipa": "/ˌriːˈjuːz/" }
+      },
+      "audio": "audio/2026-12-06-01-reusable-rocket-standards/004.mp3"
+    },
+    {
+      "en": "Reusable rockets can cut the cost of space travel.",
+      "zh": "可重复使用的火箭能降低进入太空的成本。",
+      "words": {
+        "cost": { "zh": "成本", "pos": "n.", "ipa": "/kɔːst/" }
+      },
+      "audio": "audio/2026-12-06-01-reusable-rocket-standards/005.mp3"
+    },
+    {
+      "en": "The same day, the agency also named its first test centers.",
+      "zh": "同一天，航天局还公布了首批试验平台名单。",
+      "audio": "audio/2026-12-06-01-reusable-rocket-standards/006.mp3"
+    },
+    {
+      "en": "These centers will help private space companies test their engines.",
+      "zh": "这些平台将帮助民营航天企业测试发动机。",
+      "words": {
+        "private": { "zh": "民营的；私有的", "pos": "adj.", "ipa": "/ˈpraɪvət/" },
+        "engines": { "zh": "发动机", "pos": "n.", "ipa": "/ˈendʒɪnz/" }
+      },
+      "audio": "audio/2026-12-06-01-reusable-rocket-standards/007.mp3"
+    },
+    {
+      "en": "China now has many young rocket companies that need such places.",
+      "zh": "中国现在有很多新兴火箭公司，正需要这样的场地。",
+      "audio": "audio/2026-12-06-01-reusable-rocket-standards/008.mp3"
+    },
+    {
+      "en": "The agency says the rules will make launches safer and cheaper.",
+      "zh": "航天局表示，这些规则会让发射更安全、更省钱。",
+      "words": {
+        "rules": { "zh": "规则；标准", "pos": "n.", "ipa": "/ruːlz/" }
+      },
+      "audio": "audio/2026-12-06-01-reusable-rocket-standards/009.mp3"
+    },
+    {
+      "en": "More Chinese rockets will try to fly again after landing.",
+      "zh": "将有更多中国火箭尝试在着陆后再次飞行。",
+      "audio": "audio/2026-12-06-01-reusable-rocket-standards/010.mp3"
+    }
+  ]
+}
