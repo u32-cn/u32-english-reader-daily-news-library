@@ -20,7 +20,12 @@
       "title": "20261206 Hong Kong Tech Index Doubles Its List",
       "level": "B1",
       "file": "2026-12-06-03-hangseng-tech-index.json"
+    },
+    {
+      "title": "20261206 NASA Spacecraft Slingshots Past Earth",
+      "level": "B1",
+      "file": "2026-12-06-04-europa-clipper-flyby.json"
     }
   ],
-  "articleCount": 4
+  "articleCount": 5
 }
