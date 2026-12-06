@@ -9,6 +9,12 @@ LOG="$HOME/logs/u32-daily-news/$(date +%Y-%m).log"
 
 {
   echo "===== $(date -Iseconds) publish start ====="
+  # 给新文章补逐句音频；没有 MIMO_API_KEY 就跳过，不阻塞发布
+  if [[ -n "${MIMO_API_KEY:-}" ]]; then
+    python3 tools/gen_audio.py --all || echo "WARN gen_audio failed, continue without audio"
+  else
+    echo "no MIMO_API_KEY, skip audio"
+  fi
   python3 tools/validate.py --write
   if [[ -z "$(git status --porcelain)" ]]; then
     echo "no changes, skip commit"
