@@ -7,6 +7,12 @@ cd "$REPO"
 mkdir -p "$HOME/logs/u32-daily-news"
 LOG="$HOME/logs/u32-daily-news/$(date +%Y-%m).log"
 
+# 凭据：优先用环境变量，其次读本机私有 env 文件（不进仓库，权限 600）
+if [[ -z "${MIMO_API_KEY:-}" && -f "$HOME/.config/u32-daily-news.env" ]]; then
+  # shellcheck disable=SC1091
+  . "$HOME/.config/u32-daily-news.env"
+fi
+
 {
   echo "===== $(date -Iseconds) publish start ====="
   # 给新文章补逐句音频；没有 MIMO_API_KEY 就跳过，不阻塞发布
