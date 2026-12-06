@@ -10,7 +10,22 @@
       "title": "20261206 Tesla Admits a Fault in Old Chips",
       "level": "B1",
       "file": "2026-12-06-02-tesla-hw3-fault.json"
+    },
+    {
+      "title": "20261207 China's Central Bank Backs AI Firms",
+      "level": "B1",
+      "file": "2026-12-07-01-pboc-ai-financing.json"
+    },
+    {
+      "title": "20261207 N.S.A. Weighs Limits on AI Cryptography",
+      "level": "B1",
+      "file": "2026-12-07-02-nsa-ai-cryptography.json"
+    },
+    {
+      "title": "20261207 YouTube Stops Paying for AI Songs",
+      "level": "B1",
+      "file": "2026-12-07-03-youtube-ai-music-payouts.json"
     }
   ],
-  "articleCount": 2
+  "articleCount": 5
 }

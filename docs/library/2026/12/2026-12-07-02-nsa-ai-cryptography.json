@@ -1,0 +1,151 @@
+{
+  "title": "20261207 N.S.A. Weighs Limits on AI Cryptography",
+  "pronunciation": {
+    "anthropic": "an-throp-ik",
+    "cryptography": "krip-tog-ruh-fee"
+  },
+  "sentences": [
+    {
+      "en": "The U.S. National Security Agency is weighing new limits on AI research.",
+      "zh": "美国国家安全局正在考虑对人工智能研究施加新的限制。",
+      "words": {
+        "weighing": {
+          "zh": "考虑；权衡",
+          "pos": "v.",
+          "ipa": "/ˈweɪɪŋ/"
+        }
+      },
+      "explanation": "来源：美国国家安全局（路透社），2026-12-06。\n\n**背景**：路透社 12 月 6 日援引知情人士称，美国国家安全局（NSA）考虑对用人工智能从事敏感密码学研究的人员实行安全审查，并希望在相关成果公开前优先审阅。",
+      "audio": "audio/2026-12-07-02-nsa-ai-cryptography/001.mp3"
+    },
+    {
+      "en": "Reuters reported this on December 6, citing unnamed sources.",
+      "zh": "路透社 12 月 6 日援引未具名消息人士报道了此事。",
+      "words": {
+        "sources": {
+          "zh": "消息人士",
+          "pos": "n.",
+          "ipa": "/sɔːrsɪz/"
+        }
+      },
+      "audio": "audio/2026-12-07-02-nsa-ai-cryptography/002.mp3"
+    },
+    {
+      "en": "The agency may require security checks for some researchers.",
+      "zh": "该机构可能要求部分研究人员通过安全审查。",
+      "words": {
+        "require": {
+          "zh": "要求",
+          "pos": "v.",
+          "ipa": "/rɪˈkwaɪər/"
+        }
+      },
+      "audio": "audio/2026-12-07-02-nsa-ai-cryptography/003.mp3"
+    },
+    {
+      "en": "Cryptography is the math that keeps internet messages secret.",
+      "zh": "密码学是让互联网信息保持机密的数学方法。",
+      "words": {
+        "cryptography": {
+          "zh": "密码学",
+          "pos": "n.",
+          "ipa": "/krɪpˈtɑːɡrəfi/"
+        },
+        "secret": {
+          "zh": "保密的",
+          "pos": "adj.",
+          "ipa": "/ˈsiːkrət/"
+        }
+      },
+      "audio": "audio/2026-12-07-02-nsa-ai-cryptography/004.mp3"
+    },
+    {
+      "en": "The agency also wants to read some results before they go public.",
+      "zh": "该机构还希望在某些研究结果公开前先行审阅。",
+      "words": {
+        "public": {
+          "zh": "公开的",
+          "pos": "adj.",
+          "ipa": "/ˈpʌblɪk/"
+        }
+      },
+      "audio": "audio/2026-12-07-02-nsa-ai-cryptography/005.mp3"
+    },
+    {
+      "en": "Under this pressure, three AI companies paused some research.",
+      "zh": "在这一压力下，三家 AI 公司暂停了部分研究。",
+      "words": {
+        "pressure": {
+          "zh": "压力",
+          "pos": "n.",
+          "ipa": "/ˈpreʃər/"
+        },
+        "paused": {
+          "zh": "暂停",
+          "pos": "v.",
+          "ipa": "/pɔːzd/"
+        }
+      },
+      "audio": "audio/2026-12-07-02-nsa-ai-cryptography/006.mp3"
+    },
+    {
+      "en": "They are Anthropic, OpenAI and Google, the report said.",
+      "zh": "报道称，这三家公司是 Anthropic、OpenAI 和谷歌。",
+      "words": {},
+      "audio": "audio/2026-12-07-02-nsa-ai-cryptography/007.mp3"
+    },
+    {
+      "en": "The work used AI to test the math behind internet security.",
+      "zh": "这些研究用人工智能检验互联网安全背后的数学。",
+      "words": {
+        "security": {
+          "zh": "安全",
+          "pos": "n.",
+          "ipa": "/sɪˈkjʊrəti/"
+        }
+      },
+      "audio": "audio/2026-12-07-02-nsa-ai-cryptography/008.mp3"
+    },
+    {
+      "en": "Researchers found weak points in some old algorithms.",
+      "zh": "研究人员在一些旧算法中发现了弱点。",
+      "words": {
+        "algorithms": {
+          "zh": "算法",
+          "pos": "n.",
+          "ipa": "/ˈælɡərɪðəmz/"
+        }
+      },
+      "audio": "audio/2026-12-07-02-nsa-ai-cryptography/009.mp3"
+    },
+    {
+      "en": "Officials said these findings are not an immediate threat to the public.",
+      "zh": "官员表示，这些发现并未对公众构成直接威胁。",
+      "words": {
+        "threat": {
+          "zh": "威胁",
+          "pos": "n.",
+          "ipa": "/θret/"
+        }
+      },
+      "audio": "audio/2026-12-07-02-nsa-ai-cryptography/010.mp3"
+    },
+    {
+      "en": "If approved, the plan would be the tightest rule since the 1990s.",
+      "zh": "如果获批，这将是自上世纪 90 年代以来最严格的限制。",
+      "words": {
+        "approved": {
+          "zh": "获批；批准",
+          "pos": "v.",
+          "ipa": "/əˈpruːvd/"
+        },
+        "tightest": {
+          "zh": "最严格的",
+          "pos": "adj.",
+          "ipa": "/ˈtaɪtɪst/"
+        }
+      },
+      "audio": "audio/2026-12-07-02-nsa-ai-cryptography/011.mp3"
+    }
+  ]
+}

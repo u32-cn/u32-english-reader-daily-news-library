@@ -1,0 +1,134 @@
+{
+  "title": "20261207 YouTube Stops Paying for AI Songs",
+  "pronunciation": {
+    "premium": "pree-mee-um"
+  },
+  "sentences": [
+    {
+      "en": "YouTube will no longer share music subscription money with AI songs.",
+      "zh": "YouTube 将不再把音乐订阅收入分给由 AI 创作的歌曲。",
+      "words": {
+        "subscription": {
+          "zh": "订阅",
+          "pos": "n.",
+          "ipa": "/səbˈskrɪpʃn/"
+        }
+      },
+      "explanation": "来源：YouTube（YouTube 官方博客），2026-12-04。\n\n**背景**：YouTube 于 12 月 4 日发布三项调整，面向全球音乐订阅业务；《金融时报》随后报道，唱片公司为此游说数月。",
+      "audio": "audio/2026-12-07-03-youtube-ai-music-payouts/001.mp3"
+    },
+    {
+      "en": "The rule covers songs made fully by AI, or artificial intelligence.",
+      "zh": "该规定针对完全由人工智能（AI）制作的歌曲。",
+      "words": {
+        "artificial": {
+          "zh": "人工的",
+          "pos": "adj.",
+          "ipa": "/ˌɑːrtɪˈfɪʃl/"
+        }
+      },
+      "audio": "audio/2026-12-07-03-youtube-ai-music-payouts/002.mp3"
+    },
+    {
+      "en": "YouTube said the change is now rolling out.",
+      "zh": "YouTube 表示，这一变化正在逐步推开。",
+      "words": {
+        "rolling": {
+          "zh": "逐步推行",
+          "pos": "v.",
+          "ipa": "/ˈroʊlɪŋ/"
+        }
+      },
+      "audio": "audio/2026-12-07-03-youtube-ai-music-payouts/003.mp3"
+    },
+    {
+      "en": "Fans pay for YouTube Music and YouTube Premium each month.",
+      "zh": "用户每月为 YouTube Music 和 YouTube Premium 付费。",
+      "words": {
+        "premium": {
+          "zh": "高级订阅服务",
+          "pos": "n.",
+          "ipa": "/ˈpriːmiəm/"
+        }
+      },
+      "audio": "audio/2026-12-07-03-youtube-ai-music-payouts/004.mp3"
+    },
+    {
+      "en": "That money will now go to human artists.",
+      "zh": "这些钱现在将流向人类音乐人。",
+      "words": {
+        "human": {
+          "zh": "人类的",
+          "pos": "adj.",
+          "ipa": "/ˈhjuːmən/"
+        },
+        "artists": {
+          "zh": "音乐人；艺术家",
+          "pos": "n.",
+          "ipa": "/ˈɑːrtɪsts/"
+        }
+      },
+      "audio": "audio/2026-12-07-03-youtube-ai-music-payouts/005.mp3"
+    },
+    {
+      "en": "Fully AI songs can still earn money from ads.",
+      "zh": "完全由 AI 创作的歌曲仍可通过广告赚钱。",
+      "words": {
+        "ads": {
+          "zh": "广告",
+          "pos": "n.",
+          "ipa": "/ædz/"
+        }
+      },
+      "audio": "audio/2026-12-07-03-youtube-ai-music-payouts/006.mp3"
+    },
+    {
+      "en": "YouTube is not removing these songs from its site.",
+      "zh": "YouTube 并不会把这些歌曲从平台上删除。",
+      "words": {
+        "removing": {
+          "zh": "删除；移除",
+          "pos": "v.",
+          "ipa": "/rɪˈmuːvɪŋ/"
+        }
+      },
+      "audio": "audio/2026-12-07-03-youtube-ai-music-payouts/007.mp3"
+    },
+    {
+      "en": "The company also built a tool to find copied singing voices.",
+      "zh": "该公司还开发了一个工具，用来查找被模仿的歌声。",
+      "words": {
+        "copied": {
+          "zh": "被模仿的",
+          "pos": "adj.",
+          "ipa": "/ˈkɑːpid/"
+        }
+      },
+      "audio": "audio/2026-12-07-03-youtube-ai-music-payouts/008.mp3"
+    },
+    {
+      "en": "Artists can ask YouTube to remove those copies.",
+      "zh": "音乐人可以要求 YouTube 删除这些仿制品。",
+      "words": {
+        "copies": {
+          "zh": "仿制品",
+          "pos": "n.",
+          "ipa": "/ˈkɑːpiz/"
+        }
+      },
+      "audio": "audio/2026-12-07-03-youtube-ai-music-payouts/009.mp3"
+    },
+    {
+      "en": "Songs where people still do much of the work can get payouts.",
+      "zh": "如果歌曲的大部分工作仍由人完成，就仍可获得分成。",
+      "words": {
+        "payouts": {
+          "zh": "分成款；支付款",
+          "pos": "n.",
+          "ipa": "/ˈpeɪaʊts/"
+        }
+      },
+      "audio": "audio/2026-12-07-03-youtube-ai-music-payouts/010.mp3"
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "title": "20261207 China's Central Bank Backs AI Firms",
+  "pronunciation": {
+    "gongsheng": "gong-shung",
+    "pboc": "pee-bee-oh-see"
+  },
+  "sentences": [
+    {
+      "en": "China's central bank will give more financial support to AI companies.",
+      "zh": "中国央行将向人工智能企业提供更多融资支持。",
+      "words": {
+        "support": {
+          "zh": "支持",
+          "pos": "n.",
+          "ipa": "/səˈpɔːrt/"
+        }
+      },
+      "explanation": "来源：中国人民银行（新华社），2026-12-06。\n\n**背景**：中国人民银行行长潘功胜 12 月 6 日在上海举行的高级别研讨会上说这番话，会议由央行与国际货币基金组织（IMF）共同举办，主题是人工智能、货币政策与金融稳定。",
+      "audio": "audio/2026-12-07-01-pboc-ai-financing/001.mp3"
+    },
+    {
+      "en": "Governor Pan Gongsheng said this on December 6 in Shanghai.",
+      "zh": "行长潘功胜 12 月 6 日在上海作出了这一表态。",
+      "words": {
+        "governor": {
+          "zh": "行长",
+          "pos": "n.",
+          "ipa": "/ˈɡʌvərnər/"
+        }
+      },
+      "audio": "audio/2026-12-07-01-pboc-ai-financing/002.mp3"
+    },
+    {
+      "en": "He spoke at a meeting on AI, monetary policy and financial stability.",
+      "zh": "他出席了一场关于人工智能、货币政策与金融稳定的会议。",
+      "words": {
+        "monetary": {
+          "zh": "货币的",
+          "pos": "adj.",
+          "ipa": "/ˈmɑːnəteri/"
+        },
+        "stability": {
+          "zh": "稳定",
+          "pos": "n.",
+          "ipa": "/stəˈbɪləti/"
+        }
+      },
+      "audio": "audio/2026-12-07-01-pboc-ai-financing/003.mp3"
+    },
+    {
+      "en": "The meeting was co-hosted by the central bank and the IMF.",
+      "zh": "这场会议由中国央行和国际货币基金组织共同主办。",
+      "words": {
+        "co-hosted": {
+          "zh": "共同主办",
+          "pos": "v.",
+          "ipa": "/ˌkoʊˈhoʊstɪd/"
+        }
+      },
+      "audio": "audio/2026-12-07-01-pboc-ai-financing/004.mp3"
+    },
+    {
+      "en": "Pan said AI is changing how companies produce goods and services.",
+      "zh": "潘功胜说，人工智能正在改变企业生产商品和服务的方式。",
+      "words": {
+        "produce": {
+          "zh": "生产",
+          "pos": "v.",
+          "ipa": "/prəˈduːs/"
+        }
+      },
+      "audio": "audio/2026-12-07-01-pboc-ai-financing/005.mp3"
+    },
+    {
+      "en": "Over time, AI may raise productivity and ease price pressure.",
+      "zh": "从中长期看，人工智能可能提高生产率，并缓解物价压力。",
+      "words": {
+        "productivity": {
+          "zh": "生产率",
+          "pos": "n.",
+          "ipa": "/ˌproʊdʌkˈtɪvəti/"
+        },
+        "ease": {
+          "zh": "缓解",
+          "pos": "v.",
+          "ipa": "/iːz/"
+        }
+      },
+      "audio": "audio/2026-12-07-01-pboc-ai-financing/006.mp3"
+    },
+    {
+      "en": "In the short term, it may also increase investment and prices.",
+      "zh": "而在短期内，它也可能推高投资和物价。",
+      "words": {
+        "investment": {
+          "zh": "投资",
+          "pos": "n.",
+          "ipa": "/ɪnˈvestmənt/"
+        }
+      },
+      "audio": "audio/2026-12-07-01-pboc-ai-financing/007.mp3"
+    },
+    {
+      "en": "Pan said China's large AI model firms have healthy financing.",
+      "zh": "潘功胜说，中国主要的人工智能大模型企业融资结构较为健康。",
+      "words": {
+        "financing": {
+          "zh": "融资",
+          "pos": "n.",
+          "ipa": "/ˈfaɪnænsɪŋ/"
+        }
+      },
+      "audio": "audio/2026-12-07-01-pboc-ai-financing/008.mp3"
+    },
+    {
+      "en": "They use more equity money and less complex debt.",
+      "zh": "它们更多使用股权资金，较少使用复杂的债务工具。",
+      "words": {
+        "equity": {
+          "zh": "股权",
+          "pos": "n.",
+          "ipa": "/ˈekwəti/"
+        },
+        "debt": {
+          "zh": "债务",
+          "pos": "n.",
+          "ipa": "/det/"
+        }
+      },
+      "audio": "audio/2026-12-07-01-pboc-ai-financing/009.mp3"
+    },
+    {
+      "en": "The bank will also study how AI affects growth and risk.",
+      "zh": "央行还将研究人工智能对经济增长和金融风险的影响。",
+      "words": {
+        "affects": {
+          "zh": "影响",
+          "pos": "v.",
+          "ipa": "/əˈfekts/"
+        }
+      },
+      "audio": "audio/2026-12-07-01-pboc-ai-financing/010.mp3"
+    }
+  ]
+}
