@@ -13,7 +13,8 @@
 
 - 索引：`docs/library.json`（library v2 分层索引，根只存系列）
 - 结构：系列 = 年份，书 = 月份，文章 = 当天的每一条
-- 文章：`docs/library/<年>/<月>/<日期>-<序号>-<slug>.json`，格式为 [en-reader/v1](https://github.com/u32-cn/u32-english-reader-official-library/blob/main/docs/README.md)（`title` + `sentences[{en, zh, words, explanation}]`）
+- 文章：`docs/library/<年>/<月>/<日期>-<序号>-<slug>.json`，格式为 [en-reader/v1](https://github.com/u32-cn/u32-english-reader-official-library/blob/main/docs/README.md)（`title` + `sentences[{en, zh, words, explanation, audio}]`）
+- 句音频：`docs/library/<年>/<月>/audio/<文章名>/NNN.mp3`，每句一个，相对 JSON 路径写在 `sentences[].audio`
 
 ## 写稿
 
@@ -30,8 +31,32 @@
 1. 按 `news-guide.md` 改写，按 `prompt.txt` 转 JSON
 2. 放到 `docs/library/<年>/<月>/YYYY-MM-DD-NN-slug.json`
 3. 在该月 `index.json` 的 `articles` 追加一条（`title` / `level` / `file`）
-4. `python tools/validate.py --write` 回填计数并校验
-5. `git commit && git push`
+4. `$env:MIMO_API_KEY="sk-..."` 后跑 `python tools/gen_audio.py --all`，给新文章补逐句音频（已有的自动跳过）
+5. `python tools/validate.py --write` 回填计数并校验
+6. `git commit && git push`
+
+## 句音频（audio）
+
+阅读器优先播 `sentences[].audio`，没有该字段或播放失败时自动回退系统语音。
+
+- 一句一个 mp3，放文章 JSON 同级的 `audio/<文章名>/<三位序号>.mp3`，序号与 `sentences` 下标一致（从 001 起）
+- 编码：单声道、22.05 kHz、32 kbps CBR，首尾静音裁到 -50 dB
+- 合成：MiMo `mimo-v2.5-tts`，音色 `Mia`，语速固定 1×（播放端 0.5×–2× 由播放器变速，不重新合成）
+- 合成前先套文章的 `pronunciation`，保证 `OpenAI`、`Hang Seng` 这类专名读法与系统语音一致
+- 体积参考：42 句约 200 秒音频、**0.78 MB**（平均 19 KB/句）；日更 4 篇约 +0.8 MB
+
+生成脚本 `tools/gen_audio.py`：
+
+```bash
+export MIMO_API_KEY=sk-...            # Windows: $env:MIMO_API_KEY="sk-..."
+python tools/gen_audio.py --all       # 扫全库，缺什么补什么（幂等）
+python tools/gen_audio.py --all --force --bitrate 48k
+python tools/gen_audio.py docs/library/2026/12/2026-12-06-02-ai-quantum-security.json
+```
+
+- 只追加 `audio` 字段，`en/zh/words/explanation` 一个字节都不动，缩进与换行沿用原文
+- mp3 在且字段已写 → 跳过；中断后直接重跑
+- 单句重试 3 次，最终失败只记日志、不写字段（阅读器回退系统语音），不阻塞其余句子
 
 ## 校验
 

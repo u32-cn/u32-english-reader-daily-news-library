@@ -18,6 +18,8 @@ DOCS = Path(__file__).resolve().parent.parent / "docs"
 WORD_RE = re.compile(r"[A-Za-z][A-Za-z'-]*")
 errors: list[str] = []
 warnings: list[str] = []
+audio_sentences = 0
+all_sentences = 0
 
 
 def load(path: Path):
@@ -29,6 +31,7 @@ def load(path: Path):
 
 
 def check_article(path: Path) -> int:
+    global audio_sentences, all_sentences
     rel = path.relative_to(DOCS)
     data = load(path)
     if data is None:
@@ -38,11 +41,20 @@ def check_article(path: Path) -> int:
         errors.append(f"{rel}: 缺少非空的 sentences 数组")
         return 0
     total_words = 0
+    all_sentences += len(sentences)
     for i, s in enumerate(sentences):
         if not isinstance(s, dict) or not str(s.get("en", "")).strip():
             errors.append(f"{rel}: 第 {i + 1} 句缺少 en 字段")
             continue
         en = s["en"]
+        audio = s.get("audio")
+        if audio is not None:
+            if not isinstance(audio, str) or not audio.strip():
+                errors.append(f"{rel}: 第 {i + 1} 句 audio 必须是非空字符串")
+            elif not (path.parent / audio).exists():
+                errors.append(f"{rel}: 第 {i + 1} 句 audio 文件不存在 -> {audio}")
+            else:
+                audio_sentences += 1
         words = WORD_RE.findall(en)
         total_words += len(words)
         if len(words) > 14:
@@ -152,7 +164,9 @@ def report() -> int:
         print(f"WARN  {w}")
     for e in errors:
         print(f"ERROR {e}")
-    print(f"\n{len(errors)} error, {len(warnings)} warning")
+    if all_sentences:
+        print(f"\n句音频：{audio_sentences} / {all_sentences} 句")
+    print(f"{len(errors)} error, {len(warnings)} warning")
     return 1 if errors else 0
 
 

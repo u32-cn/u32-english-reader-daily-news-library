@@ -9,51 +9,60 @@
         "stock": { "zh": "股票", "pos": "n.", "ipa": "/stɑːk/" },
         "index": { "zh": "指数", "pos": "n.", "ipa": "/ˈɪndeks/" }
       },
-      "explanation": "来源：恒生指数公司（财联社），2026-12-06。\n\n**背景**：恒生指数公司 11 月 20 日公布季度检讨结果，12 月 4 日收市后实施，12 月 7 日起生效。"
+      "explanation": "来源：恒生指数公司（财联社），2026-12-06。\n\n**背景**：恒生指数公司 11 月 20 日公布季度检讨结果，12 月 4 日收市后实施，12 月 7 日起生效。",
+      "audio": "audio/2026-12-06-03-hangseng-tech-index/001.mp3"
     },
     {
       "en": "The Hang Seng Tech Index will go from 30 companies to 50.",
       "zh": "恒生科技指数的成分股将从 30 只增加到 50 只。",
       "words": {
         "companies": { "zh": "公司", "pos": "n.", "ipa": "/ˈkʌmpəniz/" }
-      }
+      },
+      "audio": "audio/2026-12-06-03-hangseng-tech-index/002.mp3"
     },
     {
       "en": "The index follows technology companies listed in Hong Kong.",
       "zh": "这个指数跟踪在香港上市的科技公司。",
       "words": {
         "listed": { "zh": "上市的", "pos": "adj.", "ipa": "/ˈlɪstɪd/" }
-      }
+      },
+      "audio": "audio/2026-12-06-03-hangseng-tech-index/003.mp3"
     },
     {
       "en": "Twenty companies will join it, including CATL and Luxshare.",
       "zh": "这次有 20 家公司加入，包括宁德时代和立讯精密。",
       "words": {
         "join": { "zh": "加入", "pos": "v.", "ipa": "/dʒɔɪn/" }
-      }
+      },
+      "audio": "audio/2026-12-06-03-hangseng-tech-index/004.mp3"
     },
     {
       "en": "The index started in 2020 with just 30 companies.",
-      "zh": "这个指数 2020 年设立时只有 30 只成分股。"
+      "zh": "这个指数 2020 年设立时只有 30 只成分股。",
+      "audio": "audio/2026-12-06-03-hangseng-tech-index/005.mp3"
     },
     {
       "en": "Two other main Hang Seng lists keep their size.",
-      "zh": "另外两个主要的恒生指数名单规模不变。"
+      "zh": "另外两个主要的恒生指数名单规模不变。",
+      "audio": "audio/2026-12-06-03-hangseng-tech-index/006.mp3"
     },
     {
       "en": "The Hang Seng Index stays at 95 companies.",
       "zh": "恒生指数维持在 95 只成分股。",
       "words": {
         "stays": { "zh": "保持（stay at 意为维持在某水平）", "pos": "v.", "ipa": "/steɪz/" }
-      }
+      },
+      "audio": "audio/2026-12-06-03-hangseng-tech-index/007.mp3"
     },
     {
       "en": "The China Enterprises Index stays at 50 companies.",
-      "zh": "国企指数维持在 50 只成分股。"
+      "zh": "国企指数维持在 50 只成分股。",
+      "audio": "audio/2026-12-06-03-hangseng-tech-index/008.mp3"
     },
     {
       "en": "But two AI companies, Zhipu and MiniMax, join that list.",
-      "zh": "不过两家 AI 公司智谱和 MINIMAX 加入了这份名单。"
+      "zh": "不过两家 AI 公司智谱和 MINIMAX 加入了这份名单。",
+      "audio": "audio/2026-12-06-03-hangseng-tech-index/009.mp3"
     },
     {
       "en": "Two banks and a clothing maker leave it.",
@@ -61,14 +70,16 @@
       "words": {
         "banks": { "zh": "银行", "pos": "n.", "ipa": "/bæŋks/" },
         "leave": { "zh": "离开；退出（这里指被剔除）", "pos": "v.", "ipa": "/liːv/" }
-      }
+      },
+      "audio": "audio/2026-12-06-03-hangseng-tech-index/010.mp3"
     },
     {
       "en": "The changes follow a review finished in November.",
       "zh": "这些变动来自 11 月完成的一次季度检讨。",
       "words": {
         "review": { "zh": "检讨；审查", "pos": "n.", "ipa": "/rɪˈvjuː/" }
-      }
+      },
+      "audio": "audio/2026-12-06-03-hangseng-tech-index/011.mp3"
     }
   ]
 }

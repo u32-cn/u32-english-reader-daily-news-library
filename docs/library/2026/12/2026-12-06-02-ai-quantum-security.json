@@ -8,59 +8,70 @@
         "joint": { "zh": "联合的", "pos": "adj.", "ipa": "/dʒɔɪnt/" },
         "announcement": { "zh": "声明；公告", "pos": "n.", "ipa": "/əˈnaʊnsmənt/" }
       },
-      "explanation": "来源：OpenAI 与 Anthropic 联合声明（东方财富网），2026-12-06。\n\n**背景**：两家公司表示部分加密技术存在弱点，将把后量子密码迁移提前到 2027 年上半年。"
+      "explanation": "来源：OpenAI 与 Anthropic 联合声明（东方财富网），2026-12-06。\n\n**背景**：两家公司表示部分加密技术存在弱点，将把后量子密码迁移提前到 2027 年上半年。",
+      "audio": "audio/2026-12-06-02-ai-quantum-security/001.mp3"
     },
     {
       "en": "They are OpenAI and Anthropic.",
-      "zh": "这两家公司是 OpenAI 和 Anthropic。"
+      "zh": "这两家公司是 OpenAI 和 Anthropic。",
+      "audio": "audio/2026-12-06-02-ai-quantum-security/002.mp3"
     },
     {
       "en": "They said some old ways of hiding data have weaknesses.",
       "zh": "它们表示一些旧的加密方式存在弱点。",
       "words": {
         "weaknesses": { "zh": "弱点；缺陷", "pos": "n.", "ipa": "/ˈwiːknəsɪz/" }
-      }
+      },
+      "audio": "audio/2026-12-06-02-ai-quantum-security/003.mp3"
     },
     {
       "en": "Encryption keeps messages and private data safe.",
       "zh": "加密技术保护着消息和私人数据的安全。",
       "words": {
         "encryption": { "zh": "加密", "pos": "n.", "ipa": "/ɪnˈkrɪpʃn/" }
-      }
+      },
+      "audio": "audio/2026-12-06-02-ai-quantum-security/004.mp3"
     },
     {
       "en": "Banks, websites and phones all use this kind of protection.",
-      "zh": "银行、网站和手机都在使用这类保护。"
+      "zh": "银行、网站和手机都在使用这类保护。",
+      "audio": "audio/2026-12-06-02-ai-quantum-security/005.mp3"
     },
     {
       "en": "Very powerful computers may break these old methods.",
       "zh": "非常强大的计算机也许能破解这些旧方法。",
       "words": {
         "methods": { "zh": "方法", "pos": "n.", "ipa": "/ˈmeθədz/" }
-      }
+      },
+      "audio": "audio/2026-12-06-02-ai-quantum-security/006.mp3"
     },
     {
       "en": "So the two companies will change their systems sooner.",
-      "zh": "因此两家公司将提前更换自己的系统。"
+      "zh": "因此两家公司将提前更换自己的系统。",
+      "audio": "audio/2026-12-06-02-ai-quantum-security/007.mp3"
     },
     {
       "en": "The work will finish in the first half of 2027.",
-      "zh": "这项工作计划在 2027 年上半年完成。"
+      "zh": "这项工作计划在 2027 年上半年完成。",
+      "audio": "audio/2026-12-06-02-ai-quantum-security/008.mp3"
     },
     {
       "en": "They will use new post-quantum methods instead.",
       "zh": "它们将改用新的后量子加密方法。",
       "words": {
         "quantum": { "zh": "量子（post-quantum 指抗量子计算机的）", "pos": "adj.", "ipa": "/ˈkwɑːntəm/" }
-      }
+      },
+      "audio": "audio/2026-12-06-02-ai-quantum-security/009.mp3"
     },
     {
       "en": "These methods are built to stop quantum computers.",
-      "zh": "这些方法就是为了抵御量子计算机而设计的。"
+      "zh": "这些方法就是为了抵御量子计算机而设计的。",
+      "audio": "audio/2026-12-06-02-ai-quantum-security/010.mp3"
     },
     {
       "en": "Governments around the world are making similar plans.",
-      "zh": "世界各国的政府也在做类似的规划。"
+      "zh": "世界各国的政府也在做类似的规划。",
+      "audio": "audio/2026-12-06-02-ai-quantum-security/011.mp3"
     }
   ]
 }
