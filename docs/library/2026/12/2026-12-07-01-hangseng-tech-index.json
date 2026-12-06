@@ -1,0 +1,74 @@
+{
+  "title": "Dec 7 · Hong Kong Tech Index Doubles Its List",
+  "sentences": [
+    {
+      "en": "On December 7, a major Hong Kong stock index will grow.",
+      "zh": "12 月 7 日，香港一个重要股票指数将扩容。",
+      "words": {
+        "major": { "zh": "主要的；重要的", "pos": "adj.", "ipa": "/ˈmeɪdʒər/" },
+        "stock": { "zh": "股票", "pos": "n.", "ipa": "/stɑːk/" },
+        "index": { "zh": "指数", "pos": "n.", "ipa": "/ˈɪndeks/" }
+      },
+      "explanation": "来源：恒生指数公司（财联社），2026-12-06。\n\n**背景**：恒生指数公司 11 月 20 日公布季度检讨结果，12 月 4 日收市后实施，12 月 7 日起生效。"
+    },
+    {
+      "en": "The Hang Seng Tech Index will go from 30 companies to 50.",
+      "zh": "恒生科技指数的成分股将从 30 只增加到 50 只。",
+      "words": {
+        "companies": { "zh": "公司", "pos": "n.", "ipa": "/ˈkʌmpəniz/" }
+      }
+    },
+    {
+      "en": "The index follows technology companies listed in Hong Kong.",
+      "zh": "这个指数跟踪在香港上市的科技公司。",
+      "words": {
+        "listed": { "zh": "上市的", "pos": "adj.", "ipa": "/ˈlɪstɪd/" }
+      }
+    },
+    {
+      "en": "Twenty companies will join it, including CATL and Luxshare.",
+      "zh": "这次有 20 家公司加入，包括宁德时代和立讯精密。",
+      "words": {
+        "join": { "zh": "加入", "pos": "v.", "ipa": "/dʒɔɪn/" }
+      }
+    },
+    {
+      "en": "The index started in 2020 with just 30 companies.",
+      "zh": "这个指数 2020 年设立时只有 30 只成分股。"
+    },
+    {
+      "en": "Two other main Hang Seng lists keep their size.",
+      "zh": "另外两个主要的恒生指数名单规模不变。"
+    },
+    {
+      "en": "The Hang Seng Index stays at 95 companies.",
+      "zh": "恒生指数维持在 95 只成分股。",
+      "words": {
+        "stays": { "zh": "保持（stay at 意为维持在某水平）", "pos": "v.", "ipa": "/steɪz/" }
+      }
+    },
+    {
+      "en": "The China Enterprises Index stays at 50 companies.",
+      "zh": "国企指数维持在 50 只成分股。"
+    },
+    {
+      "en": "But two AI companies, Zhipu and MiniMax, join that list.",
+      "zh": "不过两家 AI 公司智谱和 MINIMAX 加入了这份名单。"
+    },
+    {
+      "en": "Two banks and a clothing maker leave it.",
+      "zh": "两家银行和一家服装企业则被剔除。",
+      "words": {
+        "banks": { "zh": "银行", "pos": "n.", "ipa": "/bæŋks/" },
+        "leave": { "zh": "离开；退出（这里指被剔除）", "pos": "v.", "ipa": "/liːv/" }
+      }
+    },
+    {
+      "en": "The changes follow a review finished in November.",
+      "zh": "这些变动来自 11 月完成的一次季度检讨。",
+      "words": {
+        "review": { "zh": "检讨；审查", "pos": "n.", "ipa": "/rɪˈvjuː/" }
+      }
+    }
+  ]
+}
