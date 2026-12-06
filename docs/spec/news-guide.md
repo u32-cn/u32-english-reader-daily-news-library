@@ -57,7 +57,7 @@
 
 ## 8. 标题与文件
 
-- 标题：`月 日 · 六词以内`，例 `Dec 5 · Tianwen-2 Touches a Tiny Asteroid`。
+- 标题：`<YYYYMMDD> <六词以内>`，8 位日期与标题之间一个空格，例 `20261205 Tianwen-2 Touches a Tiny Asteroid`。日期取发布当天，不得晚于当天。
 - 文件：`YYYY-MM-DD-NN-slug.json`，`NN` 为当天序号，从 `01` 起，`slug` 用英文小写连字符。
 - 存放：`docs/library/<年>/<月>/`，索引写在同级 `index.json`。
 
@@ -80,5 +80,5 @@
 - [ ] 无推测、无评价性形容词
 - [ ] `words` 全小写、能在句中按原词形找到、释义是句中义项
 - [ ] 首句 `explanation` 有来源与日期
-- [ ] 标题带 `月 日 ·` 前缀
+- [ ] 标题以 8 位日期（`20261206`）+ 空格开头，日期不晚于发布当天
 - [ ] `python tools/validate.py` 通过

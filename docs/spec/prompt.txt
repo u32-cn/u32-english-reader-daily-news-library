@@ -10,7 +10,7 @@
 
 输出结构（只输出 JSON，不要解释，不要代码块围栏）：
 {
-  "title": "Dec 5 · 六词以内标题",
+  "title": "20261205 Tianwen-2 Touches a Tiny Asteroid",
   "pronunciation": { "tianwen": "tien-wun" },
   "sentences": [
     {
@@ -28,7 +28,7 @@
 - sentences 一句一个对象，en 与定稿逐字一致，标点保留。
 - words 全篇 8–12 条，只收关键词；键是句中出现的原词形（小写）；释义是句中义项；ipa 没把握就省略，不要编造。
 - 首句 explanation 第一行写来源与日期，第二行起可写背景或为什么重要。
-- 标题格式固定为「月 日 · 标题」，四到六个词。
+- 标题格式固定为「8 位日期 + 空格 + 六词以内」，日期取发布当天，例如 "20261205 Tianwen-2 Touches a Tiny Asteroid"。
 - 不发明原文没有的数字、引语、因果关系。
 
 新闻原文：

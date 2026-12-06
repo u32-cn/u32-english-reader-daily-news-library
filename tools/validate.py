@@ -11,6 +11,7 @@
 import json
 import re
 import sys
+import datetime
 from pathlib import Path
 
 DOCS = Path(__file__).resolve().parent.parent / "docs"
@@ -55,10 +56,13 @@ def check_article(path: Path) -> int:
         warnings.append(f"{rel}: {len(sentences)} 句，建议 8-12 句")
     if not 90 <= total_words <= 150:
         warnings.append(f"{rel}: 共 {total_words} 词，建议 90-150 词")
-    if not str(data.get("title", "")).strip():
-        warnings.append(f"{rel}: 缺少 title")
-    elif not re.match(r"^[A-Z][a-z]{2} \d{1,2} · ", data["title"]):
-        warnings.append(f"{rel}: title 未按「月 日 · 标题」格式")
+    title = str(data.get("title", "")).strip()
+    if not title:
+        errors.append(f"{rel}: 缺少 title")
+    elif not re.match(r"^\d{8} .+", title):
+        errors.append(f"{rel}: title 未按「20261206 标题」格式")
+    elif title[:8] > datetime.date.today().strftime("%Y%m%d"):
+        errors.append(f"{rel}: title 日期 {title[:8]} 晚于今天")
     first = sentences[0].get("explanation", "") if sentences else ""
     if not first.startswith("来源："):
         warnings.append(f"{rel}: 首句 explanation 未以「来源：」开头")
