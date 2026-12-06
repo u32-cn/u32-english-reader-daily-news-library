@@ -9,7 +9,7 @@ LOG="$HOME/logs/u32-daily-news/$(date +%Y-%m).log"
 
 {
   echo "===== $(date -Iseconds) publish start ====="
-  python3 tools/validate.py
+  python3 tools/validate.py --write
   if [[ -z "$(git status --porcelain)" ]]; then
     echo "no changes, skip commit"
     echo "===== $(date -Iseconds) publish done (noop) ====="
