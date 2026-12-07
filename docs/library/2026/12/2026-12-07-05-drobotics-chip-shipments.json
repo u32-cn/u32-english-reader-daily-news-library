@@ -1,0 +1,140 @@
+{
+  "title": "20261207 Robot Chip Maker Ships 10 Million",
+  "pronunciation": {
+    "d-robotics": "dee roh-bot-iks",
+    "tops": "tops"
+  },
+  "sentences": [
+    {
+      "en": "A Chinese robot chip company held a developer meeting on December 7.",
+      "zh": "一家中国机器人芯片公司在 12 月 7 日举办了开发者大会。",
+      "words": {
+        "developer": {
+          "zh": "开发者",
+          "pos": "n.",
+          "ipa": "/dɪˈveləpər/"
+        }
+      },
+      "explanation": "来源：地瓜机器人（新浪科技、IT之家），2026-12-07。\n\n**背景**：这场大会名为 DDC 2026，公司在会上公布了过去一年的出货数据和新一代芯片计划。",
+      "audio": "audio/2026-12-07-05-drobotics-chip-shipments/001.mp3"
+    },
+    {
+      "en": "Its CEO Wang Cong shared new numbers at the event.",
+      "zh": "公司 CEO 王丛在会上公布了一组新数字。",
+      "words": {
+        "shared": {
+          "zh": "公布；分享",
+          "pos": "v.",
+          "ipa": "/ʃerd/"
+        }
+      },
+      "audio": "audio/2026-12-07-05-drobotics-chip-shipments/002.mp3"
+    },
+    {
+      "en": "The company is D-Robotics, known in China as Digua Robotics.",
+      "zh": "这家公司是地瓜机器人（英文名 D-Robotics）。",
+      "words": {
+        "known": {
+          "zh": "被称为（be known as）",
+          "pos": "v.",
+          "ipa": "/noʊn/"
+        }
+      },
+      "audio": "audio/2026-12-07-05-drobotics-chip-shipments/003.mp3"
+    },
+    {
+      "en": "It has shipped more than 10 million chips so far.",
+      "zh": "到目前为止，它的芯片累计出货已超过 1000 万颗。",
+      "words": {
+        "shipped": {
+          "zh": "出货；发货",
+          "pos": "v.",
+          "ipa": "/ʃɪpt/"
+        }
+      },
+      "audio": "audio/2026-12-07-05-drobotics-chip-shipments/004.mp3"
+    },
+    {
+      "en": "Shipments grew 180 percent from a year earlier.",
+      "zh": "出货量比一年前增长了 180%。",
+      "words": {
+        "shipments": {
+          "zh": "出货量",
+          "pos": "n.",
+          "ipa": "/ˈʃɪpmənts/"
+        }
+      },
+      "audio": "audio/2026-12-07-05-drobotics-chip-shipments/005.mp3"
+    },
+    {
+      "en": "The chips are used in more than 100 kinds of robots.",
+      "zh": "这些芯片被用在 100 多种机器人上。",
+      "words": {
+        "used": {
+          "zh": "被使用",
+          "pos": "v.",
+          "ipa": "/juːzd/"
+        }
+      },
+      "audio": "audio/2026-12-07-05-drobotics-chip-shipments/006.mp3"
+    },
+    {
+      "en": "About 250,000 developers now build on its chips.",
+      "zh": "目前约有 25 万名开发者基于它的芯片做开发。",
+      "words": {
+        "developers": {
+          "zh": "开发者",
+          "pos": "n.",
+          "ipa": "/dɪˈveləpərz/"
+        }
+      },
+      "audio": "audio/2026-12-07-05-drobotics-chip-shipments/007.mp3"
+    },
+    {
+      "en": "Next year, the company plans three new Sunrise 7 chips.",
+      "zh": "明年，公司计划推出三款新的旭日 7 系列芯片。",
+      "words": {
+        "plans": {
+          "zh": "计划",
+          "pos": "v.",
+          "ipa": "/plænz/"
+        },
+        "sunrise": {
+          "zh": "旭日（芯片系列名）",
+          "pos": "n.",
+          "ipa": "/ˈsʌnraɪz/"
+        }
+      },
+      "audio": "audio/2026-12-07-05-drobotics-chip-shipments/008.mp3"
+    },
+    {
+      "en": "The top chip can reach 100 TOPS of AI computing power.",
+      "zh": "最高端的一款算力可达 100 TOPS。",
+      "words": {
+        "reach": {
+          "zh": "达到",
+          "pos": "v.",
+          "ipa": "/riːtʃ/"
+        },
+        "tops": {
+          "zh": "每秒万亿次运算，衡量 AI 算力的单位",
+          "pos": "n.",
+          "ipa": "/tɑːps/"
+        }
+      },
+      "audio": "audio/2026-12-07-05-drobotics-chip-shipments/009.mp3"
+    },
+    {
+      "en": "Six in ten Chinese robot firms already use its chips.",
+      "zh": "中国已有约六成机器人企业使用它的芯片。",
+      "words": {
+        "firms": {
+          "zh": "公司；企业",
+          "pos": "n.",
+          "ipa": "/fɜːrmz/"
+        }
+      },
+      "audio": "audio/2026-12-07-05-drobotics-chip-shipments/010.mp3"
+    }
+  ]
+}

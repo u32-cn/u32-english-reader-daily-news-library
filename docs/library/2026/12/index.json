@@ -25,7 +25,17 @@
       "title": "20261207 YouTube Stops Paying for AI Songs",
       "level": "B1",
       "file": "2026-12-07-03-youtube-ai-music-payouts.json"
+    },
+    {
+      "title": "20261207 Hang Seng Tech Adds 20 Stocks",
+      "level": "B1",
+      "file": "2026-12-07-04-hang-seng-tech-index-expansion.json"
+    },
+    {
+      "title": "20261207 Robot Chip Maker Ships 10 Million",
+      "level": "B1",
+      "file": "2026-12-07-05-drobotics-chip-shipments.json"
     }
   ],
-  "articleCount": 5
+  "articleCount": 7
 }

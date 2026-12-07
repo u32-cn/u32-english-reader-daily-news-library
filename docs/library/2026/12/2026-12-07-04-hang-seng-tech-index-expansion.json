@@ -1,0 +1,156 @@
+{
+  "title": "20261207 Hang Seng Tech Adds 20 Stocks",
+  "pronunciation": {
+    "hesai": "huh-sigh",
+    "catl": "cat-tle"
+  },
+  "sentences": [
+    {
+      "en": "The Hang Seng Tech Index grew from 30 stocks to 50 on December 7.",
+      "zh": "恒生科技指数在 12 月 7 日从 30 只成份股扩大到 50 只。",
+      "words": {
+        "index": {
+          "zh": "指数",
+          "pos": "n.",
+          "ipa": "/ˈɪndeks/"
+        },
+        "stocks": {
+          "zh": "股票",
+          "pos": "n.",
+          "ipa": "/stɑːks/"
+        }
+      },
+      "explanation": "来源：恒生指数公司（新华财经、每日经济新闻），2026-12-07。\n\n**背景**：恒生科技指数及恒生综合指数的成份股变动在 12 月 7 日开盘时生效，追踪该指数的基金需要随之下单调整持仓。",
+      "audio": "audio/2026-12-07-04-hang-seng-tech-index-expansion/001.mp3"
+    },
+    {
+      "en": "The change took effect when the Hong Kong market opened.",
+      "zh": "这一变动在香港股市开盘时生效。",
+      "words": {
+        "effect": {
+          "zh": "生效（take effect）",
+          "pos": "n.",
+          "ipa": "/ɪˈfekt/"
+        }
+      },
+      "audio": "audio/2026-12-07-04-hang-seng-tech-index-expansion/002.mp3"
+    },
+    {
+      "en": "Twenty new companies joined the index that day.",
+      "zh": "当天有 20 家新公司被纳入该指数。",
+      "words": {
+        "joined": {
+          "zh": "加入",
+          "pos": "v.",
+          "ipa": "/dʒɔɪnd/"
+        }
+      },
+      "audio": "audio/2026-12-07-04-hang-seng-tech-index-expansion/003.mp3"
+    },
+    {
+      "en": "They include battery maker CATL and lidar firm Hesai.",
+      "zh": "其中包括电池制造商宁德时代和激光雷达公司禾赛。",
+      "words": {
+        "battery": {
+          "zh": "电池",
+          "pos": "n.",
+          "ipa": "/ˈbætəri/"
+        },
+        "lidar": {
+          "zh": "激光雷达",
+          "pos": "n.",
+          "ipa": "/ˈlaɪdɑːr/"
+        }
+      },
+      "audio": "audio/2026-12-07-04-hang-seng-tech-index-expansion/004.mp3"
+    },
+    {
+      "en": "The list also added chip and robot companies.",
+      "zh": "名单中还新增了芯片和机器人公司。",
+      "words": {
+        "chip": {
+          "zh": "芯片",
+          "pos": "n.",
+          "ipa": "/tʃɪp/"
+        }
+      },
+      "audio": "audio/2026-12-07-04-hang-seng-tech-index-expansion/005.mp3"
+    },
+    {
+      "en": "Most of these new names are hardware companies.",
+      "zh": "这些新公司大多是硬件企业。",
+      "words": {
+        "hardware": {
+          "zh": "硬件",
+          "pos": "n.",
+          "ipa": "/ˈhɑːrdwer/"
+        }
+      },
+      "audio": "audio/2026-12-07-04-hang-seng-tech-index-expansion/006.mp3"
+    },
+    {
+      "en": "The old 30 stocks still hold about 90 percent of the weight.",
+      "zh": "原有 30 只股票的权重仍约占九成。",
+      "words": {
+        "weight": {
+          "zh": "权重",
+          "pos": "n.",
+          "ipa": "/weɪt/"
+        },
+        "percent": {
+          "zh": "百分比",
+          "pos": "n.",
+          "ipa": "/pərˈsent/"
+        }
+      },
+      "audio": "audio/2026-12-07-04-hang-seng-tech-index-expansion/007.mp3"
+    },
+    {
+      "en": "The new 20 stocks hold about 10 percent.",
+      "zh": "新增的 20 只股票约占一成权重。",
+      "words": {},
+      "audio": "audio/2026-12-07-04-hang-seng-tech-index-expansion/008.mp3"
+    },
+    {
+      "en": "Funds that track the index must buy these new shares.",
+      "zh": "追踪该指数的基金必须买入这些新股。",
+      "words": {
+        "track": {
+          "zh": "追踪",
+          "pos": "v.",
+          "ipa": "/træk/"
+        },
+        "shares": {
+          "zh": "股票；股份",
+          "pos": "n.",
+          "ipa": "/ʃerz/"
+        }
+      },
+      "audio": "audio/2026-12-07-04-hang-seng-tech-index-expansion/009.mp3"
+    },
+    {
+      "en": "The index opened almost flat on December 7.",
+      "zh": "该指数 12 月 7 日开盘基本持平。",
+      "words": {
+        "flat": {
+          "zh": "持平的",
+          "pos": "adj.",
+          "ipa": "/flæt/"
+        }
+      },
+      "audio": "audio/2026-12-07-04-hang-seng-tech-index-expansion/010.mp3"
+    },
+    {
+      "en": "It rose 0.01 percent at the open in Hong Kong.",
+      "zh": "它在香港开盘时上涨 0.01%。",
+      "words": {
+        "rose": {
+          "zh": "上涨",
+          "pos": "v.",
+          "ipa": "/roʊz/"
+        }
+      },
+      "audio": "audio/2026-12-07-04-hang-seng-tech-index-expansion/011.mp3"
+    }
+  ]
+}
