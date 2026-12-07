@@ -1,0 +1,127 @@
+{
+  "title": "20261207 Wall Street Starts 23-Hour Trading",
+  "pronunciation": {
+    "nyse": "en-wai-es-ee",
+    "arca": "ar-kuh"
+  },
+  "sentences": [
+    {
+      "en": "Nasdaq began a new overnight trading session on December 6.",
+      "zh": "纳斯达克在 12 月 6 日启动了新的隔夜交易时段。",
+      "words": {
+        "overnight": {
+          "zh": "隔夜的",
+          "pos": "adj."
+        },
+        "session": {
+          "zh": "交易时段",
+          "pos": "n.",
+          "ipa": "/ˈseʃən/"
+        }
+      },
+      "explanation": "来源：纳斯达克（纳斯达克官网），2026-12-07。\n\n**背景**：纽约证券交易所旗下的 NYSE Arca 也同日启用同一时间表。",
+      "audio": "audio/2026-12-07-07-us-market-23-hour-trading/001.mp3"
+    },
+    {
+      "en": "The session runs from 9 p.m. to 4 a.m. Eastern Time.",
+      "zh": "这一时段从美东时间晚上 9 点运行到凌晨 4 点。",
+      "words": {},
+      "audio": "audio/2026-12-07-07-us-market-23-hour-trading/002.mp3"
+    },
+    {
+      "en": "Nasdaq is a major United States stock exchange.",
+      "zh": "纳斯达克是美国主要的股票交易所之一。",
+      "words": {
+        "exchange": {
+          "zh": "交易所",
+          "pos": "n.",
+          "ipa": "/ɪksˈtʃeɪndʒ/"
+        }
+      },
+      "audio": "audio/2026-12-07-07-us-market-23-hour-trading/003.mp3"
+    },
+    {
+      "en": "NYSE Arca, another exchange, started the same schedule.",
+      "zh": "另一家交易所 NYSE Arca 也启用了同样的时间安排。",
+      "words": {
+        "schedule": {
+          "zh": "时间安排",
+          "pos": "n.",
+          "ipa": "/ˈskedʒuːl/"
+        }
+      },
+      "audio": "audio/2026-12-07-07-us-market-23-hour-trading/004.mp3"
+    },
+    {
+      "en": "Together with old extended hours, the market now trades 23 hours a day.",
+      "zh": "加上原有的延长时段，美股现在每天交易 23 小时。",
+      "words": {
+        "extended": {
+          "zh": "延长的",
+          "pos": "adj.",
+          "ipa": "/ɪkˈstendɪd/"
+        }
+      },
+      "audio": "audio/2026-12-07-07-us-market-23-hour-trading/005.mp3"
+    },
+    {
+      "en": "Trading runs five days a week, from Sunday evening to Friday evening.",
+      "zh": "每周交易五天，从周日晚上持续到周五晚上。",
+      "words": {},
+      "audio": "audio/2026-12-07-07-us-market-23-hour-trading/006.mp3"
+    },
+    {
+      "en": "A one-hour pause from 8 to 9 p.m. comes before each new session.",
+      "zh": "每个新时段开始前，晚上 8 点到 9 点有一小时暂停。",
+      "words": {
+        "pause": {
+          "zh": "暂停",
+          "pos": "n.",
+          "ipa": "/pɔːz/"
+        }
+      },
+      "audio": "audio/2026-12-07-07-us-market-23-hour-trading/007.mp3"
+    },
+    {
+      "en": "Regular trading still runs from 9:30 a.m. to 4 p.m.",
+      "zh": "常规交易时段仍然是上午 9 点 30 分到下午 4 点。",
+      "words": {
+        "regular": {
+          "zh": "常规的",
+          "pos": "adj.",
+          "ipa": "/ˈreɡjələr/"
+        }
+      },
+      "audio": "audio/2026-12-07-07-us-market-23-hour-trading/008.mp3"
+    },
+    {
+      "en": "The exchange says the extra hours give more people access to United States stocks.",
+      "zh": "交易所表示，延长的时段让更多人能交易美国股票。",
+      "words": {
+        "access": {
+          "zh": "进入；交易机会",
+          "pos": "n.",
+          "ipa": "/ˈækses/"
+        }
+      },
+      "audio": "audio/2026-12-07-07-us-market-23-hour-trading/009.mp3"
+    },
+    {
+      "en": "It also says investor protection rules stay the same.",
+      "zh": "它同时表示，投资者保护规则保持不变。",
+      "words": {
+        "investor": {
+          "zh": "投资者",
+          "pos": "n.",
+          "ipa": "/ɪnˈvestər/"
+        },
+        "protection": {
+          "zh": "保护",
+          "pos": "n.",
+          "ipa": "/prəˈtekʃən/"
+        }
+      },
+      "audio": "audio/2026-12-07-07-us-market-23-hour-trading/010.mp3"
+    }
+  ]
+}

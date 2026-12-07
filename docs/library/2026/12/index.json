@@ -35,7 +35,17 @@
       "title": "20261207 Robot Chip Maker Ships 10 Million",
       "level": "B1",
       "file": "2026-12-07-05-drobotics-chip-shipments.json"
+    },
+    {
+      "title": "20261207 Hacker Breaks Into NHN Cloud Data Center",
+      "level": "B1",
+      "file": "2026-12-07-06-nhn-cloud-gwangju-breach.json"
+    },
+    {
+      "title": "20261207 Wall Street Starts 23-Hour Trading",
+      "level": "B1",
+      "file": "2026-12-07-07-us-market-23-hour-trading.json"
     }
   ],
-  "articleCount": 7
+  "articleCount": 9
 }

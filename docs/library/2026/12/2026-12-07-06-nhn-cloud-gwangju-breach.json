@@ -1,0 +1,144 @@
+{
+  "title": "20261207 Hacker Breaks Into NHN Cloud Data Center",
+  "pronunciation": {
+    "nhn": "en-aitch-en",
+    "gwangju": "gwahng-joo",
+    "kisa": "kee-sah"
+  },
+  "sentences": [
+    {
+      "en": "A hacker broke into the data center of NHN Cloud in South Korea.",
+      "zh": "一名黑客侵入了韩国 NHN Cloud 的数据中心。",
+      "words": {
+        "hacker": {
+          "zh": "黑客",
+          "pos": "n.",
+          "ipa": "/ˈhækər/"
+        }
+      },
+      "explanation": "来源：NHN Cloud（The Elec），2026-12-07。\n\n**背景**：NHN Cloud 是韩国主要的云服务商，出事的是其光州数据中心。",
+      "shot": "shots/2026-12-07-06-nhn-cloud-gwangju-breach/001.jpg",
+      "audio": "audio/2026-12-07-06-nhn-cloud-gwangju-breach/001.mp3"
+    },
+    {
+      "en": "The company announced the breach on December 6.",
+      "zh": "公司在 12 月 6 日公布了这起入侵事件。",
+      "words": {
+        "breach": {
+          "zh": "入侵；安全事件",
+          "pos": "n.",
+          "ipa": "/briːtʃ/"
+        }
+      },
+      "audio": "audio/2026-12-07-06-nhn-cloud-gwangju-breach/002.mp3"
+    },
+    {
+      "en": "The attacker used a flaw in an Nvidia GPU driver.",
+      "zh": "攻击者利用的是一处英伟达 GPU 驱动漏洞。",
+      "words": {
+        "flaw": {
+          "zh": "漏洞；缺陷",
+          "pos": "n.",
+          "ipa": "/flɔː/"
+        }
+      },
+      "audio": "audio/2026-12-07-06-nhn-cloud-gwangju-breach/003.mp3"
+    },
+    {
+      "en": "A GPU driver is software that lets a computer use a graphics chip.",
+      "zh": "GPU 驱动是让计算机使用图形芯片的软件。",
+      "words": {},
+      "audio": "audio/2026-12-07-06-nhn-cloud-gwangju-breach/004.mp3"
+    },
+    {
+      "en": "The flaw let the attacker reach the hypervisor.",
+      "zh": "这个漏洞让攻击者进入了虚拟机监控程序。",
+      "words": {
+        "hypervisor": {
+          "zh": "虚拟机监控程序",
+          "pos": "n.",
+          "ipa": "/ˈhaɪpərvaɪzər/"
+        }
+      },
+      "audio": "audio/2026-12-07-06-nhn-cloud-gwangju-breach/005.mp3"
+    },
+    {
+      "en": "A hypervisor is software that splits one server into several virtual machines.",
+      "zh": "虚拟机监控程序可以把一台服务器拆成多台虚拟服务器。",
+      "words": {},
+      "audio": "audio/2026-12-07-06-nhn-cloud-gwangju-breach/006.mp3"
+    },
+    {
+      "en": "Some customer servers on that machine showed traces of outside communication.",
+      "zh": "那台机器上的一些客户服务器出现了对外通信的痕迹。",
+      "words": {
+        "traces": {
+          "zh": "痕迹",
+          "pos": "n.",
+          "ipa": "/ˈtreɪsɪz/"
+        }
+      },
+      "audio": "audio/2026-12-07-06-nhn-cloud-gwangju-breach/007.mp3"
+    },
+    {
+      "en": "NHN Cloud said it has found no leak of personal data so far.",
+      "zh": "NHN Cloud 表示，目前没有发现个人信息泄露。",
+      "words": {
+        "personal": {
+          "zh": "个人的",
+          "pos": "adj.",
+          "ipa": "/ˈpɜːrsənl/"
+        }
+      },
+      "audio": "audio/2026-12-07-06-nhn-cloud-gwangju-breach/008.mp3"
+    },
+    {
+      "en": "The company blocked the attack addresses and isolated the affected machines.",
+      "zh": "公司封禁了攻击所用地址，并隔离了受影响的机器。",
+      "words": {
+        "isolated": {
+          "zh": "隔离",
+          "pos": "v.",
+          "ipa": "/ˈaɪsəleɪtɪd/"
+        }
+      },
+      "audio": "audio/2026-12-07-06-nhn-cloud-gwangju-breach/009.mp3"
+    },
+    {
+      "en": "It also revoked stolen permissions and reported the case to KISA.",
+      "zh": "它还撤销了被盗用的权限，并向韩国互联网振兴院（KISA）报告。",
+      "words": {
+        "revoked": {
+          "zh": "撤销",
+          "pos": "v.",
+          "ipa": "/rɪˈvoʊkt/"
+        },
+        "permissions": {
+          "zh": "权限",
+          "pos": "n.",
+          "ipa": "/pərˈmɪʃənz/"
+        }
+      },
+      "audio": "audio/2026-12-07-06-nhn-cloud-gwangju-breach/010.mp3"
+    },
+    {
+      "en": "The Gwangju center opened in October 2023 and serves AI companies.",
+      "zh": "光州数据中心于 2023 年 10 月启用，为 AI 企业提供服务。",
+      "words": {},
+      "shot": "shots/2026-12-07-06-nhn-cloud-gwangju-breach/001.jpg",
+      "audio": "audio/2026-12-07-06-nhn-cloud-gwangju-breach/011.mp3"
+    },
+    {
+      "en": "It is the third cyber incident at NHN units since November.",
+      "zh": "这是 11 月以来 NHN 旗下机构发生的第三起网络安全事件。",
+      "words": {
+        "incident": {
+          "zh": "事件",
+          "pos": "n.",
+          "ipa": "/ˈɪnsɪdənt/"
+        }
+      },
+      "audio": "audio/2026-12-07-06-nhn-cloud-gwangju-breach/012.mp3"
+    }
+  ]
+}
