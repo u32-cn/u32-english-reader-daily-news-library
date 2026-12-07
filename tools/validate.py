@@ -19,6 +19,7 @@ WORD_RE = re.compile(r"[A-Za-z][A-Za-z'-]*")
 errors: list[str] = []
 warnings: list[str] = []
 audio_sentences = 0
+shot_sentences = 0
 all_sentences = 0
 
 
@@ -31,7 +32,7 @@ def load(path: Path):
 
 
 def check_article(path: Path) -> int:
-    global audio_sentences, all_sentences
+    global audio_sentences, shot_sentences, all_sentences
     rel = path.relative_to(DOCS)
     data = load(path)
     if data is None:
@@ -55,6 +56,14 @@ def check_article(path: Path) -> int:
                 errors.append(f"{rel}: 第 {i + 1} 句 audio 文件不存在 -> {audio}")
             else:
                 audio_sentences += 1
+        shot = s.get("shot")
+        if shot is not None:
+            if not isinstance(shot, str) or not shot.strip():
+                errors.append(f"{rel}: 第 {i + 1} 句 shot 必须是非空字符串")
+            elif not (path.parent / shot).exists():
+                errors.append(f"{rel}: 第 {i + 1} 句 shot 文件不存在 -> {shot}")
+            else:
+                shot_sentences += 1
         words = WORD_RE.findall(en)
         total_words += len(words)
         if len(words) > 14:
@@ -166,6 +175,7 @@ def report() -> int:
         print(f"ERROR {e}")
     if all_sentences:
         print(f"\n句音频：{audio_sentences} / {all_sentences} 句")
+        print(f"句配图：{shot_sentences} / {all_sentences} 句")
     print(f"{len(errors)} error, {len(warnings)} warning")
     return 1 if errors else 0
 

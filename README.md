@@ -13,8 +13,9 @@
 
 - 索引：`docs/library.json`（library v2 分层索引，根只存系列）
 - 结构：系列 = 年份，书 = 月份，文章 = 当天的每一条
-- 文章：`docs/library/<年>/<月>/<日期>-<序号>-<slug>.json`，格式为 [en-reader/v1](https://github.com/u32-cn/u32-english-reader-official-library/blob/main/docs/README.md)（`title` + `sentences[{en, zh, words, explanation, audio}]`）
+- 文章：`docs/library/<年>/<月>/<日期>-<序号>-<slug>.json`，格式为 [en-reader/v1](https://github.com/u32-cn/u32-english-reader-official-library/blob/main/docs/README.md)（`title` + `sentences[{en, zh, words, explanation, audio, shot}]`）
 - 句音频：`docs/library/<年>/<月>/audio/<文章名>/NNN.mp3`，每句一个，相对 JSON 路径写在 `sentences[].audio`
+- 句配图：`docs/library/<年>/<月>/shots/<文章名>/NNN.jpg`，选填，相对 JSON 路径写在 `sentences[].shot`；同一张图可被多句共用
 
 ## 写稿
 
@@ -31,9 +32,10 @@
 1. 按 `news-guide.md` 改写，按 `prompt.txt` 转 JSON
 2. 放到 `docs/library/<年>/<月>/YYYY-MM-DD-NN-slug.json`
 3. 在该月 `index.json` 的 `articles` 追加一条（`title` / `level` / `file`）
-4. `$env:MIMO_API_KEY="sk-..."` 后跑 `python tools/gen_audio.py --all`，给新文章补逐句音频（已有的自动跳过）
-5. `python tools/validate.py --write` 回填计数并校验
-6. `git commit && git push`
+4. 原文有图则下载并转 320 宽 JPEG 存 `shots/<文章名>/`，给对得上的句子写 `shot`
+5. `$env:MIMO_API_KEY="sk-..."` 后跑 `python tools/gen_audio.py --all`，给新文章补逐句音频（已有的自动跳过）
+6. `python tools/validate.py --write` 回填计数并校验
+7. `git commit && git push`
 
 ## 句音频（audio）
 
@@ -57,6 +59,15 @@ python tools/gen_audio.py docs/library/2026/12/2026-12-06-02-ai-quantum-security
 - 只追加 `audio` 字段，`en/zh/words/explanation` 一个字节都不动，缩进与换行沿用原文
 - mp3 在且字段已写 → 跳过；中断后直接重跑
 - 单句重试 3 次，最终失败只记日志、不写字段（阅读器回退系统语音），不阻塞其余句子
+
+## 句配图（shot）
+
+原文带图才配图，没图则整篇不写 `shot`。规范见 `news-guide.md` 第 10 节。
+
+- 图片只取该条新闻原文页面（`og:image` 或正文首图），跳过 logo、图标、广告、头像
+- 统一转 **320 px 宽、JPEG q82**（硬上限 512 px），放 `shots/<文章名>/NNN.jpg`，`NNN` 取该图首次出现的句序号
+- **一张图可供多句共用**，多句写同一个 `shot` 路径，不要重复存图或硬凑一句一图
+- 画面对不上、下载失败或防盗链就省略，`validate.py` 会校验 `shot` 指向的文件是否存在
 
 ## 校验
 
