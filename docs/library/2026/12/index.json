@@ -55,7 +55,17 @@
       "title": "20261207 Tesla and SpaceX End Merger Talks",
       "level": "B1",
       "file": "2026-12-08-02-tesla-spacex-merger-end.json"
+    },
+    {
+      "title": "20261208 SK Hynix Puts Maths Inside Memory",
+      "level": "B1",
+      "file": "2026-12-08-03-sk-hynix-in-memory-computing.json"
+    },
+    {
+      "title": "20261208 Tech Stocks Drag Down U.S. Markets",
+      "level": "B1",
+      "file": "2026-12-08-04-us-stocks-close-lower.json"
     }
   ],
-  "articleCount": 11
+  "articleCount": 13
 }

@@ -1,0 +1,109 @@
+{
+  "title": "20261208 Tech Stocks Drag Down U.S. Markets",
+  "pronunciation": {},
+  "sentences": [
+    {
+      "en": "United States stocks fell on December 7 as big tech shares dropped.",
+      "zh": "12 月 7 日，美国股市因大型科技股下跌而走低。",
+      "words": {
+        "dropped": {
+          "zh": "下跌",
+          "pos": "v.",
+          "ipa": "/drɑːpt/"
+        }
+      },
+      "explanation": "来源：纳斯达克、纽约证券交易所（财联社、YTN），2026-12-08。",
+      "audio": "audio/2026-12-08-04-us-stocks-close-lower/001.mp3"
+    },
+    {
+      "en": "The Nasdaq composite lost 1.49 percent to 23,826.04.",
+      "zh": "纳斯达克综合指数下跌 1.49%，收于 23,826.04 点。",
+      "words": {
+        "composite": {
+          "zh": "综合指数",
+          "pos": "n.",
+          "ipa": "/kəmˈpɑːzɪt/"
+        }
+      },
+      "audio": "audio/2026-12-08-04-us-stocks-close-lower/002.mp3"
+    },
+    {
+      "en": "The S&P 500 fell 1.02 percent to 7,222.54.",
+      "zh": "标普 500 指数下跌 1.02%，收于 7,222.54 点。",
+      "words": {},
+      "audio": "audio/2026-12-08-04-us-stocks-close-lower/003.mp3"
+    },
+    {
+      "en": "The Dow Jones Industrial Average dropped 0.67 percent to 50,420.61.",
+      "zh": "道琼斯工业平均指数下跌 0.67%，收于 50,420.61 点。",
+      "words": {},
+      "audio": "audio/2026-12-08-04-us-stocks-close-lower/004.mp3"
+    },
+    {
+      "en": "Nvidia fell 5.72 percent to $130.87.",
+      "zh": "英伟达下跌 5.72%，收于 130.87 美元。",
+      "words": {},
+      "audio": "audio/2026-12-08-04-us-stocks-close-lower/005.mp3"
+    },
+    {
+      "en": "That was its fourth straight losing day, a 16.3 percent drop.",
+      "zh": "这是它连续第四个下跌日，累计跌幅 16.3%。",
+      "words": {
+        "straight": {
+          "zh": "连续的",
+          "pos": "adj.",
+          "ipa": "/streɪt/"
+        }
+      },
+      "audio": "audio/2026-12-08-04-us-stocks-close-lower/006.mp3"
+    },
+    {
+      "en": "The chip maker delayed a quarterly report after finding weak controls.",
+      "zh": "这家芯片厂商在发现内部控制薄弱后推迟了季报。",
+      "words": {
+        "delayed": {
+          "zh": "推迟",
+          "pos": "v.",
+          "ipa": "/dɪˈleɪd/"
+        }
+      },
+      "audio": "audio/2026-12-08-04-us-stocks-close-lower/007.mp3"
+    },
+    {
+      "en": "Tesla dropped 10.36 percent after it ended merger talks with SpaceX.",
+      "zh": "特斯拉在终止与 SpaceX 的合并谈判后下跌 10.36%。",
+      "words": {},
+      "audio": "audio/2026-12-08-04-us-stocks-close-lower/008.mp3"
+    },
+    {
+      "en": "The Philadelphia Semiconductor Index fell 3.96 percent.",
+      "zh": "费城半导体指数下跌 3.96%。",
+      "words": {},
+      "audio": "audio/2026-12-08-04-us-stocks-close-lower/009.mp3"
+    },
+    {
+      "en": "Meta rose more than 4 percent, while Microsoft and Apple gained over 1 percent.",
+      "zh": "Meta 涨超 4%，微软和苹果涨超 1%。",
+      "words": {
+        "gained": {
+          "zh": "上涨",
+          "pos": "v.",
+          "ipa": "/ɡeɪnd/"
+        }
+      },
+      "audio": "audio/2026-12-08-04-us-stocks-close-lower/010.mp3"
+    },
+    {
+      "en": "Several banks cut their price targets for Nvidia this week.",
+      "zh": "本周多家银行下调了英伟达的目标价。",
+      "words": {
+        "targets": {
+          "zh": "目标价",
+          "pos": "n.",
+          "ipa": "/ˈtɑːrɡɪts/"
+        }
+      },
+      "audio": "audio/2026-12-08-04-us-stocks-close-lower/011.mp3"
+    }
+  ]
+}

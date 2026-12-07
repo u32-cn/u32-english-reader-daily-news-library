@@ -1,0 +1,137 @@
+{
+  "title": "20261208 SK Hynix Puts Maths Inside Memory",
+  "pronunciation": {
+    "hynix": "hai-niks",
+    "hbm": "aitch-bee-em"
+  },
+  "sentences": [
+    {
+      "en": "SK Hynix is studying a new design for its next memory chips.",
+      "zh": "SK 海力士正在研究下一代内存芯片的新设计。",
+      "words": {
+        "studying": {
+          "zh": "研究",
+          "pos": "v.",
+          "ipa": "/ˈstʌdiɪŋ/"
+        }
+      },
+      "explanation": "来源：SK海力士（第一财经、朝鲜日报），2026-12-08。\n\n**背景**：消息来自行业人士，公司尚未公布这代产品的推出时间。",
+      "shot": "shots/2026-12-08-03-sk-hynix-in-memory-computing/001.jpg",
+      "audio": "audio/2026-12-08-03-sk-hynix-in-memory-computing/001.mp3"
+    },
+    {
+      "en": "The company makes HBM, or high bandwidth memory, for AI chips.",
+      "zh": "该公司为 AI 芯片生产 HBM（高带宽内存）。",
+      "words": {},
+      "shot": "shots/2026-12-08-03-sk-hynix-in-memory-computing/001.jpg",
+      "audio": "audio/2026-12-08-03-sk-hynix-in-memory-computing/002.mp3"
+    },
+    {
+      "en": "HBM stacks many memory chips and sends data to a GPU.",
+      "zh": "HBM 把多层存储芯片叠在一起，再把数据送到 GPU。",
+      "words": {
+        "stacks": {
+          "zh": "层叠；堆叠",
+          "pos": "v.",
+          "ipa": "/stæks/"
+        }
+      },
+      "audio": "audio/2026-12-08-03-sk-hynix-in-memory-computing/003.mp3"
+    },
+    {
+      "en": "A GPU is a chip that does most AI work.",
+      "zh": "GPU 是承担大部分 AI 运算的芯片。",
+      "words": {
+        "gpu": {
+          "zh": "图形处理器",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-08-03-sk-hynix-in-memory-computing/004.mp3"
+    },
+    {
+      "en": "The new plan adds simple computing to the memory itself.",
+      "zh": "新方案把简单运算加进内存本身。",
+      "words": {
+        "computing": {
+          "zh": "计算",
+          "pos": "n.",
+          "ipa": "/kəmˈpjuːtɪŋ/"
+        }
+      },
+      "audio": "audio/2026-12-08-03-sk-hynix-in-memory-computing/005.mp3"
+    },
+    {
+      "en": "This work would sit in the base die, the bottom layer of HBM.",
+      "zh": "这部分功能会放在基底芯片，也就是 HBM 最底层。",
+      "words": {
+        "base": {
+          "zh": "基底",
+          "pos": "n.",
+          "ipa": "/beɪs/"
+        }
+      },
+      "audio": "audio/2026-12-08-03-sk-hynix-in-memory-computing/006.mp3"
+    },
+    {
+      "en": "Memory would handle easy sums, and the GPU would handle hard ones.",
+      "zh": "内存负责简单运算，GPU 负责复杂运算。",
+      "words": {
+        "handle": {
+          "zh": "处理",
+          "pos": "v.",
+          "ipa": "/ˈhændl/"
+        }
+      },
+      "audio": "audio/2026-12-08-03-sk-hynix-in-memory-computing/007.mp3"
+    },
+    {
+      "en": "Most AI answers come from simple multiply-and-add steps.",
+      "zh": "AI 给出的答案大多来自简单的乘法再相加步骤。",
+      "words": {
+        "multiply": {
+          "zh": "相乘",
+          "pos": "v.",
+          "ipa": "/ˈmʌltɪplaɪ/"
+        }
+      },
+      "audio": "audio/2026-12-08-03-sk-hynix-in-memory-computing/008.mp3"
+    },
+    {
+      "en": "Moving less data should save power and raise speed.",
+      "zh": "减少数据搬运，既能省电也能提速。",
+      "words": {
+        "raise": {
+          "zh": "提高",
+          "pos": "v.",
+          "ipa": "/reɪz/"
+        }
+      },
+      "audio": "audio/2026-12-08-03-sk-hynix-in-memory-computing/009.mp3"
+    },
+    {
+      "en": "It may also ease the heat problem, industry sources say.",
+      "zh": "业内人士称，这还可能缓解散热难题。",
+      "words": {
+        "ease": {
+          "zh": "缓解",
+          "pos": "v.",
+          "ipa": "/iːz/"
+        }
+      },
+      "audio": "audio/2026-12-08-03-sk-hynix-in-memory-computing/010.mp3"
+    },
+    {
+      "en": "The company has not announced a launch date for this design.",
+      "zh": "公司尚未公布这一设计的上市时间。",
+      "words": {},
+      "audio": "audio/2026-12-08-03-sk-hynix-in-memory-computing/011.mp3"
+    },
+    {
+      "en": "HBM is now a key part of AI data centres.",
+      "zh": "HBM 如今是 AI 数据中心的关键部件。",
+      "words": {},
+      "audio": "audio/2026-12-08-03-sk-hynix-in-memory-computing/012.mp3"
+    }
+  ]
+}
