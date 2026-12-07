@@ -1,0 +1,107 @@
+{
+  "title": "20261207 Meta Brings Muse to Europe",
+  "pronunciation": {
+    "muse": "myooz"
+  },
+  "sentences": [
+    {
+      "en": "Meta launched its personal AI agent Muse in the European Union on December 7.",
+      "zh": "Meta 于 12 月 7 日在欧盟推出个人 AI 智能体 Muse。",
+      "words": {
+        "agent": {
+          "zh": "智能体；代理程序",
+          "pos": "n.",
+          "ipa": "/ˈeɪdʒənt/"
+        }
+      },
+      "explanation": "来源：Meta（路透社），2026-12-07。\n\n**背景**：Muse 此前已在英国上线，这次扩展到了欧盟市场。",
+      "shot": "shots/2026-12-08-01-meta-muse-eu/001.jpg",
+      "audio": "audio/2026-12-08-01-meta-muse-eu/001.mp3"
+    },
+    {
+      "en": "The service is open to people aged 18 and over.",
+      "zh": "该服务面向 18 岁及以上用户开放。",
+      "words": {},
+      "audio": "audio/2026-12-08-01-meta-muse-eu/002.mp3"
+    },
+    {
+      "en": "Users can get it on iOS, Android and the website muse.ai.",
+      "zh": "用户可以通过 iOS、安卓应用和 muse.ai 网站使用。",
+      "words": {},
+      "audio": "audio/2026-12-08-01-meta-muse-eu/003.mp3"
+    },
+    {
+      "en": "AI, or artificial intelligence, here means software that acts for the user.",
+      "zh": "这里的 AI（人工智能）指的是能替用户做事的软件。",
+      "words": {},
+      "audio": "audio/2026-12-08-01-meta-muse-eu/004.mp3"
+    },
+    {
+      "en": "Muse is free, and paid plans add more usage.",
+      "zh": "Muse 免费使用，付费订阅可以获得更多额度。",
+      "words": {
+        "plans": {
+          "zh": "套餐；订阅方案",
+          "pos": "n.",
+          "ipa": "/plænz/"
+        }
+      },
+      "audio": "audio/2026-12-08-01-meta-muse-eu/005.mp3"
+    },
+    {
+      "en": "It can book travel and send emails for the user.",
+      "zh": "它可以替用户订行程、发邮件。",
+      "words": {},
+      "shot": "shots/2026-12-08-01-meta-muse-eu/001.jpg",
+      "audio": "audio/2026-12-08-01-meta-muse-eu/006.mp3"
+    },
+    {
+      "en": "Each Muse runs in its own virtual computer in the cloud.",
+      "zh": "每个 Muse 都在云端独立的虚拟电脑中运行。",
+      "words": {
+        "virtual": {
+          "zh": "虚拟的",
+          "pos": "adj.",
+          "ipa": "/ˈvɜːrtʃuəl/"
+        }
+      },
+      "audio": "audio/2026-12-08-01-meta-muse-eu/007.mp3"
+    },
+    {
+      "en": "Meta says it does not share these talks with its advertising systems.",
+      "zh": "Meta 表示，不会把这些对话共享给广告系统。",
+      "words": {
+        "advertising": {
+          "zh": "广告",
+          "pos": "n.",
+          "ipa": "/ˈædvərtaɪzɪŋ/"
+        }
+      },
+      "audio": "audio/2026-12-08-01-meta-muse-eu/008.mp3"
+    },
+    {
+      "en": "Meta launched Muse on September 8, and downloads have reached millions.",
+      "zh": "Meta 在 9 月 8 日推出 Muse，下载量已达数百万。",
+      "words": {
+        "downloads": {
+          "zh": "下载量",
+          "pos": "n.",
+          "ipa": "/ˈdaʊnloʊdz/"
+        }
+      },
+      "audio": "audio/2026-12-08-01-meta-muse-eu/009.mp3"
+    },
+    {
+      "en": "The company plans to bring Muse to its AI glasses in Europe soon.",
+      "zh": "公司计划不久后让 Muse 支持其在欧洲的 AI 眼镜。",
+      "words": {
+        "glasses": {
+          "zh": "眼镜",
+          "pos": "n.",
+          "ipa": "/ˈɡlæsɪz/"
+        }
+      },
+      "audio": "audio/2026-12-08-01-meta-muse-eu/010.mp3"
+    }
+  ]
+}

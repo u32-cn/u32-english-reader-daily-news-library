@@ -1,0 +1,106 @@
+{
+  "title": "20261207 Tesla and SpaceX End Merger Talks",
+  "pronunciation": {
+    "tesla": "tes-luh",
+    "spacex": "space-ex"
+  },
+  "sentences": [
+    {
+      "en": "Tesla and SpaceX ended talks about a possible merger on December 7.",
+      "zh": "特斯拉与 SpaceX 在 12 月 7 日终止了可能的合并谈判。",
+      "words": {
+        "merger": {
+          "zh": "合并",
+          "pos": "n.",
+          "ipa": "/ˈmɜːrdʒər/"
+        }
+      },
+      "explanation": "来源：特斯拉、SpaceX（新华社），2026-12-07。\n\n**背景**：两家公司都由埃隆·马斯克担任首席执行官，谈判在 10 月公开。",
+      "audio": "audio/2026-12-08-02-tesla-spacex-merger-end/001.mp3"
+    },
+    {
+      "en": "Both companies said they could not agree on price and other terms.",
+      "zh": "两家公司表示，双方未能就价格和其他条款达成一致。",
+      "words": {
+        "terms": {
+          "zh": "条款",
+          "pos": "n.",
+          "ipa": "/tɜːrmz/"
+        }
+      },
+      "audio": "audio/2026-12-08-02-tesla-spacex-merger-end/002.mp3"
+    },
+    {
+      "en": "Each company had a special committee for the talks, and both are now closed.",
+      "zh": "两家公司各设一个特别委员会负责谈判，如今都已解散。",
+      "words": {
+        "committee": {
+          "zh": "委员会",
+          "pos": "n.",
+          "ipa": "/kəˈmɪti/"
+        }
+      },
+      "audio": "audio/2026-12-08-02-tesla-spacex-merger-end/003.mp3"
+    },
+    {
+      "en": "Elon Musk is the chief executive of both companies.",
+      "zh": "埃隆·马斯克是两家公司的首席执行官。",
+      "words": {},
+      "audio": "audio/2026-12-08-02-tesla-spacex-merger-end/004.mp3"
+    },
+    {
+      "en": "He confirmed the two committees in October.",
+      "zh": "他在 10 月确认了这两个委员会的存在。",
+      "words": {
+        "confirmed": {
+          "zh": "确认",
+          "pos": "v.",
+          "ipa": "/kənˈfɜːrmd/"
+        }
+      },
+      "audio": "audio/2026-12-08-02-tesla-spacex-merger-end/005.mp3"
+    },
+    {
+      "en": "A deal would have joined cars, rockets and AI in one company.",
+      "zh": "若交易达成，汽车、火箭与 AI 业务将并入同一家公司。",
+      "words": {},
+      "audio": "audio/2026-12-08-02-tesla-spacex-merger-end/006.mp3"
+    },
+    {
+      "en": "Tesla shares fell more than 12 percent after the market opened.",
+      "zh": "特斯拉股价在开盘后下跌超过 12%。",
+      "words": {
+        "shares": {
+          "zh": "股票；股价",
+          "pos": "n.",
+          "ipa": "/ʃerz/"
+        }
+      },
+      "audio": "audio/2026-12-08-02-tesla-spacex-merger-end/007.mp3"
+    },
+    {
+      "en": "SpaceX shares fell more than 2 percent.",
+      "zh": "SpaceX 股价下跌超过 2%。",
+      "words": {},
+      "audio": "audio/2026-12-08-02-tesla-spacex-merger-end/008.mp3"
+    },
+    {
+      "en": "Tesla said the sides valued the business differently.",
+      "zh": "特斯拉称，双方对公司的估值看法不同。",
+      "words": {
+        "valued": {
+          "zh": "给……估值",
+          "pos": "v.",
+          "ipa": "/ˈvæljuːd/"
+        }
+      },
+      "audio": "audio/2026-12-08-02-tesla-spacex-merger-end/009.mp3"
+    },
+    {
+      "en": "Both companies said they will keep working on their own plans.",
+      "zh": "两家公司都表示，将继续推进各自的计划。",
+      "words": {},
+      "audio": "audio/2026-12-08-02-tesla-spacex-merger-end/010.mp3"
+    }
+  ]
+}

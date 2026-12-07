@@ -45,7 +45,17 @@
       "title": "20261207 Wall Street Starts 23-Hour Trading",
       "level": "B1",
       "file": "2026-12-07-07-us-market-23-hour-trading.json"
+    },
+    {
+      "title": "20261207 Meta Brings Muse to Europe",
+      "level": "B1",
+      "file": "2026-12-08-01-meta-muse-eu.json"
+    },
+    {
+      "title": "20261207 Tesla and SpaceX End Merger Talks",
+      "level": "B1",
+      "file": "2026-12-08-02-tesla-spacex-merger-end.json"
     }
   ],
-  "articleCount": 9
+  "articleCount": 11
 }
