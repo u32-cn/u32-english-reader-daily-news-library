@@ -1,0 +1,153 @@
+{
+  "title": "20261209 Google Launches Nano Banana 3",
+  "pronunciation": {
+    "banana": "buh-nah-nuh"
+  },
+  "sentences": [
+    {
+      "en": "Google released a new image model, Nano Banana 3, on December 8.",
+      "zh": "谷歌 12 月 8 日发布新的图像模型 Nano Banana 3。",
+      "words": {
+        "released": {
+          "zh": "发布",
+          "pos": "v.",
+          "ipa": "/rɪˈliːst/"
+        }
+      },
+      "explanation": "来源：Google（Google 官方博客），2026-12-08。谷歌称这是其目前最精确的图像模型，当日开始在全球多个产品中推出。",
+      "audio": "audio/2026-12-09-03-google-nano-banana-3/001.mp3"
+    },
+    {
+      "en": "It aims at professional image editing, the company said.",
+      "zh": "公司称该模型面向专业图像编辑。",
+      "words": {
+        "professional": {
+          "zh": "专业的",
+          "pos": "adj.",
+          "ipa": "/prəˈfeʃənl/"
+        }
+      },
+      "audio": "audio/2026-12-09-03-google-nano-banana-3/002.mp3"
+    },
+    {
+      "en": "The model can divide a picture into separate layers.",
+      "zh": "该模型可以把一张图拆成多个独立图层。",
+      "words": {
+        "divide": {
+          "zh": "拆分",
+          "pos": "v.",
+          "ipa": "/dɪˈvaɪd/"
+        },
+        "layers": {
+          "zh": "图层",
+          "pos": "n.",
+          "ipa": "/ˈleɪərz/"
+        }
+      },
+      "shot": "shots/2026-12-09-03-google-nano-banana-3/003.jpg",
+      "audio": "audio/2026-12-09-03-google-nano-banana-3/003.mp3"
+    },
+    {
+      "en": "Users can then edit one part and keep the rest unchanged.",
+      "zh": "用户随后可以只改一部分，其余保持不变。",
+      "words": {
+        "edit": {
+          "zh": "编辑",
+          "pos": "v.",
+          "ipa": "/ˈedɪt/"
+        }
+      },
+      "shot": "shots/2026-12-09-03-google-nano-banana-3/003.jpg",
+      "audio": "audio/2026-12-09-03-google-nano-banana-3/004.mp3"
+    },
+    {
+      "en": "They can pick an object by tapping, drawing or typing a prompt.",
+      "zh": "用户可以通过点按、涂画或输入提示词选中某个物体。",
+      "words": {
+        "object": {
+          "zh": "物体",
+          "pos": "n.",
+          "ipa": "/ˈɑːbdʒekt/"
+        },
+        "prompt": {
+          "zh": "提示词",
+          "pos": "n.",
+          "ipa": "/ˈprɑːmpt/"
+        }
+      },
+      "audio": "audio/2026-12-09-03-google-nano-banana-3/005.mp3"
+    },
+    {
+      "en": "Colors and fonts can change without affecting other areas.",
+      "zh": "颜色和字体可以修改，而不影响其他区域。",
+      "words": {
+        "fonts": {
+          "zh": "字体",
+          "pos": "n.",
+          "ipa": "/fɑːnts/"
+        }
+      },
+      "audio": "audio/2026-12-09-03-google-nano-banana-3/006.mp3"
+    },
+    {
+      "en": "It also makes images with transparent backgrounds.",
+      "zh": "它还能生成透明背景的图片。",
+      "words": {
+        "transparent": {
+          "zh": "透明的",
+          "pos": "adj.",
+          "ipa": "/trænˈsperənt/"
+        }
+      },
+      "audio": "audio/2026-12-09-03-google-nano-banana-3/007.mp3"
+    },
+    {
+      "en": "Users can export files in SVG, a format for editable graphics.",
+      "zh": "用户可以导出 SVG 文件，这是一种可编辑图形的格式。",
+      "words": {
+        "export": {
+          "zh": "导出",
+          "pos": "v.",
+          "ipa": "/ˈekspɔːrt/"
+        }
+      },
+      "audio": "audio/2026-12-09-03-google-nano-banana-3/008.mp3"
+    },
+    {
+      "en": "Every image carries an invisible SynthID watermark.",
+      "zh": "每张图片都带有不可见的 SynthID 水印。",
+      "words": {
+        "invisible": {
+          "zh": "不可见的",
+          "pos": "adj.",
+          "ipa": "/ɪnˈvɪzəbl/"
+        }
+      },
+      "audio": "audio/2026-12-09-03-google-nano-banana-3/009.mp3"
+    },
+    {
+      "en": "The model is available in the Gemini app and Google Search.",
+      "zh": "该模型已在 Gemini 应用和谷歌搜索中使用。",
+      "words": {
+        "available": {
+          "zh": "可用的",
+          "pos": "adj.",
+          "ipa": "/əˈveɪləbl/"
+        }
+      },
+      "audio": "audio/2026-12-09-03-google-nano-banana-3/010.mp3"
+    },
+    {
+      "en": "Google said users have made over 50 billion images with this family.",
+      "zh": "谷歌称用户已用该系列模型生成超过 500 亿张图片。",
+      "words": {},
+      "audio": "audio/2026-12-09-03-google-nano-banana-3/011.mp3"
+    },
+    {
+      "en": "The first Nano Banana model appeared in August 2025.",
+      "zh": "首个 Nano Banana 模型于 2025 年 8 月推出。",
+      "words": {},
+      "audio": "audio/2026-12-09-03-google-nano-banana-3/012.mp3"
+    }
+  ]
+}
