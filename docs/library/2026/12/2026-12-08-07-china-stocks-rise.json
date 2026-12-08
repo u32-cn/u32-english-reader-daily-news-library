@@ -1,0 +1,134 @@
+{
+  "title": "20261208 Chinese Stocks Rise Over One Percent",
+  "pronunciation": {},
+  "sentences": [
+    {
+      "en": "Chinese stocks rose on December 8, and all three indexes gained over 1 percent.",
+      "zh": "12 月 8 日 A 股上涨，三大指数涨幅均超过 1%。",
+      "words": {
+        "indexes": {
+          "zh": "指数",
+          "pos": "n.",
+          "ipa": "/ˈɪndeksɪz/"
+        },
+        "rose": {
+          "zh": "上涨",
+          "pos": "v.",
+          "ipa": "/roʊz/"
+        }
+      },
+      "explanation": "来源：中国经济网、证券时报（中国经济网），2026-12-08。当日三大指数低开高走，收盘全部上涨。",
+      "audio": "audio/2026-12-08-07-china-stocks-rise/001.mp3"
+    },
+    {
+      "en": "The Shanghai Composite gained 1.08 percent to 3,639.59.",
+      "zh": "上证指数上涨 1.08%，收于 3639.59 点。",
+      "words": {},
+      "audio": "audio/2026-12-08-07-china-stocks-rise/002.mp3"
+    },
+    {
+      "en": "The Shenzhen Component rose 1.59 percent to 10,768.18.",
+      "zh": "深证成指上涨 1.59%，收于 10768.18 点。",
+      "words": {},
+      "audio": "audio/2026-12-08-07-china-stocks-rise/003.mp3"
+    },
+    {
+      "en": "The ChiNext Index rose 1.51 percent to 2,335.84.",
+      "zh": "创业板指上涨 1.51%，收于 2335.84 点。",
+      "words": {},
+      "audio": "audio/2026-12-08-07-china-stocks-rise/004.mp3"
+    },
+    {
+      "en": "The Shanghai market alone traded 743.1 billion yuan.",
+      "zh": "仅沪市成交额就达 7431.42 亿元。",
+      "words": {
+        "market": {
+          "zh": "市场",
+          "pos": "n.",
+          "ipa": "/ˈmɑːrkɪt/"
+        }
+      },
+      "audio": "audio/2026-12-08-07-china-stocks-rise/005.mp3"
+    },
+    {
+      "en": "Turnover reached about 1.56 trillion yuan.",
+      "zh": "成交额约 1.56 万亿元。",
+      "words": {
+        "turnover": {
+          "zh": "成交额",
+          "pos": "n.",
+          "ipa": "/ˈtɜːrnoʊvər/"
+        }
+      },
+      "audio": "audio/2026-12-08-07-china-stocks-rise/006.mp3"
+    },
+    {
+      "en": "More than 5,200 stocks closed higher.",
+      "zh": "超过 5200 只个股收涨。",
+      "words": {},
+      "audio": "audio/2026-12-08-07-china-stocks-rise/007.mp3"
+    },
+    {
+      "en": "Precious metals led the gainers, with the sector up 6.23 percent.",
+      "zh": "贵金属板块领涨，涨幅 6.23%。",
+      "words": {
+        "precious": {
+          "zh": "贵重的",
+          "pos": "adj.",
+          "ipa": "/ˈpreʃəs/"
+        }
+      },
+      "shot": "shots/2026-12-08-07-china-stocks-rise/008.jpg",
+      "audio": "audio/2026-12-08-07-china-stocks-rise/008.mp3"
+    },
+    {
+      "en": "Military electronics and semiconductor shares also rose.",
+      "zh": "军工电子和半导体板块同样上涨。",
+      "words": {
+        "semiconductor": {
+          "zh": "半导体",
+          "pos": "n.",
+          "ipa": "/ˌsemikənˈdʌktər/"
+        }
+      },
+      "shot": "shots/2026-12-08-07-china-stocks-rise/008.jpg",
+      "audio": "audio/2026-12-08-07-china-stocks-rise/009.mp3"
+    },
+    {
+      "en": "Humanoid robot shares jumped, and several hit their daily limits.",
+      "zh": "人形机器人概念股大涨，多只涨停。",
+      "words": {
+        "humanoid": {
+          "zh": "人形的",
+          "pos": "adj.",
+          "ipa": "/ˈhjuːmənɔɪd/"
+        }
+      },
+      "audio": "audio/2026-12-08-07-china-stocks-rise/010.mp3"
+    },
+    {
+      "en": "The exchange limits how much a stock can move in one day.",
+      "zh": "交易所对个股单日涨跌幅设有上限。",
+      "words": {
+        "limits": {
+          "zh": "限制",
+          "pos": "v.",
+          "ipa": "/ˈlɪmɪts/"
+        }
+      },
+      "audio": "audio/2026-12-08-07-china-stocks-rise/011.mp3"
+    },
+    {
+      "en": "Liquor and bank shares fell.",
+      "zh": "白酒和银行股下跌。",
+      "words": {
+        "liquor": {
+          "zh": "白酒",
+          "pos": "n.",
+          "ipa": "/ˈlɪkər/"
+        }
+      },
+      "audio": "audio/2026-12-08-07-china-stocks-rise/012.mp3"
+    }
+  ]
+}

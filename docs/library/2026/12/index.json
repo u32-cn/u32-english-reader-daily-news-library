@@ -75,7 +75,17 @@
       "title": "20261208 Tech Firms Back Shared AI Agent Rules",
       "level": "B1",
       "file": "2026-12-08-06-ai-agent-context-standards.json"
+    },
+    {
+      "title": "20261208 Chinese Stocks Rise Over One Percent",
+      "level": "B1",
+      "file": "2026-12-08-07-china-stocks-rise.json"
+    },
+    {
+      "title": "20261208 HPC-AI Tech Value Hits 7.1 Billion Yuan",
+      "level": "B1",
+      "file": "2026-12-08-08-hpc-ai-tech-funding.json"
     }
   ],
-  "articleCount": 15
+  "articleCount": 17
 }

@@ -1,0 +1,131 @@
+{
+  "title": "20261208 HPC-AI Tech Value Hits 7.1 Billion Yuan",
+  "pronunciation": {
+    "hpc": "aitch-pee-see",
+    "colossal": "kuh-loh-sul",
+    "sora": "soh-ruh"
+  },
+  "sentences": [
+    {
+      "en": "HPC-AI Tech finished a new funding round, valuing the firm at 7.1 billion yuan.",
+      "zh": "潞晨科技完成新一轮融资，估值达 71 亿元人民币。",
+      "words": {
+        "funding": {
+          "zh": "融资",
+          "pos": "n.",
+          "ipa": "/ˈfʌndɪŋ/"
+        }
+      },
+      "explanation": "来源：潞晨科技（投资界、财联社），2026-12-08。公司成立于 2021 年，总部在北京。",
+      "audio": "audio/2026-12-08-08-hpc-ai-tech-funding/001.mp3"
+    },
+    {
+      "en": "The Beijing company announced the round on December 8.",
+      "zh": "这家北京公司于 12 月 8 日宣布本轮融资。",
+      "words": {
+        "announced": {
+          "zh": "宣布",
+          "pos": "v.",
+          "ipa": "/əˈnaʊnst/"
+        }
+      },
+      "audio": "audio/2026-12-08-08-hpc-ai-tech-funding/002.mp3"
+    },
+    {
+      "en": "Eleven investors joined the round, including OPPO.",
+      "zh": "本轮共有 11 家机构参与，包括 OPPO。",
+      "words": {
+        "investors": {
+          "zh": "投资者",
+          "pos": "n.",
+          "ipa": "/ɪnˈvestərz/"
+        }
+      },
+      "audio": "audio/2026-12-08-08-hpc-ai-tech-funding/003.mp3"
+    },
+    {
+      "en": "AI, or artificial intelligence, is the focus of the company.",
+      "zh": "AI（人工智能）是这家公司的业务重点。",
+      "words": {
+        "focus": {
+          "zh": "重点",
+          "pos": "n.",
+          "ipa": "/ˈfoʊkəs/"
+        }
+      },
+      "audio": "audio/2026-12-08-08-hpc-ai-tech-funding/004.mp3"
+    },
+    {
+      "en": "It builds tools for training and running large AI models.",
+      "zh": "它为大型 AI 模型的训练和运行提供工具。",
+      "words": {
+        "training": {
+          "zh": "训练",
+          "pos": "n.",
+          "ipa": "/ˈtreɪnɪŋ/"
+        }
+      },
+      "audio": "audio/2026-12-08-08-hpc-ai-tech-funding/005.mp3"
+    },
+    {
+      "en": "Its Colossal-AI framework is open source, and so is its Open-Sora model.",
+      "zh": "其 Colossal-AI 框架开源，Open-Sora 模型同样开源。",
+      "words": {
+        "framework": {
+          "zh": "框架",
+          "pos": "n.",
+          "ipa": "/ˈfreɪmwɜːrk/"
+        }
+      },
+      "audio": "audio/2026-12-08-08-hpc-ai-tech-funding/006.mp3"
+    },
+    {
+      "en": "The company will build infrastructure on Chinese chips.",
+      "zh": "公司将基于国产芯片建设基础设施。",
+      "words": {
+        "infrastructure": {
+          "zh": "基础设施",
+          "pos": "n.",
+          "ipa": "/ˌɪnfrəˈstrʌktʃər/"
+        }
+      },
+      "audio": "audio/2026-12-08-08-hpc-ai-tech-funding/007.mp3"
+    },
+    {
+      "en": "It plans to help clients train private models at lower cost.",
+      "zh": "它计划帮助客户以更低成本训练私有模型。",
+      "words": {
+        "private": {
+          "zh": "私有的",
+          "pos": "adj.",
+          "ipa": "/ˈpraɪvət/"
+        }
+      },
+      "audio": "audio/2026-12-08-08-hpc-ai-tech-funding/008.mp3"
+    },
+    {
+      "en": "Its cloud service adds popular new models within 24 hours.",
+      "zh": "其云服务可在 24 小时内上线热门新模型。",
+      "words": {
+        "popular": {
+          "zh": "热门的",
+          "pos": "adj.",
+          "ipa": "/ˈpɑːpjələr/"
+        }
+      },
+      "audio": "audio/2026-12-08-08-hpc-ai-tech-funding/009.mp3"
+    },
+    {
+      "en": "Founder You Yang thanked the old and new investors.",
+      "zh": "创始人尤洋感谢了新老股东。",
+      "words": {
+        "founder": {
+          "zh": "创始人",
+          "pos": "n.",
+          "ipa": "/ˈfaʊndər/"
+        }
+      },
+      "audio": "audio/2026-12-08-08-hpc-ai-tech-funding/010.mp3"
+    }
+  ]
+}
