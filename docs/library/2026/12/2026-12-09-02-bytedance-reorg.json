@@ -1,0 +1,136 @@
+{
+  "title": "20261209 ByteDance Puts Its CEO Over AI Models",
+  "pronunciation": {
+    "rubo": "roo-boh"
+  },
+  "sentences": [
+    {
+      "en": "ByteDance changed its organization on December 8 to focus on products and technology.",
+      "zh": "字节跳动 12 月 8 日调整组织架构，强调产品与技术驱动。",
+      "words": {
+        "organization": {
+          "zh": "组织架构",
+          "pos": "n.",
+          "ipa": "/ˌɔːrɡənəˈzeɪʃn/"
+        }
+      },
+      "explanation": "来源：字节跳动（界面新闻），2026-12-08。CEO 梁汝波在全员邮件中宣布此次调整。",
+      "shot": "shots/2026-12-09-02-bytedance-reorg/001.jpg",
+      "audio": "audio/2026-12-09-02-bytedance-reorg/001.mp3"
+    },
+    {
+      "en": "Its CEO, Liang Rubo, now also leads the large-model division.",
+      "zh": "公司 CEO 梁汝波兼任大模型部门负责人。",
+      "words": {
+        "division": {
+          "zh": "部门",
+          "pos": "n.",
+          "ipa": "/dɪˈvɪʒn/"
+        }
+      },
+      "shot": "shots/2026-12-09-02-bytedance-reorg/001.jpg",
+      "audio": "audio/2026-12-09-02-bytedance-reorg/002.mp3"
+    },
+    {
+      "en": "The division builds ByteDance's main AI, or artificial intelligence, models.",
+      "zh": "该部门负责研发字节跳动的主要人工智能模型。",
+      "words": {
+        "models": {
+          "zh": "模型",
+          "pos": "n.",
+          "ipa": "/ˈmɑːdlz/"
+        }
+      },
+      "audio": "audio/2026-12-09-02-bytedance-reorg/003.mp3"
+    },
+    {
+      "en": "Tan Dai, head of its creation service platform, now reports to Liang.",
+      "zh": "创造力服务平台负责人谭待改为向梁汝波汇报。",
+      "words": {
+        "reports": {
+          "zh": "汇报",
+          "pos": "v.",
+          "ipa": "/rɪˈpɔːrts/"
+        }
+      },
+      "audio": "audio/2026-12-09-02-bytedance-reorg/004.mp3"
+    },
+    {
+      "en": "The company also merged product, research and algorithm teams.",
+      "zh": "公司还把产品、研发和算法团队整合到一起。",
+      "words": {
+        "merged": {
+          "zh": "合并；整合",
+          "pos": "v.",
+          "ipa": "/mɜːrdʒd/"
+        },
+        "algorithm": {
+          "zh": "算法",
+          "pos": "n.",
+          "ipa": "/ˈælɡərɪðəm/"
+        }
+      },
+      "audio": "audio/2026-12-09-02-bytedance-reorg/005.mp3"
+    },
+    {
+      "en": "These teams serve Douyin, TikTok, Toutiao, Fanqie Novels and Hongguo.",
+      "zh": "这些团队服务于抖音、TikTok、头条、番茄小说和红果。",
+      "words": {},
+      "audio": "audio/2026-12-09-02-bytedance-reorg/006.mp3"
+    },
+    {
+      "en": "Zhi Ying, Liang Yuming and Liu Zuotao lead the merged teams.",
+      "zh": "支颖、梁宇明和刘作涛负责整合后的团队。",
+      "words": {},
+      "audio": "audio/2026-12-09-02-bytedance-reorg/007.mp3"
+    },
+    {
+      "en": "A new product strategy department, led by Zhi Ying, plans each product.",
+      "zh": "新成立的产品战略部门由支颖负责，统筹各产品规划。",
+      "words": {
+        "strategy": {
+          "zh": "战略",
+          "pos": "n.",
+          "ipa": "/ˈstrætədʒi/"
+        }
+      },
+      "audio": "audio/2026-12-09-02-bytedance-reorg/008.mp3"
+    },
+    {
+      "en": "Douyin's former business head moved to work on new AI business.",
+      "zh": "抖音原业务负责人转向 AI 新业务孵化。",
+      "words": {
+        "former": {
+          "zh": "原来的",
+          "pos": "adj.",
+          "ipa": "/ˈfɔːrmər/"
+        }
+      },
+      "audio": "audio/2026-12-09-02-bytedance-reorg/009.mp3"
+    },
+    {
+      "en": "The CapCut head became a management advisor.",
+      "zh": "剪映负责人转为管理顾问。",
+      "words": {},
+      "audio": "audio/2026-12-09-02-bytedance-reorg/010.mp3"
+    },
+    {
+      "en": "Liang said bigger, more efficient computing should bring stronger intelligence.",
+      "zh": "梁汝波称，要以更大规模、更高效率的计算换取更强的智能。",
+      "words": {
+        "computing": {
+          "zh": "计算",
+          "pos": "n.",
+          "ipa": "/kəmˈpjuːtɪŋ/"
+        }
+      },
+      "audio": "audio/2026-12-09-02-bytedance-reorg/011.mp3"
+    },
+    {
+      "en": "He also updated the company's mission statement in the same email.",
+      "zh": "他还在同一封邮件中更新了公司使命表述。",
+      "words": {},
+      "audio": "audio/2026-12-09-02-bytedance-reorg/012.mp3"
+    }
+  ]
+}

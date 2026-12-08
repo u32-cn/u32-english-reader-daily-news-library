@@ -85,7 +85,17 @@
       "title": "20261208 HPC-AI Tech Value Hits 7.1 Billion Yuan",
       "level": "B1",
       "file": "2026-12-08-08-hpc-ai-tech-funding.json"
+    },
+    {
+      "title": "20261209 China Pushes 6G Network Building",
+      "level": "B1",
+      "file": "2026-12-09-01-china-6g-network-plan.json"
+    },
+    {
+      "title": "20261209 ByteDance Puts Its CEO Over AI Models",
+      "level": "B1",
+      "file": "2026-12-09-02-bytedance-reorg.json"
     }
   ],
-  "articleCount": 17
+  "articleCount": 19
 }

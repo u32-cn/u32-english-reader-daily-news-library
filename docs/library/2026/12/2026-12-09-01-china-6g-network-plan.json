@@ -1,0 +1,135 @@
+{
+  "title": "20261209 China Pushes 6G Network Building",
+  "pronunciation": {
+    "xiaohui": "shau-hway"
+  },
+  "sentences": [
+    {
+      "en": "China held a meeting on December 8 to push new telecom network building.",
+      "zh": "中国 12 月 8 日召开会议，推进新一代通信网建设。",
+      "words": {
+        "telecom": {
+          "zh": "电信",
+          "pos": "n.",
+          "ipa": "/ˈtelɪkɑːm/"
+        }
+      },
+      "explanation": "来源：工业和信息化部（新华社），2026-12-08。当日工业和信息化部在成都召开新一代通信网建设推进会。",
+      "audio": "audio/2026-12-09-01-china-6g-network-plan/001.mp3"
+    },
+    {
+      "en": "The Ministry of Industry and Information Technology, or MIIT, held it in Chengdu.",
+      "zh": "工业和信息化部（简称工信部）在成都召开此次会议。",
+      "words": {
+        "ministry": {
+          "zh": "部；部门",
+          "pos": "n.",
+          "ipa": "/ˈmɪnɪstri/"
+        }
+      },
+      "audio": "audio/2026-12-09-01-china-6g-network-plan/002.mp3"
+    },
+    {
+      "en": "Vice Minister Yu Xiaohui spoke at the meeting.",
+      "zh": "副部长余晓晖在会上讲话。",
+      "words": {},
+      "audio": "audio/2026-12-09-01-china-6g-network-plan/003.mp3"
+    },
+    {
+      "en": "The ministry will build faster backbone networks across the country.",
+      "zh": "工信部将建设覆盖全国的更高速骨干网络。",
+      "words": {
+        "backbone": {
+          "zh": "骨干；主干",
+          "pos": "n.",
+          "ipa": "/ˈbækboʊn/"
+        }
+      },
+      "audio": "audio/2026-12-09-01-china-6g-network-plan/004.mp3"
+    },
+    {
+      "en": "It will also link satellite internet with ground networks.",
+      "zh": "同时把卫星互联网与地面网络连接起来。",
+      "words": {
+        "satellite": {
+          "zh": "卫星",
+          "pos": "n.",
+          "ipa": "/ˈsætəlaɪt/"
+        }
+      },
+      "audio": "audio/2026-12-09-01-china-6g-network-plan/005.mp3"
+    },
+    {
+      "en": "The goal is an international network across sea, land and air.",
+      "zh": "目标是建成覆盖海、陆、空的国际通信网络。",
+      "words": {
+        "international": {
+          "zh": "国际的",
+          "pos": "adj.",
+          "ipa": "/ˌɪntərˈnæʃənl/"
+        }
+      },
+      "audio": "audio/2026-12-09-01-china-6g-network-plan/006.mp3"
+    },
+    {
+      "en": "The meeting also pushed work on 6G, the next network after 5G.",
+      "zh": "会议还推动 6G 相关工作，6G 是 5G 之后的下一代网络。",
+      "words": {},
+      "audio": "audio/2026-12-09-01-china-6g-network-plan/007.mp3"
+    },
+    {
+      "en": "That work covers research, standards, industry and applications.",
+      "zh": "这些工作包括技术研发、标准、产业和应用。",
+      "words": {
+        "standards": {
+          "zh": "标准",
+          "pos": "n.",
+          "ipa": "/ˈstændərdz/"
+        }
+      },
+      "audio": "audio/2026-12-09-01-china-6g-network-plan/008.mp3"
+    },
+    {
+      "en": "Networks should also change their design to serve AI better.",
+      "zh": "网络架构也应调整，更好地服务人工智能。",
+      "words": {
+        "serve": {
+          "zh": "服务；为…服务",
+          "pos": "v.",
+          "ipa": "/sɜːrv/"
+        }
+      },
+      "audio": "audio/2026-12-09-01-china-6g-network-plan/009.mp3"
+    },
+    {
+      "en": "Three ministries issued a plan for this network on November 26.",
+      "zh": "三个部门已于 11 月 26 日印发该通信网建设方案。",
+      "words": {
+        "issued": {
+          "zh": "印发；发布",
+          "pos": "v.",
+          "ipa": "/ɪˈsuːd/"
+        }
+      },
+      "audio": "audio/2026-12-09-01-china-6g-network-plan/010.mp3"
+    },
+    {
+      "en": "The plan aims to finish the network by 2030.",
+      "zh": "方案提出到 2030 年建成这张网络。",
+      "words": {
+        "aims": {
+          "zh": "旨在",
+          "pos": "v.",
+          "ipa": "/eɪmz/"
+        }
+      },
+      "audio": "audio/2026-12-09-01-china-6g-network-plan/011.mp3"
+    },
+    {
+      "en": "It also says China will start 6G network building at the right time.",
+      "zh": "方案还提出适时开展 6G 网络建设。",
+      "words": {},
+      "audio": "audio/2026-12-09-01-china-6g-network-plan/012.mp3"
+    }
+  ]
+}
