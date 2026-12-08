@@ -1,0 +1,130 @@
+{
+  "title": "20261208 Tech Firms Back Shared AI Agent Rules",
+  "pronunciation": {
+    "nvidia": "en-vid-ee-uh",
+    "notion": "no-shun"
+  },
+  "sentences": [
+    {
+      "en": "Nvidia, Microsoft, OpenAI and Notion back a common standard for AI agents.",
+      "zh": "英伟达、微软、OpenAI 与 Notion 支持为 AI 智能体建立共同标准。",
+      "words": {
+        "standard": {
+          "zh": "标准",
+          "pos": "n.",
+          "ipa": "/ˈstændərd/"
+        }
+      },
+      "explanation": "来源：Notion（朝鲜日报、阿纳多卢通讯社），2026-12-08。四家公司 8 日发布公开信，呼吁其他企业加入。",
+      "audio": "audio/2026-12-08-06-ai-agent-context-standards/001.mp3"
+    },
+    {
+      "en": "The four companies signed a public letter, Notion said on December 8.",
+      "zh": "Notion 8 日称，这四家公司共同签署了一封公开信。",
+      "words": {
+        "public": {
+          "zh": "公开的",
+          "pos": "adj.",
+          "ipa": "/ˈpʌblɪk/"
+        }
+      },
+      "audio": "audio/2026-12-08-06-ai-agent-context-standards/002.mp3"
+    },
+    {
+      "en": "AI, or artificial intelligence, agents are programs that carry out tasks alone.",
+      "zh": "AI（人工智能）智能体是能自主完成任务的程序。",
+      "words": {
+        "artificial": {
+          "zh": "人工的",
+          "pos": "adj.",
+          "ipa": "/ˌɑːrtɪˈfɪʃl/"
+        }
+      },
+      "audio": "audio/2026-12-08-06-ai-agent-context-standards/003.mp3"
+    },
+    {
+      "en": "The goal is to let users move context between agents.",
+      "zh": "目标是让用户能在不同智能体之间迁移上下文。",
+      "words": {
+        "context": {
+          "zh": "上下文",
+          "pos": "n.",
+          "ipa": "/ˈkɑːntekst/"
+        }
+      },
+      "audio": "audio/2026-12-08-06-ai-agent-context-standards/004.mp3"
+    },
+    {
+      "en": "Context means the notes, files and memory an agent keeps.",
+      "zh": "上下文指智能体保存的笔记、文件和记忆。",
+      "words": {
+        "memory": {
+          "zh": "记忆",
+          "pos": "n.",
+          "ipa": "/ˈmeməri/"
+        }
+      },
+      "audio": "audio/2026-12-08-06-ai-agent-context-standards/005.mp3"
+    },
+    {
+      "en": "Today users must re-enter instructions when they change agents.",
+      "zh": "目前用户更换智能体时必须重新输入指令。",
+      "words": {
+        "instructions": {
+          "zh": "指令",
+          "pos": "n.",
+          "ipa": "/ɪnˈstrʌkʃnz/"
+        }
+      },
+      "audio": "audio/2026-12-08-06-ai-agent-context-standards/006.mp3"
+    },
+    {
+      "en": "The letter compares this to moving emails between providers.",
+      "zh": "公开信把这件事比作在不同邮箱服务商之间迁移邮件。",
+      "words": {
+        "compares": {
+          "zh": "把……比作",
+          "pos": "v.",
+          "ipa": "/kəmˈperz/"
+        }
+      },
+      "audio": "audio/2026-12-08-06-ai-agent-context-standards/007.mp3"
+    },
+    {
+      "en": "Chat history, memory and personal settings can stay private.",
+      "zh": "聊天记录、记忆和个性化设置可以保持私密。",
+      "words": {},
+      "audio": "audio/2026-12-08-06-ai-agent-context-standards/008.mp3"
+    },
+    {
+      "en": "The companies will use existing standards and build missing ones.",
+      "zh": "这些公司将采用现有标准，并共同建立缺失的标准。",
+      "words": {
+        "existing": {
+          "zh": "现有的",
+          "pos": "adj.",
+          "ipa": "/ɪkˈsɪstɪŋ/"
+        }
+      },
+      "audio": "audio/2026-12-08-06-ai-agent-context-standards/009.mp3"
+    },
+    {
+      "en": "They invited other AI firms to join the work.",
+      "zh": "它们邀请其他 AI 企业加入这项工作。",
+      "words": {},
+      "audio": "audio/2026-12-08-06-ai-agent-context-standards/010.mp3"
+    },
+    {
+      "en": "Nvidia's Kari Briski said the trust rules must be open and global.",
+      "zh": "英伟达的卡里·布里斯基表示，信任规则必须开放并面向全球。",
+      "words": {
+        "trust": {
+          "zh": "信任",
+          "pos": "n.",
+          "ipa": "/trʌst/"
+        }
+      },
+      "audio": "audio/2026-12-08-06-ai-agent-context-standards/011.mp3"
+    }
+  ]
+}

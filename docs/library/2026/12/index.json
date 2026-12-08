@@ -65,7 +65,17 @@
       "title": "20261208 Tech Stocks Drag Down U.S. Markets",
       "level": "B1",
       "file": "2026-12-08-04-us-stocks-close-lower.json"
+    },
+    {
+      "title": "20261208 China Trade Grows 20.8 Percent",
+      "level": "B1",
+      "file": "2026-12-08-05-china-trade-jan-nov.json"
+    },
+    {
+      "title": "20261208 Tech Firms Back Shared AI Agent Rules",
+      "level": "B1",
+      "file": "2026-12-08-06-ai-agent-context-standards.json"
     }
   ],
-  "articleCount": 13
+  "articleCount": 15
 }

@@ -1,0 +1,130 @@
+{
+  "title": "20261208 China Trade Grows 20.8 Percent",
+  "pronunciation": {},
+  "sentences": [
+    {
+      "en": "China's goods trade rose 20.8 percent in the first 11 months of 2026.",
+      "zh": "今年前 11 个月，中国货物贸易增长 20.8%。",
+      "words": {
+        "goods": {
+          "zh": "货物",
+          "pos": "n.",
+          "ipa": "/ɡʊdz/"
+        },
+        "trade": {
+          "zh": "贸易",
+          "pos": "n.",
+          "ipa": "/treɪd/"
+        }
+      },
+      "explanation": "来源：海关总署（海关总署、央视新闻），2026-12-08。8 日公布的数据显示，外贸进出口总值已连续 9 个月超过 4 万亿元。",
+      "audio": "audio/2026-12-08-05-china-trade-jan-nov/001.mp3"
+    },
+    {
+      "en": "The total reached 49.8 trillion yuan, customs data showed on December 8.",
+      "zh": "海关 12 月 8 日数据显示，总额达 49.8 万亿元。",
+      "words": {
+        "trillion": {
+          "zh": "万亿",
+          "pos": "num.",
+          "ipa": "/ˈtrɪljən/"
+        },
+        "customs": {
+          "zh": "海关",
+          "pos": "n.",
+          "ipa": "/ˈkʌstəmz/"
+        },
+        "reached": {
+          "zh": "达到",
+          "pos": "v.",
+          "ipa": "/riːtʃt/"
+        }
+      },
+      "audio": "audio/2026-12-08-05-china-trade-jan-nov/002.mp3"
+    },
+    {
+      "en": "Exports grew 18.1 percent to 28.87 trillion yuan.",
+      "zh": "出口增长 18.1%，达 28.87 万亿元。",
+      "words": {
+        "exports": {
+          "zh": "出口",
+          "pos": "n.",
+          "ipa": "/ɪkˈspɔːrts/"
+        }
+      },
+      "audio": "audio/2026-12-08-05-china-trade-jan-nov/003.mp3"
+    },
+    {
+      "en": "Imports grew 24.6 percent to 20.93 trillion yuan.",
+      "zh": "进口增长 24.6%，达 20.93 万亿元。",
+      "words": {
+        "imports": {
+          "zh": "进口",
+          "pos": "n.",
+          "ipa": "/ɪmˈpɔːrts/"
+        }
+      },
+      "audio": "audio/2026-12-08-05-china-trade-jan-nov/004.mp3"
+    },
+    {
+      "en": "In November alone, trade rose 27.8 percent to 4.99 trillion yuan.",
+      "zh": "仅 11 月，贸易额就增长 27.8%，达 4.99 万亿元。",
+      "words": {},
+      "audio": "audio/2026-12-08-05-china-trade-jan-nov/005.mp3"
+    },
+    {
+      "en": "November exports grew 23.4 percent, and imports grew 34.3 percent.",
+      "zh": "11 月出口增长 23.4%，进口增长 34.3%。",
+      "words": {},
+      "audio": "audio/2026-12-08-05-china-trade-jan-nov/006.mp3"
+    },
+    {
+      "en": "Machinery and electronic products made up 18.74 trillion yuan of exports.",
+      "zh": "机电产品出口额达 18.74 万亿元。",
+      "words": {
+        "machinery": {
+          "zh": "机械",
+          "pos": "n.",
+          "ipa": "/məˈʃiːnəri/"
+        }
+      },
+      "audio": "audio/2026-12-08-05-china-trade-jan-nov/007.mp3"
+    },
+    {
+      "en": "They grew 25.9 percent from a year earlier.",
+      "zh": "同比增长 25.9%。",
+      "words": {},
+      "audio": "audio/2026-12-08-05-china-trade-jan-nov/008.mp3"
+    },
+    {
+      "en": "Exports of integrated circuits doubled, the customs office said.",
+      "zh": "海关称，集成电路出口实现倍增。",
+      "words": {
+        "integrated": {
+          "zh": "集成的",
+          "pos": "adj.",
+          "ipa": "/ˈɪntɪɡreɪtɪd/"
+        }
+      },
+      "audio": "audio/2026-12-08-05-china-trade-jan-nov/009.mp3"
+    },
+    {
+      "en": "Trade with ASEAN reached 8.52 trillion yuan, up 24.8 percent.",
+      "zh": "与东盟贸易额达 8.52 万亿元，增长 24.8%。",
+      "words": {},
+      "audio": "audio/2026-12-08-05-china-trade-jan-nov/010.mp3"
+    },
+    {
+      "en": "Trade with the European Union rose 8.9 percent to 5.85 trillion yuan.",
+      "zh": "与欧盟贸易额增长 8.9%，达 5.85 万亿元。",
+      "words": {},
+      "audio": "audio/2026-12-08-05-china-trade-jan-nov/011.mp3"
+    },
+    {
+      "en": "Trade with the United States rose 8.6 percent to 4 trillion yuan.",
+      "zh": "与美国贸易额增长 8.6%，达 4 万亿元。",
+      "words": {},
+      "audio": "audio/2026-12-08-05-china-trade-jan-nov/012.mp3"
+    }
+  ]
+}
