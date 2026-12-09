@@ -1,0 +1,138 @@
+{
+  "title": "20261210 Shanghai Exchange Plans More Support",
+  "pronunciation": {},
+  "sentences": [
+    {
+      "en": "The Shanghai Stock Exchange held a meeting with market experts on December 9.",
+      "zh": "上海证券交易所 12 月 9 日与市场专家举行座谈。",
+      "words": {
+        "exchange": {
+          "zh": "交易所",
+          "pos": "n.",
+          "ipa": "/ɪksˈtʃeɪndʒ/"
+        }
+      },
+      "explanation": "来源：上海证券交易所（中国新闻网），2026-12-09。座谈会由交易所主办，参会方包括券商、基金、保险和外资机构。",
+      "audio": "audio/2026-12-10-01-shanghai-exchange-market-meeting/001.mp3"
+    },
+    {
+      "en": "Brokers, fund managers, insurers and foreign institutions joined the meeting.",
+      "zh": "券商、基金公司、保险公司和外资机构参加了会议。",
+      "words": {
+        "brokers": {
+          "zh": "券商",
+          "pos": "n.",
+          "ipa": "/ˈbroʊkərz/"
+        },
+        "insurers": {
+          "zh": "保险公司",
+          "pos": "n.",
+          "ipa": "/ɪnˈʃʊrərz/"
+        }
+      },
+      "audio": "audio/2026-12-10-01-shanghai-exchange-market-meeting/002.mp3"
+    },
+    {
+      "en": "The exchange said it will study and issue more supportive policies.",
+      "zh": "交易所表示将研究出台更多支持性政策。",
+      "words": {
+        "issue": {
+          "zh": "出台",
+          "pos": "v.",
+          "ipa": "/ɪˈʃuː/"
+        }
+      },
+      "audio": "audio/2026-12-10-01-shanghai-exchange-market-meeting/003.mp3"
+    },
+    {
+      "en": "It also promised to improve the mechanism that keeps the market stable.",
+      "zh": "它同时承诺完善稳定市场的机制。",
+      "words": {
+        "mechanism": {
+          "zh": "机制",
+          "pos": "n.",
+          "ipa": "/məˈkænɪzəm/"
+        },
+        "stable": {
+          "zh": "稳定的",
+          "pos": "adj.",
+          "ipa": "/ˈsteɪbl/"
+        }
+      },
+      "audio": "audio/2026-12-10-01-shanghai-exchange-market-meeting/004.mp3"
+    },
+    {
+      "en": "The meeting followed a State Council session on November 27.",
+      "zh": "这次座谈是在 11 月 27 日国务院常务会议之后举行的。",
+      "words": {
+        "session": {
+          "zh": "会议",
+          "pos": "n.",
+          "ipa": "/ˈseʃn/"
+        }
+      },
+      "audio": "audio/2026-12-10-01-shanghai-exchange-market-meeting/005.mp3"
+    },
+    {
+      "en": "That session urged stronger action by state funds to steady the market.",
+      "zh": "那次会议强调加力发挥“国家队”稳市作用。",
+      "words": {
+        "urged": {
+          "zh": "敦促",
+          "pos": "v.",
+          "ipa": "/ˈɜːrdʒd/"
+        }
+      },
+      "explanation": "state funds 指中央汇金公司等“国家队”资金。",
+      "audio": "audio/2026-12-10-01-shanghai-exchange-market-meeting/006.mp3"
+    },
+    {
+      "en": "On December 7, the Politburo discussed the economic plan for 2027.",
+      "zh": "12 月 7 日，政治局会议讨论了 2027 年经济工作。",
+      "words": {},
+      "explanation": "Politburo 即政治局，中共中央的最高决策机构。",
+      "audio": "audio/2026-12-10-01-shanghai-exchange-market-meeting/007.mp3"
+    },
+    {
+      "en": "It asked for a more active fiscal policy and a moderately loose monetary policy.",
+      "zh": "会议提出实施更加积极的财政政策和适度宽松的货币政策。",
+      "words": {
+        "fiscal": {
+          "zh": "财政的",
+          "pos": "adj.",
+          "ipa": "/ˈfɪskl/"
+        },
+        "monetary": {
+          "zh": "货币的",
+          "pos": "adj.",
+          "ipa": "/ˈmɑːnəteri/"
+        }
+      },
+      "audio": "audio/2026-12-10-01-shanghai-exchange-market-meeting/008.mp3"
+    },
+    {
+      "en": "Experts at the meeting also called for more long-term investment in stocks.",
+      "zh": "与会专家还呼吁壮大中长期投资力量。",
+      "words": {
+        "investment": {
+          "zh": "投资",
+          "pos": "n.",
+          "ipa": "/ɪnˈvestmənt/"
+        }
+      },
+      "audio": "audio/2026-12-10-01-shanghai-exchange-market-meeting/009.mp3"
+    },
+    {
+      "en": "They asked for better protection against risks from overseas markets.",
+      "zh": "他们提出要加强输入性风险防范应对。",
+      "words": {
+        "protection": {
+          "zh": "保护",
+          "pos": "n.",
+          "ipa": "/prəˈtekʃn/"
+        }
+      },
+      "audio": "audio/2026-12-10-01-shanghai-exchange-market-meeting/010.mp3"
+    }
+  ]
+}

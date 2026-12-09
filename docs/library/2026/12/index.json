@@ -120,7 +120,17 @@
       "title": "20261209 Li Auto Defends Its Own Chip",
       "level": "B1",
       "file": "2026-12-09-07-li-auto-mach-chip.json"
+    },
+    {
+      "title": "20261210 Shanghai Exchange Plans More Support",
+      "level": "B1",
+      "file": "2026-12-10-01-shanghai-exchange-market-meeting.json"
+    },
+    {
+      "title": "20261210 Faraday Future Fights Nasdaq Delisting",
+      "level": "B1",
+      "file": "2026-12-10-02-faraday-future-nasdaq.json"
     }
   ],
-  "articleCount": 24
+  "articleCount": 26
 }

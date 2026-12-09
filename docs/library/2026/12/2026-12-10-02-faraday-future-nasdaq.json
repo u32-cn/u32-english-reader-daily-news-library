@@ -1,0 +1,148 @@
+{
+  "title": "20261210 Faraday Future Fights Nasdaq Delisting",
+  "pronunciation": {
+    "jia yueting": "jah yweh-ting"
+  },
+  "sentences": [
+    {
+      "en": "Faraday Future said on December 9 that it had asked for a Nasdaq hearing.",
+      "zh": "法拉第未来 12 月 9 日表示，已向纳斯达克申请举行听证。",
+      "words": {
+        "hearing": {
+          "zh": "听证",
+          "pos": "n.",
+          "ipa": "/ˈhɪrɪŋ/"
+        }
+      },
+      "explanation": "来源：财闻（21 世纪经济报道），2026-12-09。法拉第未来是贾跃亭创立的电动车公司，股票代码 FFAI。",
+      "audio": "audio/2026-12-10-02-faraday-future-nasdaq/001.mp3"
+    },
+    {
+      "en": "The electric car company faces a possible delisting from the exchange.",
+      "zh": "这家电动车公司面临从交易所退市的可能。",
+      "words": {
+        "delisting": {
+          "zh": "退市",
+          "pos": "n.",
+          "ipa": "/diːˈlɪstɪŋ/"
+        }
+      },
+      "audio": "audio/2026-12-10-02-faraday-future-nasdaq/002.mp3"
+    },
+    {
+      "en": "On November 30, Nasdaq told the company its share price was too low.",
+      "zh": "11 月 30 日，纳斯达克通知公司其股价过低。",
+      "words": {
+        "notice": {
+          "zh": "通知",
+          "pos": "n.",
+          "ipa": "/ˈnoʊtɪs/"
+        }
+      },
+      "explanation": "纳斯达克上市资格部门发出通知函，指出股价低于最低买入价要求。",
+      "audio": "audio/2026-12-10-02-faraday-future-nasdaq/003.mp3"
+    },
+    {
+      "en": "The stock closed under 1 dollar for 30 trading days in a row.",
+      "zh": "该股连续 30 个交易日收盘价低于 1 美元。",
+      "words": {},
+      "audio": "audio/2026-12-10-02-faraday-future-nasdaq/004.mp3"
+    },
+    {
+      "en": "Nasdaq rules require a minimum closing bid price of 1 dollar.",
+      "zh": "纳斯达克规则要求收盘买入价最低为 1 美元。",
+      "words": {
+        "bid": {
+          "zh": "买入（报价）",
+          "pos": "n.",
+          "ipa": "/bɪd/"
+        },
+        "minimum": {
+          "zh": "最低的",
+          "pos": "adj.",
+          "ipa": "/ˈmɪnɪməm/"
+        }
+      },
+      "audio": "audio/2026-12-10-02-faraday-future-nasdaq/005.mp3"
+    },
+    {
+      "en": "Faraday Future carried out a 150-for-1 reverse split on July 24.",
+      "zh": "法拉第未来已于 7 月 24 日实施 150 合 1 的反向拆股。",
+      "words": {
+        "reverse": {
+          "zh": "反向的",
+          "pos": "adj.",
+          "ipa": "/rɪˈvɜːrs/"
+        },
+        "split": {
+          "zh": "拆股",
+          "pos": "n.",
+          "ipa": "/splɪt/"
+        }
+      },
+      "explanation": "reverse split 即反向拆股：把多股合并成一股，以提高每股价格。",
+      "audio": "audio/2026-12-10-02-faraday-future-nasdaq/006.mp3"
+    },
+    {
+      "en": "Because of that split, it lost the usual 180 days to fix the price.",
+      "zh": "由于这次拆股，公司失去了通常的 180 天整改期。",
+      "words": {
+        "fix": {
+          "zh": "修正",
+          "pos": "v.",
+          "ipa": "/fɪks/"
+        }
+      },
+      "audio": "audio/2026-12-10-02-faraday-future-nasdaq/007.mp3"
+    },
+    {
+      "en": "The company will hold a special shareholder meeting on December 15.",
+      "zh": "公司将于 12 月 15 日召开特别股东大会。",
+      "words": {
+        "shareholder": {
+          "zh": "股东",
+          "pos": "n.",
+          "ipa": "/ˈʃerhoʊldər/"
+        }
+      },
+      "audio": "audio/2026-12-10-02-faraday-future-nasdaq/008.mp3"
+    },
+    {
+      "en": "Investors will vote on a reverse split of up to 80-for-1.",
+      "zh": "投资者将就最高 80 合 1 的反向拆股方案投票。",
+      "words": {
+        "vote": {
+          "zh": "投票",
+          "pos": "v.",
+          "ipa": "/voʊt/"
+        }
+      },
+      "audio": "audio/2026-12-10-02-faraday-future-nasdaq/009.mp3"
+    },
+    {
+      "en": "From December 1, founder Jia Yueting takes only the California minimum wage in cash.",
+      "zh": "自 12 月 1 日起，创始人贾跃亭只按加州最低工资标准领取现金薪酬。",
+      "words": {
+        "founder": {
+          "zh": "创始人",
+          "pos": "n.",
+          "ipa": "/ˈfaʊndər/"
+        },
+        "wage": {
+          "zh": "工资",
+          "pos": "n.",
+          "ipa": "/weɪdʒ/"
+        }
+      },
+      "shot": "shots/2026-12-10-02-faraday-future-nasdaq/010.jpg",
+      "audio": "audio/2026-12-10-02-faraday-future-nasdaq/010.mp3"
+    },
+    {
+      "en": "That cash pay stays until the company meets Nasdaq rules again.",
+      "zh": "这一现金薪酬水平将持续到公司重新符合纳斯达克要求。",
+      "words": {},
+      "shot": "shots/2026-12-10-02-faraday-future-nasdaq/010.jpg",
+      "audio": "audio/2026-12-10-02-faraday-future-nasdaq/011.mp3"
+    }
+  ]
+}
