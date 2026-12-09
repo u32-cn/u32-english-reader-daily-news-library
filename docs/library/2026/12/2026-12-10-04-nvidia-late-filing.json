@@ -1,0 +1,138 @@
+{
+  "title": "20261210 Nvidia Files Late Report, Cuts Pay",
+  "pronunciation": {
+    "jensen huang": "jen-sen hwahng"
+  },
+  "sentences": [
+    {
+      "en": "Nvidia filed its delayed quarterly report on December 9, just before the deadline.",
+      "zh": "英伟达 12 月 9 日在截止期限前补交了延迟的季度报告。",
+      "words": {
+        "delayed": {
+          "zh": "延迟的",
+          "pos": "adj."
+        },
+        "deadline": {
+          "zh": "截止期限",
+          "pos": "n."
+        }
+      },
+      "explanation": "来源：英伟达（财联社），2026-12-10。英伟达是美国芯片公司，其股票代码为 NVDA。",
+      "shot": "shots/2026-12-10-04-nvidia-late-filing/001.jpg",
+      "audio": "audio/2026-12-10-04-nvidia-late-filing/001.mp3"
+    },
+    {
+      "en": "The report covers the quarter that ended on October 25.",
+      "zh": "该报告涵盖截至 10 月 25 日的季度。",
+      "words": {
+        "quarter": {
+          "zh": "季度",
+          "pos": "n."
+        }
+      },
+      "shot": "shots/2026-12-10-04-nvidia-late-filing/001.jpg",
+      "audio": "audio/2026-12-10-04-nvidia-late-filing/002.mp3"
+    },
+    {
+      "en": "Nvidia had delayed the filing because of weaknesses in its financial controls.",
+      "zh": "英伟达因财务控制存在缺陷而推迟了申报。",
+      "words": {
+        "controls": {
+          "zh": "控制（此处指内部控制）",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-10-04-nvidia-late-filing/003.mp3"
+    },
+    {
+      "en": "CEO Jensen Huang resigned on November 11.",
+      "zh": "首席执行官黄仁勋于 11 月 11 日辞职。",
+      "words": {
+        "resigned": {
+          "zh": "辞职",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-10-04-nvidia-late-filing/004.mp3"
+    },
+    {
+      "en": "The company said he violated its code of conduct and conflict of interest policy.",
+      "zh": "公司称他违反了公司的行为准则和利益冲突政策。",
+      "words": {
+        "violated": {
+          "zh": "违反",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-10-04-nvidia-late-filing/005.mp3"
+    },
+    {
+      "en": "He gave up unvested equity awards worth about $189 million.",
+      "zh": "他放弃了价值约 1.89 亿美元的未归属股权奖励。",
+      "words": {
+        "equity": {
+          "zh": "股权",
+          "pos": "n."
+        }
+      },
+      "shot": "shots/2026-12-10-04-nvidia-late-filing/006.jpg",
+      "audio": "audio/2026-12-10-04-nvidia-late-filing/006.mp3"
+    },
+    {
+      "en": "He later returned as CEO, and the board cut his yearly salary to $1.",
+      "zh": "他随后复任首席执行官，董事会将他的年薪降至 1 美元。",
+      "words": {
+        "salary": {
+          "zh": "薪水",
+          "pos": "n."
+        }
+      },
+      "shot": "shots/2026-12-10-04-nvidia-late-filing/006.jpg",
+      "audio": "audio/2026-12-10-04-nvidia-late-filing/007.mp3"
+    },
+    {
+      "en": "He will receive no cash bonus until the end of fiscal 2028.",
+      "zh": "直到 2028 财年结束，他都拿不到现金奖金。",
+      "words": {
+        "bonus": {
+          "zh": "奖金",
+          "pos": "n."
+        }
+      },
+      "shot": "shots/2026-12-10-04-nvidia-late-filing/006.jpg",
+      "audio": "audio/2026-12-10-04-nvidia-late-filing/008.mp3"
+    },
+    {
+      "en": "He will also get no new equity awards in March 2027.",
+      "zh": "2027 年 3 月他也不会获得新的股权奖励。",
+      "words": {},
+      "audio": "audio/2026-12-10-04-nvidia-late-filing/009.mp3"
+    },
+    {
+      "en": "The board gave four other executives retention awards worth $15 million each.",
+      "zh": "董事会还向另外四名高管各授予价值 1500 万美元的留任奖励。",
+      "words": {
+        "executives": {
+          "zh": "高管",
+          "pos": "n."
+        },
+        "retention": {
+          "zh": "留任",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-10-04-nvidia-late-filing/010.mp3"
+    },
+    {
+      "en": "Nvidia said the awards aim to keep its leadership team in place.",
+      "zh": "英伟达称这些奖励旨在留住领导团队。",
+      "words": {
+        "leadership": {
+          "zh": "领导层",
+          "pos": "adj."
+        }
+      },
+      "audio": "audio/2026-12-10-04-nvidia-late-filing/011.mp3"
+    }
+  ]
+}

@@ -130,7 +130,17 @@
       "title": "20261210 Faraday Future Fights Nasdaq Delisting",
       "level": "B1",
       "file": "2026-12-10-02-faraday-future-nasdaq.json"
+    },
+    {
+      "title": "20261210 Fed Raises Rates Again, Signals More",
+      "level": "B1",
+      "file": "2026-12-10-03-fed-rate-hike.json"
+    },
+    {
+      "title": "20261210 Nvidia Files Late Report, Cuts Pay",
+      "level": "B1",
+      "file": "2026-12-10-04-nvidia-late-filing.json"
     }
   ],
-  "articleCount": 26
+  "articleCount": 28
 }

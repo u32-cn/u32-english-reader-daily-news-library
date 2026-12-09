@@ -1,0 +1,140 @@
+{
+  "title": "20261210 Fed Raises Rates Again, Signals More",
+  "pronunciation": {
+    "warsh": "warsh"
+  },
+  "sentences": [
+    {
+      "en": "The Federal Reserve raised interest rates by a quarter point on December 9.",
+      "zh": "美联储 12 月 9 日将利率上调四分之一个百分点。",
+      "words": {
+        "interest": {
+          "zh": "利息；利率",
+          "pos": "n."
+        },
+        "quarter": {
+          "zh": "四分之一",
+          "pos": "n."
+        }
+      },
+      "explanation": "来源：美国联邦储备委员会（新浪财经），2026-12-10。美联储是美国中央银行，负责制定利率政策。",
+      "shot": "shots/2026-12-10-03-fed-rate-hike/010.jpg",
+      "audio": "audio/2026-12-10-03-fed-rate-hike/001.mp3"
+    },
+    {
+      "en": "The target range for the federal funds rate is now 4.00 to 4.25 percent.",
+      "zh": "联邦基金利率的目标区间现为 4.00% 至 4.25%。",
+      "words": {
+        "percent": {
+          "zh": "百分比",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-10-03-fed-rate-hike/002.mp3"
+    },
+    {
+      "en": "One basis point is one hundredth of a percentage point.",
+      "zh": "一个基点等于百分之一的百分点。",
+      "words": {
+        "basis": {
+          "zh": "基点（利率计量单位）",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-10-03-fed-rate-hike/003.mp3"
+    },
+    {
+      "en": "This was the second rate rise this year, after one in September.",
+      "zh": "这是今年第二次加息，上一次是在 9 月。",
+      "words": {},
+      "audio": "audio/2026-12-10-03-fed-rate-hike/004.mp3"
+    },
+    {
+      "en": "All 12 voting members of the policy committee supported it.",
+      "zh": "政策委员会的 12 名投票委员全部支持这一决定。",
+      "words": {
+        "committee": {
+          "zh": "委员会",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-10-03-fed-rate-hike/005.mp3"
+    },
+    {
+      "en": "Officials also published forecasts for the next few years.",
+      "zh": "官员们还公布了对未来几年的预测。",
+      "words": {
+        "forecasts": {
+          "zh": "预测",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-10-03-fed-rate-hike/006.mp3"
+    },
+    {
+      "en": "Their median forecast puts the rate at 4.6 percent by the end of 2027.",
+      "zh": "他们的预测中值显示，到 2027 年底利率将达 4.6%。",
+      "words": {
+        "median": {
+          "zh": "中位数",
+          "pos": "adj."
+        }
+      },
+      "audio": "audio/2026-12-10-03-fed-rate-hike/007.mp3"
+    },
+    {
+      "en": "That suggests at least two more increases next year.",
+      "zh": "这意味着明年至少还会再加息两次。",
+      "words": {},
+      "audio": "audio/2026-12-10-03-fed-rate-hike/008.mp3"
+    },
+    {
+      "en": "The Fed said inflation remains high and the move supports its 2 percent goal.",
+      "zh": "美联储表示通胀仍然偏高，此举有助于实现 2% 的目标。",
+      "words": {
+        "inflation": {
+          "zh": "通货膨胀",
+          "pos": "n."
+        },
+        "goal": {
+          "zh": "目标",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-10-03-fed-rate-hike/009.mp3"
+    },
+    {
+      "en": "Chair Kevin Warsh said financial conditions have tightened since September.",
+      "zh": "主席凯文·沃什表示，自 9 月以来金融条件已经收紧。",
+      "words": {
+        "conditions": {
+          "zh": "状况；条件",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-10-03-fed-rate-hike/010.mp3"
+    },
+    {
+      "en": "He said the housing market is having a harder time than other markets.",
+      "zh": "他说住房市场比其它市场处境更艰难。",
+      "words": {
+        "housing": {
+          "zh": "住房",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-10-03-fed-rate-hike/011.mp3"
+    },
+    {
+      "en": "President Trump criticized the decision and called for lower rates.",
+      "zh": "总统特朗普批评这一决定，并呼吁降低利率。",
+      "words": {
+        "criticized": {
+          "zh": "批评",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-10-03-fed-rate-hike/012.mp3"
+    }
+  ]
+}
