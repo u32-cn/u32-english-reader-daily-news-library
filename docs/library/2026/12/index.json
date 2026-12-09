@@ -110,7 +110,17 @@
       "title": "20261209 Alibaba Creates Enterprise AI Unit",
       "level": "B1",
       "file": "2026-12-09-05-alibaba-enterprise-ai-unit.json"
+    },
+    {
+      "title": "20261209 Chinese Shares Close Lower",
+      "level": "B1",
+      "file": "2026-12-09-06-china-shares-close-lower.json"
+    },
+    {
+      "title": "20261209 Li Auto Defends Its Own Chip",
+      "level": "B1",
+      "file": "2026-12-09-07-li-auto-mach-chip.json"
     }
   ],
-  "articleCount": 22
+  "articleCount": 24
 }

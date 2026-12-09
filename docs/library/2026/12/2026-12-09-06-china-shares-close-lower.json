@@ -1,0 +1,139 @@
+{
+  "title": "20261209 Chinese Shares Close Lower",
+  "pronunciation": {},
+  "sentences": [
+    {
+      "en": "Chinese stocks closed lower on Wednesday, December 9.",
+      "zh": "中国股市 12 月 9 日周三收跌。",
+      "words": {
+        "closed": {
+          "zh": "收盘",
+          "pos": "v.",
+          "ipa": "/kloʊzd/"
+        }
+      },
+      "explanation": "来源：新华社（新华网英文版），2026-12-09。当天科技与成长板块走弱，石油石化和量子科技等板块上涨。",
+      "shot": "shots/2026-12-09-06-china-shares-close-lower/001.jpg",
+      "audio": "audio/2026-12-09-06-china-shares-close-lower/001.mp3"
+    },
+    {
+      "en": "The Shanghai Composite Index fell 0.12 percent to 3,635.07 points.",
+      "zh": "上证综指下跌 0.12%，收于 3,635.07 点。",
+      "words": {
+        "composite": {
+          "zh": "综合的",
+          "pos": "adj.",
+          "ipa": "/ˈkɑːmpəzɪt/"
+        }
+      },
+      "audio": "audio/2026-12-09-06-china-shares-close-lower/002.mp3"
+    },
+    {
+      "en": "The Shenzhen Component Index lost 0.94 percent to 10,667.45.",
+      "zh": "深证成指下跌 0.94%，收于 10,667.45 点。",
+      "words": {
+        "component": {
+          "zh": "成分",
+          "pos": "n.",
+          "ipa": "/kəmˈpoʊnənt/"
+        }
+      },
+      "audio": "audio/2026-12-09-06-china-shares-close-lower/003.mp3"
+    },
+    {
+      "en": "The ChiNext Index, which tracks growth companies, dropped 1.35 percent.",
+      "zh": "追踪成长型企业的创业板指下跌 1.35%。",
+      "words": {
+        "tracks": {
+          "zh": "追踪",
+          "pos": "v.",
+          "ipa": "/træks/"
+        }
+      },
+      "audio": "audio/2026-12-09-06-china-shares-close-lower/004.mp3"
+    },
+    {
+      "en": "It closed at 2,304.29 points.",
+      "zh": "收于 2,304.29 点。",
+      "words": {},
+      "audio": "audio/2026-12-09-06-china-shares-close-lower/005.mp3"
+    },
+    {
+      "en": "The STAR Composite Index rose 0.63 percent to 1,552.37.",
+      "zh": "反映科创板行情的科创综指上涨 0.63%，收于 1,552.37 点。",
+      "words": {
+        "rose": {
+          "zh": "上涨",
+          "pos": "v.",
+          "ipa": "/roʊz/"
+        }
+      },
+      "audio": "audio/2026-12-09-06-china-shares-close-lower/006.mp3"
+    },
+    {
+      "en": "Turnover on the two main markets reached about 1.42 trillion yuan.",
+      "zh": "沪深两市成交额约 1.42 万亿元。",
+      "words": {
+        "turnover": {
+          "zh": "成交额",
+          "pos": "n.",
+          "ipa": "/ˈtɜːrnoʊvər/"
+        },
+        "trillion": {
+          "zh": "万亿",
+          "pos": "n.",
+          "ipa": "/ˈtrɪljən/"
+        }
+      },
+      "audio": "audio/2026-12-09-06-china-shares-close-lower/007.mp3"
+    },
+    {
+      "en": "That was down from 1.56 trillion yuan a day earlier.",
+      "zh": "比前一交易日的 1.56 万亿元有所减少。",
+      "words": {},
+      "audio": "audio/2026-12-09-06-china-shares-close-lower/008.mp3"
+    },
+    {
+      "en": "The figure equals about 211.68 billion U.S. dollars.",
+      "zh": "这一数字约合 2,116.8 亿美元。",
+      "words": {
+        "figure": {
+          "zh": "数字",
+          "pos": "n.",
+          "ipa": "/ˈfɪɡər/"
+        }
+      },
+      "audio": "audio/2026-12-09-06-china-shares-close-lower/009.mp3"
+    },
+    {
+      "en": "Quantum technology and lithography machine shares gained.",
+      "zh": "量子科技和光刻机相关个股上涨。",
+      "words": {
+        "lithography": {
+          "zh": "光刻",
+          "pos": "n.",
+          "ipa": "/lɪˈθɑːɡrəfi/"
+        }
+      },
+      "audio": "audio/2026-12-09-06-china-shares-close-lower/010.mp3"
+    },
+    {
+      "en": "Oil and gas stocks also rose.",
+      "zh": "石油和天然气板块同样上涨。",
+      "words": {},
+      "audio": "audio/2026-12-09-06-china-shares-close-lower/011.mp3"
+    },
+    {
+      "en": "Dairy and retail shares were among the biggest losers.",
+      "zh": "乳业和零售板块跌幅居前。",
+      "words": {
+        "dairy": {
+          "zh": "乳制品",
+          "pos": "n.",
+          "ipa": "/ˈderi/"
+        }
+      },
+      "audio": "audio/2026-12-09-06-china-shares-close-lower/012.mp3"
+    }
+  ]
+}

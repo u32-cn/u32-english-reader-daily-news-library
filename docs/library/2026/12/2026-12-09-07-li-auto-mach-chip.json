@@ -1,0 +1,120 @@
+{
+  "title": "20261209 Li Auto Defends Its Own Chip",
+  "pronunciation": {
+    "mach": {
+      "zh": "马赫",
+      "ipa": "mah"
+    }
+  },
+  "sentences": [
+    {
+      "en": "Li Auto's chief technology officer defended the company's own chip on December 9.",
+      "zh": "理想汽车首席技术官 12 月 9 日为公司的自研芯片发声。",
+      "words": {
+        "defended": {
+          "zh": "为…辩护",
+          "pos": "v.",
+          "ipa": "/dɪˈfendɪd/"
+        }
+      },
+      "explanation": "来源：理想汽车（IT之家），2026-12-09。此前有报道称台积电、三星暂停了部分中国客户的先进制程车规芯片项目。"
+    },
+    {
+      "en": "Xie Yan said the Mach M100 chip is still made and shipped every month.",
+      "zh": "谢炎称马赫 M100 芯片每月仍在正常生产和出货。",
+      "words": {
+        "shipped": {
+          "zh": "出货",
+          "pos": "v.",
+          "ipa": "/ʃɪpt/"
+        }
+      }
+    },
+    {
+      "en": "He wrote the answer on social media.",
+      "zh": "他在社交媒体上作出回应。",
+      "words": {}
+    },
+    {
+      "en": "The chip received a CCATS certificate a year ago.",
+      "zh": "该芯片一年前已获得 CCATS 分类认证。",
+      "words": {
+        "certificate": {
+          "zh": "认证",
+          "pos": "n.",
+          "ipa": "/ˈsɜːrtɪfɪkət/"
+        }
+      }
+    },
+    {
+      "en": "CCATS is a U.S. export control classification.",
+      "zh": "CCATS 是美国的一项出口管制分类。",
+      "words": {}
+    },
+    {
+      "en": "More than 250,000 of the chips are already in cars.",
+      "zh": "已有超过 25 万颗芯片装车。",
+      "words": {}
+    },
+    {
+      "en": "Li Auto expects that number to pass 300,000 this year.",
+      "zh": "理想汽车预计今年年底这一数字将超过 30 万颗。",
+      "words": {
+        "expects": {
+          "zh": "预计",
+          "pos": "v.",
+          "ipa": "/ɪkˈspekts/"
+        }
+      }
+    },
+    {
+      "en": "The company plans to make over 2 million chips in total.",
+      "zh": "公司计划在整个生命周期内生产超过 200 万颗。",
+      "words": {
+        "plans": {
+          "zh": "计划",
+          "pos": "v.",
+          "ipa": "/plænz/"
+        }
+      }
+    },
+    {
+      "en": "It said outside buyers have also asked for the chip.",
+      "zh": "公司称外部客户也有大量需求，正在积极对接。",
+      "words": {
+        "buyers": {
+          "zh": "买家",
+          "pos": "n.",
+          "ipa": "/ˈbaɪərz/"
+        }
+      }
+    },
+    {
+      "en": "The next chip, the Mach M200, has the certificate too.",
+      "zh": "下一代芯片马赫 M200 也已获得该认证。",
+      "words": {}
+    },
+    {
+      "en": "The comments followed a report about factory limits.",
+      "zh": "此番表态源于一则关于代工厂限制的报道。",
+      "words": {
+        "comments": {
+          "zh": "表态",
+          "pos": "n.",
+          "ipa": "/ˈkɑːments/"
+        }
+      }
+    },
+    {
+      "en": "That report said TSMC and Samsung paused some Chinese car chip projects.",
+      "zh": "该报道称台积电和三星暂停了部分中国车规芯片项目。",
+      "words": {
+        "paused": {
+          "zh": "暂停",
+          "pos": "v.",
+          "ipa": "/pɔːzd/"
+        }
+      }
+    }
+  ]
+}
