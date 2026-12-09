@@ -1,10 +1,7 @@
 {
   "title": "20261209 Li Auto Defends Its Own Chip",
   "pronunciation": {
-    "mach": {
-      "zh": "马赫",
-      "ipa": "mah"
-    }
+    "mach": "mah"
   },
   "sentences": [
     {
@@ -17,7 +14,8 @@
           "ipa": "/dɪˈfendɪd/"
         }
       },
-      "explanation": "来源：理想汽车（IT之家），2026-12-09。此前有报道称台积电、三星暂停了部分中国客户的先进制程车规芯片项目。"
+      "explanation": "来源：理想汽车（IT之家），2026-12-09。此前有报道称台积电、三星暂停了部分中国客户的先进制程车规芯片项目。",
+      "audio": "audio/2026-12-09-07-li-auto-mach-chip/001.mp3"
     },
     {
       "en": "Xie Yan said the Mach M100 chip is still made and shipped every month.",
@@ -28,12 +26,14 @@
           "pos": "v.",
           "ipa": "/ʃɪpt/"
         }
-      }
+      },
+      "audio": "audio/2026-12-09-07-li-auto-mach-chip/002.mp3"
     },
     {
       "en": "He wrote the answer on social media.",
       "zh": "他在社交媒体上作出回应。",
-      "words": {}
+      "words": {},
+      "audio": "audio/2026-12-09-07-li-auto-mach-chip/003.mp3"
     },
     {
       "en": "The chip received a CCATS certificate a year ago.",
@@ -44,17 +44,20 @@
           "pos": "n.",
           "ipa": "/ˈsɜːrtɪfɪkət/"
         }
-      }
+      },
+      "audio": "audio/2026-12-09-07-li-auto-mach-chip/004.mp3"
     },
     {
       "en": "CCATS is a U.S. export control classification.",
       "zh": "CCATS 是美国的一项出口管制分类。",
-      "words": {}
+      "words": {},
+      "audio": "audio/2026-12-09-07-li-auto-mach-chip/005.mp3"
     },
     {
       "en": "More than 250,000 of the chips are already in cars.",
       "zh": "已有超过 25 万颗芯片装车。",
-      "words": {}
+      "words": {},
+      "audio": "audio/2026-12-09-07-li-auto-mach-chip/006.mp3"
     },
     {
       "en": "Li Auto expects that number to pass 300,000 this year.",
@@ -65,7 +68,8 @@
           "pos": "v.",
           "ipa": "/ɪkˈspekts/"
         }
-      }
+      },
+      "audio": "audio/2026-12-09-07-li-auto-mach-chip/007.mp3"
     },
     {
       "en": "The company plans to make over 2 million chips in total.",
@@ -76,7 +80,8 @@
           "pos": "v.",
           "ipa": "/plænz/"
         }
-      }
+      },
+      "audio": "audio/2026-12-09-07-li-auto-mach-chip/008.mp3"
     },
     {
       "en": "It said outside buyers have also asked for the chip.",
@@ -87,12 +92,14 @@
           "pos": "n.",
           "ipa": "/ˈbaɪərz/"
         }
-      }
+      },
+      "audio": "audio/2026-12-09-07-li-auto-mach-chip/009.mp3"
     },
     {
       "en": "The next chip, the Mach M200, has the certificate too.",
       "zh": "下一代芯片马赫 M200 也已获得该认证。",
-      "words": {}
+      "words": {},
+      "audio": "audio/2026-12-09-07-li-auto-mach-chip/010.mp3"
     },
     {
       "en": "The comments followed a report about factory limits.",
@@ -103,7 +110,8 @@
           "pos": "n.",
           "ipa": "/ˈkɑːments/"
         }
-      }
+      },
+      "audio": "audio/2026-12-09-07-li-auto-mach-chip/011.mp3"
     },
     {
       "en": "That report said TSMC and Samsung paused some Chinese car chip projects.",
@@ -114,7 +122,8 @@
           "pos": "v.",
           "ipa": "/pɔːzd/"
         }
-      }
+      },
+      "audio": "audio/2026-12-09-07-li-auto-mach-chip/012.mp3"
     }
   ]
 }
