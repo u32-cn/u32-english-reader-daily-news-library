@@ -1,14 +1,8 @@
 {
   "title": "20261209 Alibaba Creates Enterprise AI Unit",
   "pronunciation": {
-    "chen": {
-      "zh": "陈宇森",
-      "ipa": "chen"
-    },
-    "wu": {
-      "zh": "吴泳铭",
-      "ipa": "woo"
-    }
+    "chen": "chen yoo-sen",
+    "wu": "woo yong-ming"
   },
   "sentences": [
     {
@@ -21,7 +15,8 @@
           "ipa": "/ˈentərpraɪz/"
         }
       },
-      "explanation": "来源：阿里巴巴（界面新闻），2026-12-09。新部门设在 ATH 事业群，整合千问办公、钉钉、Qoder 和瓴羊四个团队及其企业级软件产品。"
+      "explanation": "来源：阿里巴巴（界面新闻），2026-12-09。新部门设在 ATH 事业群，整合千问办公、钉钉、Qoder 和瓴羊四个团队及其企业级软件产品。",
+      "audio": "audio/2026-12-09-05-alibaba-enterprise-ai-unit/001.mp3"
     },
     {
       "en": "The unit sits inside ATH, the company's AI business group.",
@@ -32,7 +27,8 @@
           "pos": "n.",
           "ipa": "/ˈjuːnɪt/"
         }
-      }
+      },
+      "audio": "audio/2026-12-09-05-alibaba-enterprise-ai-unit/002.mp3"
     },
     {
       "en": "It brings together Qianwen Office, DingTalk, Qoder and Lingyang.",
@@ -43,7 +39,8 @@
           "pos": "v.",
           "ipa": "/brɪŋz/"
         }
-      }
+      },
+      "audio": "audio/2026-12-09-05-alibaba-enterprise-ai-unit/003.mp3"
     },
     {
       "en": "These teams run the company's business software products.",
@@ -54,7 +51,8 @@
           "pos": "n.",
           "ipa": "/tiːmz/"
         }
-      }
+      },
+      "audio": "audio/2026-12-09-05-alibaba-enterprise-ai-unit/004.mp3"
     },
     {
       "en": "Chen Yusen leads the new unit, the company said.",
@@ -65,7 +63,8 @@
           "pos": "v.",
           "ipa": "/liːdz/"
         }
-      }
+      },
+      "audio": "audio/2026-12-09-05-alibaba-enterprise-ai-unit/005.mp3"
     },
     {
       "en": "Ding Yu and Peng Xinyu report to Chen.",
@@ -76,7 +75,8 @@
           "pos": "v.",
           "ipa": "/rɪˈpɔːrt/"
         }
-      }
+      },
+      "audio": "audio/2026-12-09-05-alibaba-enterprise-ai-unit/006.mp3"
     },
     {
       "en": "Ding runs product work for Qianwen Office and Qoder.",
@@ -87,7 +87,8 @@
           "pos": "n.",
           "ipa": "/ˈprɑːdʌkt/"
         }
-      }
+      },
+      "audio": "audio/2026-12-09-05-alibaba-enterprise-ai-unit/007.mp3"
     },
     {
       "en": "On the technical side, Ding also reports to group CTO Wu Zeming.",
@@ -98,7 +99,8 @@
           "pos": "adj.",
           "ipa": "/ˈteknɪkl/"
         }
-      }
+      },
+      "audio": "audio/2026-12-09-05-alibaba-enterprise-ai-unit/008.mp3"
     },
     {
       "en": "Peng will build a new technical service team.",
@@ -109,7 +111,8 @@
           "pos": "v.",
           "ipa": "/bɪld/"
         }
-      }
+      },
+      "audio": "audio/2026-12-09-05-alibaba-enterprise-ai-unit/009.mp3"
     },
     {
       "en": "Alibaba said model gains in coding and agents blur software lines.",
@@ -120,12 +123,14 @@
           "pos": "n.",
           "ipa": "/ɡeɪnz/"
         }
-      }
+      },
+      "audio": "audio/2026-12-09-05-alibaba-enterprise-ai-unit/010.mp3"
     },
     {
       "en": "The group wants one shared solution for business customers.",
       "zh": "集团希望为企业客户提供一套统一解决方案。",
-      "words": {}
+      "words": {},
+      "audio": "audio/2026-12-09-05-alibaba-enterprise-ai-unit/011.mp3"
     },
     {
       "en": "CEO Wu Yongming announced the change in a letter to staff.",
@@ -136,7 +141,8 @@
           "pos": "v.",
           "ipa": "/əˈnaʊnst/"
         }
-      }
+      },
+      "audio": "audio/2026-12-09-05-alibaba-enterprise-ai-unit/012.mp3"
     }
   ]
 }
