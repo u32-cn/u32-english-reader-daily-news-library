@@ -100,7 +100,17 @@
       "title": "20261209 Google Launches Nano Banana 3",
       "level": "B1",
       "file": "2026-12-09-03-google-nano-banana-3.json"
+    },
+    {
+      "title": "20261209 China Inflation Stays Mild in November",
+      "level": "B1",
+      "file": "2026-12-09-04-china-november-cpi.json"
+    },
+    {
+      "title": "20261209 Alibaba Creates Enterprise AI Unit",
+      "level": "B1",
+      "file": "2026-12-09-05-alibaba-enterprise-ai-unit.json"
     }
   ],
-  "articleCount": 20
+  "articleCount": 22
 }

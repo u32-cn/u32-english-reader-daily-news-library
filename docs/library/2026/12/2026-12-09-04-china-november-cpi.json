@@ -1,0 +1,152 @@
+{
+  "title": "20261209 China Inflation Stays Mild in November",
+  "pronunciation": {},
+  "sentences": [
+    {
+      "en": "China's consumer prices rose 0.6 percent in November from a year earlier.",
+      "zh": "中国 11 月居民消费价格同比上涨 0.6%。",
+      "words": {
+        "consumer": {
+          "zh": "居民的；消费者的",
+          "pos": "adj.",
+          "ipa": "/kənˈsuːmər/"
+        }
+      },
+      "explanation": "来源：国家统计局（国家统计局官网），2026-12-09。数据于当日 9 时 30 分发布，同比涨幅比上月回落 0.1 个百分点。",
+      "shot": "shots/2026-12-09-04-china-november-cpi/001.jpg",
+      "audio": "audio/2026-12-09-04-china-november-cpi/001.mp3"
+    },
+    {
+      "en": "The National Bureau of Statistics published the data on December 9.",
+      "zh": "国家统计局 12 月 9 日发布这组数据。",
+      "words": {
+        "published": {
+          "zh": "发布",
+          "pos": "v.",
+          "ipa": "/ˈpʌblɪʃt/"
+        }
+      },
+      "audio": "audio/2026-12-09-04-china-november-cpi/002.mp3"
+    },
+    {
+      "en": "The rise was 0.1 percentage point lower than in October.",
+      "zh": "涨幅比 10 月低 0.1 个百分点。",
+      "words": {
+        "percentage": {
+          "zh": "百分比",
+          "pos": "n.",
+          "ipa": "/pərˈsentɪdʒ/"
+        }
+      },
+      "audio": "audio/2026-12-09-04-china-november-cpi/003.mp3"
+    },
+    {
+      "en": "Prices fell 0.2 percent from October, the bureau said.",
+      "zh": "统计局称，价格环比下降 0.2%。",
+      "words": {
+        "fell": {
+          "zh": "下降",
+          "pos": "v.",
+          "ipa": "/fel/"
+        }
+      },
+      "shot": "shots/2026-12-09-04-china-november-cpi/001.jpg",
+      "audio": "audio/2026-12-09-04-china-november-cpi/004.mp3"
+    },
+    {
+      "en": "Food prices dropped 3.7 percent over the year.",
+      "zh": "食品价格同比下降 3.7%。",
+      "words": {
+        "dropped": {
+          "zh": "下降",
+          "pos": "v.",
+          "ipa": "/drɑːpt/"
+        }
+      },
+      "audio": "audio/2026-12-09-04-china-november-cpi/005.mp3"
+    },
+    {
+      "en": "Fresh vegetables became 23.6 percent cheaper.",
+      "zh": "鲜菜价格下降 23.6%。",
+      "words": {},
+      "audio": "audio/2026-12-09-04-china-november-cpi/006.mp3"
+    },
+    {
+      "en": "Service prices rose 1.0 percent, faster than in October.",
+      "zh": "服务价格上涨 1.0%，涨幅比 10 月扩大。",
+      "words": {
+        "service": {
+          "zh": "服务",
+          "pos": "n.",
+          "ipa": "/ˈsɜːrvɪs/"
+        }
+      },
+      "audio": "audio/2026-12-09-04-china-november-cpi/007.mp3"
+    },
+    {
+      "en": "Core inflation, which leaves out food and energy, stayed at 0.8 percent.",
+      "zh": "扣除食品和能源的核心 CPI 涨幅仍为 0.8%。",
+      "words": {
+        "core": {
+          "zh": "核心的",
+          "pos": "adj.",
+          "ipa": "/kɔːr/"
+        },
+        "inflation": {
+          "zh": "通货膨胀",
+          "pos": "n.",
+          "ipa": "/ɪnˈfleɪʃn/"
+        }
+      },
+      "audio": "audio/2026-12-09-04-china-november-cpi/008.mp3"
+    },
+    {
+      "en": "Factory gate prices rose 5.3 percent, 0.4 points less than in October.",
+      "zh": "工业生产者出厂价格同比上涨 5.3%，涨幅比 10 月回落 0.4 个百分点。",
+      "words": {
+        "factory": {
+          "zh": "工厂",
+          "pos": "n.",
+          "ipa": "/ˈfæktəri/"
+        }
+      },
+      "audio": "audio/2026-12-09-04-china-november-cpi/009.mp3"
+    },
+    {
+      "en": "Gasoline cost 23.7 percent more than a year earlier.",
+      "zh": "汽油价格同比上涨 23.7%。",
+      "words": {
+        "gasoline": {
+          "zh": "汽油",
+          "pos": "n.",
+          "ipa": "/ˈɡæsəliːn/"
+        }
+      },
+      "audio": "audio/2026-12-09-04-china-november-cpi/010.mp3"
+    },
+    {
+      "en": "Prices of storage devices and tablets also climbed.",
+      "zh": "数据存储设备和平板电脑的价格也在上涨。",
+      "words": {
+        "climbed": {
+          "zh": "上涨",
+          "pos": "v.",
+          "ipa": "/klaɪmd/"
+        }
+      },
+      "audio": "audio/2026-12-09-04-china-november-cpi/011.mp3"
+    },
+    {
+      "en": "Gold jewellery fell 8.5 percent, its first yearly drop since March 2022.",
+      "zh": "黄金饰品下降 8.5%，为 2022 年 3 月以来首次同比下降。",
+      "words": {
+        "jewellery": {
+          "zh": "首饰",
+          "pos": "n.",
+          "ipa": "/ˈdʒuːəlri/"
+        }
+      },
+      "audio": "audio/2026-12-09-04-china-november-cpi/012.mp3"
+    }
+  ]
+}

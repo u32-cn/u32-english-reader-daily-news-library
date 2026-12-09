@@ -1,0 +1,142 @@
+{
+  "title": "20261209 Alibaba Creates Enterprise AI Unit",
+  "pronunciation": {
+    "chen": {
+      "zh": "陈宇森",
+      "ipa": "chen"
+    },
+    "wu": {
+      "zh": "吴泳铭",
+      "ipa": "woo"
+    }
+  },
+  "sentences": [
+    {
+      "en": "Alibaba announced a new enterprise AI unit on December 9.",
+      "zh": "阿里巴巴 12 月 9 日宣布成立新的企业 AI 事业部。",
+      "words": {
+        "enterprise": {
+          "zh": "企业的",
+          "pos": "adj.",
+          "ipa": "/ˈentərpraɪz/"
+        }
+      },
+      "explanation": "来源：阿里巴巴（界面新闻），2026-12-09。新部门设在 ATH 事业群，整合千问办公、钉钉、Qoder 和瓴羊四个团队及其企业级软件产品。"
+    },
+    {
+      "en": "The unit sits inside ATH, the company's AI business group.",
+      "zh": "该部门设在 ATH，即公司的 AI 业务事业群。",
+      "words": {
+        "unit": {
+          "zh": "部门",
+          "pos": "n.",
+          "ipa": "/ˈjuːnɪt/"
+        }
+      }
+    },
+    {
+      "en": "It brings together Qianwen Office, DingTalk, Qoder and Lingyang.",
+      "zh": "它把千问办公、钉钉、Qoder 和瓴羊合到一起。",
+      "words": {
+        "brings": {
+          "zh": "汇集",
+          "pos": "v.",
+          "ipa": "/brɪŋz/"
+        }
+      }
+    },
+    {
+      "en": "These teams run the company's business software products.",
+      "zh": "这些团队负责公司的企业级软件产品。",
+      "words": {
+        "teams": {
+          "zh": "团队",
+          "pos": "n.",
+          "ipa": "/tiːmz/"
+        }
+      }
+    },
+    {
+      "en": "Chen Yusen leads the new unit, the company said.",
+      "zh": "公司称，陈宇森负责统筹该新部门。",
+      "words": {
+        "leads": {
+          "zh": "领导",
+          "pos": "v.",
+          "ipa": "/liːdz/"
+        }
+      }
+    },
+    {
+      "en": "Ding Yu and Peng Xinyu report to Chen.",
+      "zh": "丁宇和朋新宇向陈宇森汇报。",
+      "words": {
+        "report": {
+          "zh": "汇报",
+          "pos": "v.",
+          "ipa": "/rɪˈpɔːrt/"
+        }
+      }
+    },
+    {
+      "en": "Ding runs product work for Qianwen Office and Qoder.",
+      "zh": "丁宇负责千问办公和 Qoder 的产品研发工作。",
+      "words": {
+        "product": {
+          "zh": "产品",
+          "pos": "n.",
+          "ipa": "/ˈprɑːdʌkt/"
+        }
+      }
+    },
+    {
+      "en": "On the technical side, Ding also reports to group CTO Wu Zeming.",
+      "zh": "在技术线上，丁宇还向集团 CTO 吴泽明汇报。",
+      "words": {
+        "technical": {
+          "zh": "技术的",
+          "pos": "adj.",
+          "ipa": "/ˈteknɪkl/"
+        }
+      }
+    },
+    {
+      "en": "Peng will build a new technical service team.",
+      "zh": "朋新宇将组建新的技术服务团队。",
+      "words": {
+        "build": {
+          "zh": "组建",
+          "pos": "v.",
+          "ipa": "/bɪld/"
+        }
+      }
+    },
+    {
+      "en": "Alibaba said model gains in coding and agents blur software lines.",
+      "zh": "阿里巴巴称，模型在编程和智能体能力上的进展正让软件边界变得模糊。",
+      "words": {
+        "gains": {
+          "zh": "进步",
+          "pos": "n.",
+          "ipa": "/ɡeɪnz/"
+        }
+      }
+    },
+    {
+      "en": "The group wants one shared solution for business customers.",
+      "zh": "集团希望为企业客户提供一套统一解决方案。",
+      "words": {}
+    },
+    {
+      "en": "CEO Wu Yongming announced the change in a letter to staff.",
+      "zh": "CEO 吴泳铭在全体员工信中宣布了这一调整。",
+      "words": {
+        "announced": {
+          "zh": "宣布",
+          "pos": "v.",
+          "ipa": "/əˈnaʊnst/"
+        }
+      }
+    }
+  ]
+}
