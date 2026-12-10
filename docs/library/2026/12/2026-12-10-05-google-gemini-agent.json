@@ -1,0 +1,133 @@
+{
+  "title": "20261210 Google Opens Gemini Agent Worldwide",
+  "sentences": [
+    {
+      "en": "Google Cloud opened its Gemini Agent to companies worldwide on December 10.",
+      "zh": "谷歌云 12 月 10 日向全球企业开放 Gemini 智能体。",
+      "words": {
+        "agent": {
+          "zh": "智能体（可自动完成任务的程序）",
+          "pos": "n."
+        }
+      },
+      "explanation": "来源：谷歌云（36氪），2026-12-10。Gemini Agent 是谷歌为企业办公推出的通用智能体。",
+      "audio": "audio/2026-12-10-05-google-gemini-agent/001.mp3"
+    },
+    {
+      "en": "The tool is an AI, or artificial intelligence, agent for office work.",
+      "zh": "这一工具是用于办公的 AI（人工智能）智能体。",
+      "words": {
+        "tool": {
+          "zh": "工具",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-10-05-google-gemini-agent/002.mp3"
+    },
+    {
+      "en": "Workers can give it tasks through the web, their phone, or Slack.",
+      "zh": "员工可以通过网页、手机或 Slack 给它派任务。",
+      "words": {
+        "tasks": {
+          "zh": "任务",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-10-05-google-gemini-agent/003.mp3"
+    },
+    {
+      "en": "The agent keeps working after the employee closes the laptop.",
+      "zh": "员工合上笔记本电脑后，智能体仍在继续工作。",
+      "words": {
+        "laptop": {
+          "zh": "笔记本电脑",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-10-05-google-gemini-agent/004.mp3"
+    },
+    {
+      "en": "It can read email, find project files, and write a reply draft.",
+      "zh": "它能读邮件、找项目文件，并写出回复草稿。",
+      "words": {
+        "draft": {
+          "zh": "草稿",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-10-05-google-gemini-agent/005.mp3"
+    },
+    {
+      "en": "It also connects to Microsoft 365, Salesforce, and other work tools.",
+      "zh": "它还能连接微软 365、Salesforce 等办公软件。",
+      "words": {
+        "connects": {
+          "zh": "连接",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-10-05-google-gemini-agent/006.mp3"
+    },
+    {
+      "en": "Companies can also choose language models from Anthropic and OpenAI.",
+      "zh": "企业还可以选择 Anthropic 和 OpenAI 的模型。",
+      "words": {
+        "models": {
+          "zh": "模型",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-10-05-google-gemini-agent/007.mp3"
+    },
+    {
+      "en": "Claude Opus 5.5 and Sonnet 5.5 from Anthropic are available now.",
+      "zh": "Anthropic 的 Claude Opus 5.5 和 Sonnet 5.5 已经可用。",
+      "words": {
+        "available": {
+          "zh": "可用的",
+          "pos": "adj."
+        }
+      },
+      "audio": "audio/2026-12-10-05-google-gemini-agent/008.mp3"
+    },
+    {
+      "en": "OpenAI models will arrive as a preview next week.",
+      "zh": "OpenAI 的模型将在下周以预览形式上线。",
+      "words": {
+        "preview": {
+          "zh": "预览",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-10-05-google-gemini-agent/009.mp3"
+    },
+    {
+      "en": "Google also showed minis, small agents for one person or a team.",
+      "zh": "谷歌还展示了 minis，即服务于个人或团队的小型智能体。",
+      "words": {},
+      "audio": "audio/2026-12-10-05-google-gemini-agent/010.mp3"
+    },
+    {
+      "en": "A team mini has its own work email and account.",
+      "zh": "团队版 mini 拥有自己的工作邮箱和账号。",
+      "words": {
+        "account": {
+          "zh": "账号",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-10-05-google-gemini-agent/011.mp3"
+    },
+    {
+      "en": "The team version will reach companies over the next ten days.",
+      "zh": "团队版将在接下来的十天内陆续提供给企业。",
+      "words": {
+        "version": {
+          "zh": "版本",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-10-05-google-gemini-agent/012.mp3"
+    }
+  ]
+}

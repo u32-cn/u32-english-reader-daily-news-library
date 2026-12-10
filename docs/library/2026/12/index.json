@@ -140,7 +140,17 @@
       "title": "20261210 Nvidia Files Late Report, Cuts Pay",
       "level": "B1",
       "file": "2026-12-10-04-nvidia-late-filing.json"
+    },
+    {
+      "title": "20261210 Google Opens Gemini Agent Worldwide",
+      "level": "B1",
+      "file": "2026-12-10-05-google-gemini-agent.json"
+    },
+    {
+      "title": "20261210 Broadcom Raises AI Revenue Forecast",
+      "level": "B1",
+      "file": "2026-12-10-06-broadcom-ai-forecast.json"
     }
   ],
-  "articleCount": 28
+  "articleCount": 30
 }
