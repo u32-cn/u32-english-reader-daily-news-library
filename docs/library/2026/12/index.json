@@ -170,7 +170,17 @@
       "title": "20261211 Hong Kong Opens Global AI Conference",
       "level": "B1",
       "file": "2026-12-11-02-hong-kong-waic.json"
+    },
+    {
+      "title": "20261211 US Stocks Fall About 3 Percent",
+      "level": "B1",
+      "file": "2026-12-11-03-us-stocks-selloff.json"
+    },
+    {
+      "title": "20261211 Trump Blames Fed for Stock Drop",
+      "level": "B1",
+      "file": "2026-12-11-04-trump-fed-stock-drop.json"
     }
   ],
-  "articleCount": 34
+  "articleCount": 36
 }

@@ -1,0 +1,119 @@
+{
+  "title": "20261211 Trump Blames Fed for Stock Drop",
+  "sentences": [
+    {
+      "en": "President Donald Trump said the Federal Reserve caused the stock slide.",
+      "zh": "美国总统特朗普称，美联储导致了这轮股市下跌。",
+      "words": {
+        "caused": {
+          "zh": "导致",
+          "pos": "v."
+        }
+      },
+      "explanation": "来源：央视新闻（央视网），2026-12-11。特朗普在社交媒体发文，将前一日美股大跌归因于美联储的利率政策。",
+      "shot": "shots/2026-12-11-04-trump-fed-stock-drop/001.jpg",
+      "audio": "audio/2026-12-11-04-trump-fed-stock-drop/001.mp3"
+    },
+    {
+      "en": "In a social media post on December 10, he said stocks fell 1,500 points.",
+      "zh": "他在 12 月 10 日的一则社交媒体帖文中说，股市跌了 1500 点。",
+      "words": {
+        "post": {
+          "zh": "帖子",
+          "pos": "n."
+        }
+      },
+      "shot": "shots/2026-12-11-04-trump-fed-stock-drop/001.jpg",
+      "audio": "audio/2026-12-11-04-trump-fed-stock-drop/002.mp3"
+    },
+    {
+      "en": "He said 2.3 trillion dollars of market value was lost.",
+      "zh": "他说市值蒸发了 2.3 万亿美元。",
+      "words": {
+        "trillion": {
+          "zh": "万亿",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-11-04-trump-fed-stock-drop/003.mp3"
+    },
+    {
+      "en": "He called the Fed's rate policy crazy.",
+      "zh": "他称美联储的利率政策“荒唐”。",
+      "words": {
+        "crazy": {
+          "zh": "荒唐的（原文引语）",
+          "pos": "adj."
+        }
+      },
+      "audio": "audio/2026-12-11-04-trump-fed-stock-drop/004.mp3"
+    },
+    {
+      "en": "He said a one percentage point rate cut would save 660 billion dollars.",
+      "zh": "他说降息一个百分点可节省 6600 亿美元。",
+      "words": {
+        "cut": {
+          "zh": "下调；降息",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-11-04-trump-fed-stock-drop/005.mp3"
+    },
+    {
+      "en": "He said the money could go to housing and to paying debt.",
+      "zh": "他说这笔钱可用于住房市场并偿还债务。",
+      "words": {
+        "debt": {
+          "zh": "债务",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-11-04-trump-fed-stock-drop/006.mp3"
+    },
+    {
+      "en": "The Fed raised rates by 25 basis points on December 9.",
+      "zh": "美联储 12 月 9 日加息 25 个基点。",
+      "words": {
+        "raised": {
+          "zh": "上调",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-11-04-trump-fed-stock-drop/007.mp3"
+    },
+    {
+      "en": "The vote was 12 to 0.",
+      "zh": "表决结果为 12 票赞成、0 票反对。",
+      "words": {},
+      "audio": "audio/2026-12-11-04-trump-fed-stock-drop/008.mp3"
+    },
+    {
+      "en": "The target range is now 4.00 to 4.25 percent.",
+      "zh": "联邦基金利率目标区间现为 4.00% 至 4.25%。",
+      "words": {
+        "range": {
+          "zh": "区间",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-11-04-trump-fed-stock-drop/009.mp3"
+    },
+    {
+      "en": "It was the second rate increase since September.",
+      "zh": "这是自 9 月以来的第二次加息。",
+      "words": {
+        "increase": {
+          "zh": "上调；加息",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-11-04-trump-fed-stock-drop/010.mp3"
+    },
+    {
+      "en": "The move matched market expectations.",
+      "zh": "这一决定符合市场预期。",
+      "words": {},
+      "audio": "audio/2026-12-11-04-trump-fed-stock-drop/011.mp3"
+    }
+  ]
+}

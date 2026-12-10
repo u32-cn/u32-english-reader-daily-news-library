@@ -1,0 +1,122 @@
+{
+  "title": "20261211 US Stocks Fall About 3 Percent",
+  "sentences": [
+    {
+      "en": "US stocks fell about 3 percent on December 10.",
+      "zh": "12 月 10 日美国股市下跌约 3%。",
+      "words": {
+        "fell": {
+          "zh": "下跌（fall 的过去式）",
+          "pos": "v."
+        }
+      },
+      "explanation": "来源：财联社（财联社），2026-12-11。三大股指当日低开低走，跌幅均接近 3%。",
+      "audio": "audio/2026-12-11-03-us-stocks-selloff/001.mp3"
+    },
+    {
+      "en": "The Dow Jones Industrial Average lost 3.13 percent.",
+      "zh": "道琼斯工业平均指数下跌 3.13%。",
+      "words": {
+        "average": {
+          "zh": "平均指数",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-11-03-us-stocks-selloff/002.mp3"
+    },
+    {
+      "en": "The S&P 500 dropped 2.91 percent.",
+      "zh": "标普 500 指数下跌 2.91%。",
+      "words": {
+        "dropped": {
+          "zh": "下跌",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-11-03-us-stocks-selloff/003.mp3"
+    },
+    {
+      "en": "The Nasdaq Composite, which is heavy in technology shares, fell 3.03 percent.",
+      "zh": "科技股占比高的纳斯达克综合指数下跌 3.03%。",
+      "words": {},
+      "audio": "audio/2026-12-11-03-us-stocks-selloff/004.mp3"
+    },
+    {
+      "en": "Technology shares were sold heavily during the session.",
+      "zh": "科技股在当日交易中被大量抛售。",
+      "words": {
+        "heavily": {
+          "zh": "大量地",
+          "pos": "adv."
+        }
+      },
+      "audio": "audio/2026-12-11-03-us-stocks-selloff/005.mp3"
+    },
+    {
+      "en": "The KBW bank index closed 21 percent below its record high.",
+      "zh": "KBW 银行股指数收于历史高点下方 21% 处。",
+      "words": {
+        "record": {
+          "zh": "创纪录的",
+          "pos": "adj."
+        }
+      },
+      "audio": "audio/2026-12-11-03-us-stocks-selloff/006.mp3"
+    },
+    {
+      "en": "A fall of 20 percent or more is called a bear market.",
+      "zh": "从高点下跌 20% 或更多被称为熊市。",
+      "words": {
+        "bear": {
+          "zh": "熊市（行情下跌）",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-11-03-us-stocks-selloff/007.mp3"
+    },
+    {
+      "en": "Nvidia fell more than 5 percent and neared its low for the year.",
+      "zh": "英伟达跌超 5%，逼近年内低点。",
+      "words": {
+        "neared": {
+          "zh": "接近",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-11-03-us-stocks-selloff/008.mp3"
+    },
+    {
+      "en": "Nvidia is the largest maker of chips for AI.",
+      "zh": "英伟达是最大的人工智能芯片制造商。",
+      "words": {
+        "maker": {
+          "zh": "制造商",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-11-03-us-stocks-selloff/009.mp3"
+    },
+    {
+      "en": "The Philadelphia Semiconductor Index dropped 4.69 percent.",
+      "zh": "费城半导体指数下跌 4.69%。",
+      "words": {
+        "semiconductor": {
+          "zh": "半导体",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-11-03-us-stocks-selloff/010.mp3"
+    },
+    {
+      "en": "European shares also fell, and Germany's DAX index lost 1.6 percent.",
+      "zh": "欧洲股市同样下跌，德国 DAX 指数跌 1.6%。",
+      "words": {
+        "lost": {
+          "zh": "下跌；失守",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-11-03-us-stocks-selloff/011.mp3"
+    }
+  ]
+}
