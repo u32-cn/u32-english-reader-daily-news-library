@@ -1,0 +1,128 @@
+{
+  "title": "20261211 Hong Kong Opens Global AI Conference",
+  "pronunciation": {
+    "waic": "way-ik"
+  },
+  "sentences": [
+    {
+      "en": "An AI, or artificial intelligence, conference opened in Hong Kong on December 10.",
+      "zh": "一场人工智能大会 12 月 10 日在香港开幕。",
+      "words": {
+        "conference": {
+          "zh": "大会；会议",
+          "pos": "n."
+        }
+      },
+      "explanation": "来源：中国日报（China Daily），2026-12-10。会议名为「2027 WAIC HONG KONG 全球启新盛会」。",
+      "audio": "audio/2026-12-11-02-hong-kong-waic/001.mp3"
+    },
+    {
+      "en": "The two-day event is held at the Hong Kong Science Park.",
+      "zh": "这场为期两天的活动在香港科学园举行。",
+      "words": {},
+      "audio": "audio/2026-12-11-02-hong-kong-waic/002.mp3"
+    },
+    {
+      "en": "Its theme is Open to More.",
+      "zh": "主题是「Open to More」（开放迎来更多可能）。",
+      "words": {
+        "theme": {
+          "zh": "主题",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-11-02-hong-kong-waic/003.mp3"
+    },
+    {
+      "en": "It brings together policymakers, scientists, investors and entrepreneurs from around the world.",
+      "zh": "活动汇聚了来自世界各地的政策制定者、科学家、投资者和企业家。",
+      "words": {
+        "policymakers": {
+          "zh": "政策制定者",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-11-02-hong-kong-waic/004.mp3"
+    },
+    {
+      "en": "The Hong Kong meeting is an extension of the World Artificial Intelligence Conference.",
+      "zh": "这场香港会议是世界人工智能大会的延伸活动。",
+      "words": {
+        "extension": {
+          "zh": "延伸；扩展活动",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-11-02-hong-kong-waic/005.mp3"
+    },
+    {
+      "en": "That conference has been held in Shanghai every year since 2018.",
+      "zh": "世界人工智能大会自 2018 年起每年在上海举办。",
+      "words": {},
+      "audio": "audio/2026-12-11-02-hong-kong-waic/006.mp3"
+    },
+    {
+      "en": "It will mark its 10th anniversary next year.",
+      "zh": "明年它将迎来十周年。",
+      "words": {
+        "anniversary": {
+          "zh": "周年",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-11-02-hong-kong-waic/007.mp3"
+    },
+    {
+      "en": "Chief Executive John Lee said AI companies now face problems of trust.",
+      "zh": "香港特区行政长官李家超表示，人工智能企业如今面对的是信任问题。",
+      "words": {
+        "trust": {
+          "zh": "信任",
+          "pos": "n."
+        }
+      },
+      "shot": "shots/2026-12-11-02-hong-kong-waic/008.jpg",
+      "audio": "audio/2026-12-11-02-hong-kong-waic/008.mp3"
+    },
+    {
+      "en": "Buyers ask where data is stored and which laws apply.",
+      "zh": "客户会问数据存在哪里、适用哪国法律。",
+      "words": {
+        "stored": {
+          "zh": "存储（store 的过去分词）",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-11-02-hong-kong-waic/009.mp3"
+    },
+    {
+      "en": "Hong Kong offers common law and a bilingual legal environment.",
+      "zh": "香港提供普通法体系和双语法律环境。",
+      "words": {
+        "bilingual": {
+          "zh": "双语的",
+          "pos": "adj."
+        }
+      },
+      "audio": "audio/2026-12-11-02-hong-kong-waic/010.mp3"
+    },
+    {
+      "en": "Lee called the city a superconnector and a super value-adder.",
+      "zh": "李家超称香港是「超级联系人」和「超级增值人」。",
+      "words": {},
+      "audio": "audio/2026-12-11-02-hong-kong-waic/011.mp3"
+    },
+    {
+      "en": "More than 50 technology companies and startups are showing their products.",
+      "zh": "超过 50 家科技公司和初创企业在会上展示产品。",
+      "words": {
+        "startups": {
+          "zh": "初创企业",
+          "pos": "n."
+        }
+      },
+      "shot": "shots/2026-12-11-02-hong-kong-waic/012.jpg",
+      "audio": "audio/2026-12-11-02-hong-kong-waic/012.mp3"
+    }
+  ]
+}

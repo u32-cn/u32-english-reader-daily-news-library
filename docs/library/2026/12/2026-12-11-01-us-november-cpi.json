@@ -1,0 +1,133 @@
+{
+  "title": "20261211 US Core Inflation Hits 2.9 Percent",
+  "sentences": [
+    {
+      "en": "US consumer prices rose 3.7 percent in November from a year earlier.",
+      "zh": "美国 11 月消费者价格同比上涨 3.7%。",
+      "words": {
+        "consumer": {
+          "zh": "消费者的",
+          "pos": "adj."
+        }
+      },
+      "explanation": "来源：财联社（财联社），2026-12-10。数据为美国 11 月消费者价格指数（CPI，衡量居民消费商品与服务价格变化）。",
+      "audio": "audio/2026-12-11-01-us-november-cpi/001.mp3"
+    },
+    {
+      "en": "The annual rate matched the market forecast.",
+      "zh": "这一同比涨幅与市场预期一致。",
+      "words": {
+        "matched": {
+          "zh": "与……相符",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-11-01-us-november-cpi/002.mp3"
+    },
+    {
+      "en": "Prices fell 0.1 percent compared with October.",
+      "zh": "价格环比下降 0.1%。",
+      "words": {
+        "fell": {
+          "zh": "下降（fall 的过去式）",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-11-01-us-november-cpi/003.mp3"
+    },
+    {
+      "en": "Core prices, which exclude food and energy, rose 2.9 percent.",
+      "zh": "剔除食品和能源的核心价格同比上涨 2.9%。",
+      "words": {
+        "core": {
+          "zh": "核心的",
+          "pos": "adj."
+        },
+        "exclude": {
+          "zh": "剔除",
+          "pos": "v."
+        }
+      },
+      "shot": "shots/2026-12-11-01-us-november-cpi/004.jpg",
+      "audio": "audio/2026-12-11-01-us-november-cpi/004.mp3"
+    },
+    {
+      "en": "That was the highest core rate since May.",
+      "zh": "这是今年 5 月以来最高的核心涨幅。",
+      "words": {
+        "highest": {
+          "zh": "最高的",
+          "pos": "adj."
+        }
+      },
+      "shot": "shots/2026-12-11-01-us-november-cpi/004.jpg",
+      "audio": "audio/2026-12-11-01-us-november-cpi/005.mp3"
+    },
+    {
+      "en": "Energy prices dropped 4.6 percent in November from a month earlier.",
+      "zh": "11 月能源价格环比下降 4.6%。",
+      "words": {},
+      "audio": "audio/2026-12-11-01-us-november-cpi/006.mp3"
+    },
+    {
+      "en": "Gasoline prices fell 8.6 percent and dragged the index down.",
+      "zh": "汽油价格下降 8.6%，拉低了整体指数。",
+      "words": {
+        "gasoline": {
+          "zh": "汽油",
+          "pos": "n."
+        },
+        "dragged": {
+          "zh": "拉低；拖累",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-11-01-us-november-cpi/007.mp3"
+    },
+    {
+      "en": "Food prices rose 0.5 percent during the month.",
+      "zh": "当月食品价格上涨 0.5%。",
+      "words": {},
+      "audio": "audio/2026-12-11-01-us-november-cpi/008.mp3"
+    },
+    {
+      "en": "Food bought at home cost 0.6 percent more than in October.",
+      "zh": "在家食用的食品价格环比上涨 0.6%。",
+      "words": {},
+      "audio": "audio/2026-12-11-01-us-november-cpi/009.mp3"
+    },
+    {
+      "en": "New claims for unemployment benefits reached 193,000 last week.",
+      "zh": "上周首次申领失业救济人数为 19.3 万。",
+      "words": {
+        "claims": {
+          "zh": "申领；索赔",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-11-01-us-november-cpi/010.mp3"
+    },
+    {
+      "en": "The 10-year US Treasury yield edged up to 4.95 percent.",
+      "zh": "美国 10 年期国债收益率小幅升至 4.95%。",
+      "words": {
+        "yield": {
+          "zh": "收益率",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-11-01-us-november-cpi/011.mp3"
+    },
+    {
+      "en": "US stock index futures fell, with Nasdaq 100 futures down 1.29 percent.",
+      "zh": "美国股指期货下跌，纳斯达克 100 指数期货跌 1.29%。",
+      "words": {
+        "futures": {
+          "zh": "期货",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-11-01-us-november-cpi/012.mp3"
+    }
+  ]
+}

@@ -160,7 +160,17 @@
       "title": "20261210 China Marks 25 Years in the WTO",
       "level": "B1",
       "file": "2026-12-10-08-china-wto-25-years.json"
+    },
+    {
+      "title": "20261211 US Core Inflation Hits 2.9 Percent",
+      "level": "B1",
+      "file": "2026-12-11-01-us-november-cpi.json"
+    },
+    {
+      "title": "20261211 Hong Kong Opens Global AI Conference",
+      "level": "B1",
+      "file": "2026-12-11-02-hong-kong-waic.json"
     }
   ],
-  "articleCount": 32
+  "articleCount": 34
 }
