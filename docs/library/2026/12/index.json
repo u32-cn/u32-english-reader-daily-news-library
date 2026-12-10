@@ -150,7 +150,17 @@
       "title": "20261210 Broadcom Raises AI Revenue Forecast",
       "level": "B1",
       "file": "2026-12-10-06-broadcom-ai-forecast.json"
+    },
+    {
+      "title": "20261210 China Stocks Rise as Consumers Lead",
+      "level": "B1",
+      "file": "2026-12-10-07-china-stocks-consumer-rally.json"
+    },
+    {
+      "title": "20261210 China Marks 25 Years in the WTO",
+      "level": "B1",
+      "file": "2026-12-10-08-china-wto-25-years.json"
     }
   ],
-  "articleCount": 30
+  "articleCount": 32
 }

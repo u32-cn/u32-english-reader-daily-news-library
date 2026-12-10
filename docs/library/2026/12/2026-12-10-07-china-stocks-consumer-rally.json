@@ -1,0 +1,128 @@
+{
+  "title": "20261210 China Stocks Rise as Consumers Lead",
+  "sentences": [
+    {
+      "en": "China's stock indexes rose on December 10, led by consumer shares.",
+      "zh": "12 月 10 日中国股市上涨，消费股领涨。",
+      "words": {
+        "indexes": {
+          "zh": "指数",
+          "pos": "n."
+        }
+      },
+      "explanation": "来源：上海证券报社（中国证券网），2026-12-10。当日 A 股主要股指集体反弹。",
+      "audio": "audio/2026-12-10-07-china-stocks-consumer-rally/001.mp3"
+    },
+    {
+      "en": "The Shanghai Composite Index added 0.49 percent to 3,652.71.",
+      "zh": "上证综指上涨 0.49%，报 3652.71 点。",
+      "words": {
+        "composite": {
+          "zh": "综合的",
+          "pos": "adj."
+        }
+      },
+      "audio": "audio/2026-12-10-07-china-stocks-consumer-rally/002.mp3"
+    },
+    {
+      "en": "The Shenzhen Component Index gained 1.20 percent to 10,795.10.",
+      "zh": "深证成指上涨 1.20%，报 10795.10 点。",
+      "words": {
+        "gained": {
+          "zh": "上涨",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-10-07-china-stocks-consumer-rally/003.mp3"
+    },
+    {
+      "en": "The ChiNext Index, which tracks growth companies, rose 1.52 percent.",
+      "zh": "追踪成长型企业的创业板指上涨 1.52%。",
+      "words": {
+        "tracks": {
+          "zh": "追踪",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-10-07-china-stocks-consumer-rally/004.mp3"
+    },
+    {
+      "en": "Combined trading in Shanghai and Shenzhen reached 1.67 trillion yuan.",
+      "zh": "沪深两市合计成交 1.67 万亿元。",
+      "words": {
+        "combined": {
+          "zh": "合计的",
+          "pos": "adj."
+        },
+        "yuan": {
+          "zh": "元（人民币）",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-10-07-china-stocks-consumer-rally/005.mp3"
+    },
+    {
+      "en": "More than 4,600 stocks gained, and 62 hit their daily limit.",
+      "zh": "超过 4600 只个股上涨，62 只涨停。",
+      "words": {
+        "limit": {
+          "zh": "涨跌幅上限",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-10-07-china-stocks-consumer-rally/006.mp3"
+    },
+    {
+      "en": "Food and drink shares led, and many liquor makers rose.",
+      "zh": "食品饮料股领涨，多只白酒股上涨。",
+      "words": {
+        "liquor": {
+          "zh": "白酒；烈酒",
+          "pos": "n."
+        }
+      },
+      "shot": "shots/2026-12-10-07-china-stocks-consumer-rally/007.jpg",
+      "audio": "audio/2026-12-10-07-china-stocks-consumer-rally/007.mp3"
+    },
+    {
+      "en": "Travel, hotel and retail shares also climbed.",
+      "zh": "旅游、酒店和零售股同样走高。",
+      "words": {},
+      "shot": "shots/2026-12-10-07-china-stocks-consumer-rally/007.jpg",
+      "audio": "audio/2026-12-10-07-china-stocks-consumer-rally/008.mp3"
+    },
+    {
+      "en": "Bank, insurance and defense electronics shares lagged the market.",
+      "zh": "银行、保险和军工电子股表现落后于大盘。",
+      "words": {
+        "lagged": {
+          "zh": "落后于",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-10-07-china-stocks-consumer-rally/009.mp3"
+    },
+    {
+      "en": "Semiconductor shares rose early, then gave back part of the gain.",
+      "zh": "半导体股早盘走高，随后回吐部分涨幅。",
+      "words": {
+        "gave": {
+          "zh": "（give 的过去式）让出；回吐",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-10-07-china-stocks-consumer-rally/010.mp3"
+    },
+    {
+      "en": "Turnover was higher than on the previous trading day.",
+      "zh": "成交额高于上一个交易日。",
+      "words": {
+        "turnover": {
+          "zh": "成交额",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-10-07-china-stocks-consumer-rally/011.mp3"
+    }
+  ]
+}
