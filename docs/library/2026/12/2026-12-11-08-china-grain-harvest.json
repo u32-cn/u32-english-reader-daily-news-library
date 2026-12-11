@@ -1,0 +1,132 @@
+{
+ "title": "20261211 China Grain Output Hits 722 Million Tonnes",
+ "sentences": [
+  {
+   "en": "China's grain output reached 722.345 million tonnes in 2026.",
+   "zh": "2026 年中国粮食总产量达到 7.22345 亿吨。",
+   "words": {
+    "grain": {
+     "zh": "粮食；谷物",
+     "pos": "n."
+    }
+   },
+   "explanation": "来源：新华社（新华网英文），2026-12-11。数据由国家统计局在 12 月 11 日发布。",
+    "audio": "audio/2026-12-11-08-china-grain-harvest/001.mp3"
+  },
+  {
+   "en": "That was up 7.47 million tonnes, or 1 percent, from 2025.",
+   "zh": "比上年增加 747 万吨，增长 1%。",
+   "words": {
+    "tonnes": {
+     "zh": "吨",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-11-08-china-grain-harvest/002.mp3"
+  },
+  {
+   "en": "The National Bureau of Statistics released the data on December 11.",
+   "zh": "国家统计局在 12 月 11 日发布这组数据。",
+   "words": {
+    "released": {
+     "zh": "发布",
+     "pos": "v."
+    }
+   },
+    "audio": "audio/2026-12-11-08-china-grain-harvest/003.mp3"
+  },
+  {
+   "en": "Output has stayed above 700 million tonnes for three years in a row.",
+   "zh": "粮食产量已连续三年保持在 7 亿吨以上。",
+   "words": {
+    "output": {
+     "zh": "产量",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-11-08-china-grain-harvest/004.mp3"
+  },
+  {
+   "en": "Average yield passed 400 kg per mu for the first time.",
+   "zh": "粮食单产首次突破每亩 400 公斤。",
+   "words": {
+    "yield": {
+     "zh": "单产；单位面积产量",
+     "pos": "n."
+    },
+    "mu": {
+     "zh": "亩，中国土地面积单位",
+     "pos": "n."
+    }
+   },
+   "explanation": "mu 是中国的土地面积单位，1 亩约合 667 平方米。",
+    "audio": "audio/2026-12-11-08-china-grain-harvest/005.mp3"
+  },
+  {
+   "en": "Yield rose 0.9 percent from a year earlier.",
+   "zh": "单产同比增长 0.9%。",
+   "words": {
+    "earlier": {
+     "zh": "（一年）之前",
+     "pos": "adv."
+    }
+   },
+    "audio": "audio/2026-12-11-08-china-grain-harvest/006.mp3"
+  },
+  {
+   "en": "Corn output rose 2.9 percent to 309.905 million tonnes.",
+   "zh": "玉米产量增长 2.9%，达 3.09905 亿吨。",
+   "words": {
+    "corn": {
+     "zh": "玉米",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-11-08-china-grain-harvest/007.mp3"
+  },
+  {
+   "en": "Total sown area grew 0.2 percent.",
+   "zh": "全国粮食播种面积增长 0.2%。",
+   "words": {
+    "sown": {
+     "zh": "播种的",
+     "pos": "adj."
+    }
+   },
+    "audio": "audio/2026-12-11-08-china-grain-harvest/008.mp3"
+  },
+  {
+   "en": "Summer grain output reached 150.53 million tonnes.",
+   "zh": "夏粮产量达到 1.5053 亿吨。",
+   "words": {
+    "summer": {
+     "zh": "夏季",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-11-08-china-grain-harvest/009.mp3"
+  },
+  {
+   "en": "Autumn grain output rose 1.3 percent to 543.525 million tonnes.",
+   "zh": "秋粮产量增长 1.3%，达 5.43525 亿吨。",
+   "words": {
+    "autumn": {
+     "zh": "秋季",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-11-08-china-grain-harvest/010.mp3"
+  },
+  {
+   "en": "An official said the harvest helps steady the global food market.",
+   "zh": "一名官员表示，丰收有助于稳定全球粮食市场。",
+   "words": {
+    "steady": {
+     "zh": "使稳定",
+     "pos": "v."
+    }
+   },
+    "audio": "audio/2026-12-11-08-china-grain-harvest/011.mp3"
+  }
+ ]
+}

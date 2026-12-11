@@ -1,0 +1,127 @@
+{
+ "title": "20261211 Chinese Shares Close Lower Friday",
+ "sentences": [
+  {
+   "en": "Chinese stocks closed lower on Friday, December 11.",
+   "zh": "中国股市 12 月 11 日（周五）收跌。",
+   "words": {
+    "closed": {
+     "zh": "收盘（处于某种状态）",
+     "pos": "v."
+    }
+   },
+   "explanation": "来源：新华社（新华网英文），2026-12-11。数据为 12 月 11 日 A 股收盘情况。",
+    "audio": "audio/2026-12-11-07-china-shares-close-lower/001.mp3"
+  },
+  {
+   "en": "The Shanghai Composite Index fell 0.65 percent to 3,629.1 points.",
+   "zh": "上证指数跌 0.65%，收报 3629.1 点。",
+   "words": {
+    "composite": {
+     "zh": "综合的",
+     "pos": "adj."
+    }
+   },
+    "audio": "audio/2026-12-11-07-china-shares-close-lower/002.mp3"
+  },
+  {
+   "en": "The Shenzhen Component Index lost 1.03 percent to 10,684.36 points.",
+   "zh": "深证成指跌 1.03%，收报 10684.36 点。",
+   "words": {
+    "component": {
+     "zh": "成分（指数）",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-11-07-china-shares-close-lower/003.mp3"
+  },
+  {
+   "en": "The ChiNext Index dropped 0.96 percent to 2,316.96 points.",
+   "zh": "创业板指跌 0.96%，收报 2316.96 点。",
+   "words": {
+    "dropped": {
+     "zh": "下跌",
+     "pos": "v."
+    }
+   },
+    "audio": "audio/2026-12-11-07-china-shares-close-lower/004.mp3"
+  },
+  {
+   "en": "ChiNext tracks China's growth companies, similar to Nasdaq.",
+   "zh": "创业板追踪中国的成长型企业，类似纳斯达克。",
+   "words": {
+    "tracks": {
+     "zh": "追踪",
+     "pos": "v."
+    }
+   },
+    "audio": "audio/2026-12-11-07-china-shares-close-lower/005.mp3"
+  },
+  {
+   "en": "The STAR Composite Index fell 2.47 percent to 1,532.21 points.",
+   "zh": "科创综指跌 2.47%，收报 1532.21 点。",
+   "words": {
+    "index": {
+     "zh": "指数",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-11-07-china-shares-close-lower/006.mp3"
+  },
+  {
+   "en": "The STAR index follows the sci-tech innovation board.",
+   "zh": "科创综指反映科创板股票的走势。",
+   "words": {
+    "sci-tech": {
+     "zh": "科技的（sci-tech 为缩写）",
+     "pos": "adj."
+    }
+   },
+    "audio": "audio/2026-12-11-07-china-shares-close-lower/007.mp3"
+  },
+  {
+   "en": "Turnover on the two markets was about 1.72 trillion yuan.",
+   "zh": "沪深两市成交额约 1.72 万亿元。",
+   "words": {
+    "turnover": {
+     "zh": "成交额",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-11-07-china-shares-close-lower/008.mp3"
+  },
+  {
+   "en": "That was up from 1.67 trillion yuan a day earlier.",
+   "zh": "较前一交易日的 1.67 万亿元有所放大。",
+   "words": {
+    "trillion": {
+     "zh": "万亿",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-11-07-china-shares-close-lower/009.mp3"
+  },
+  {
+   "en": "Tourism, hotel, dairy and liquor shares gained the most.",
+   "zh": "旅游、酒店、乳制品和白酒股涨幅居前。",
+   "words": {
+    "liquor": {
+     "zh": "白酒；烈酒",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-11-07-china-shares-close-lower/010.mp3"
+  },
+  {
+   "en": "Precious metals, memory chips and lithography equipment fell the most.",
+   "zh": "贵金属、存储芯片和光刻设备跌幅最大。",
+   "words": {
+    "lithography": {
+     "zh": "光刻（微影）",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-11-07-china-shares-close-lower/011.mp3"
+  }
+ ]
+}

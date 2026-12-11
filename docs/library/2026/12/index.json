@@ -190,7 +190,17 @@
       "title": "20261211 Anthropic Raises AI Risk Rating",
       "level": "B1",
       "file": "2026-12-11-06-anthropic-ai-risk-report.json"
+    },
+    {
+      "title": "20261211 Chinese Shares Close Lower Friday",
+      "level": "B1",
+      "file": "2026-12-11-07-china-shares-close-lower.json"
+    },
+    {
+      "title": "20261211 China Grain Output Hits 722 Million Tonnes",
+      "level": "B1",
+      "file": "2026-12-11-08-china-grain-harvest.json"
     }
   ],
-  "articleCount": 38
+  "articleCount": 40
 }
