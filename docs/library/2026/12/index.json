@@ -210,7 +210,17 @@
       "title": "20261212 RayNeo Shows AI Smart Glasses",
       "level": "B1",
       "file": "2026-12-12-02-rayneo-ai-glasses.json"
+    },
+    {
+      "title": "20261212 US Stocks Steady After Sell-Off",
+      "level": "B1",
+      "file": "2026-12-12-03-us-stocks-steady.json"
+    },
+    {
+      "title": "20261212 OpenAI Releases GPT-6.3 Astra",
+      "level": "B1",
+      "file": "2026-12-12-04-openai-gpt-6-3-astra.json"
     }
   ],
-  "articleCount": 42
+  "articleCount": 44
 }

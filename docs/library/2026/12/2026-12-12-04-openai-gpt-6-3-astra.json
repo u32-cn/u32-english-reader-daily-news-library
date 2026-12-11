@@ -1,0 +1,152 @@
+{
+ "title": "20261212 OpenAI Releases GPT-6.3 Astra",
+ "pronunciation": {
+  "astra": "as-truh"
+ },
+ "sentences": [
+  {
+   "en": "OpenAI released a new flagship AI model, GPT-6.3 Astra, on December 12.",
+   "zh": "OpenAI 在 12 月 12 日发布新一代旗舰 AI 模型 GPT-6.3 Astra。",
+   "words": {
+    "flagship": {
+     "zh": "旗舰级的",
+     "pos": "adj."
+    }
+   },
+   "explanation": "来源：OpenAI（财联社），2026-12-12。发布时间为北京时间周六凌晨。",
+    "audio": "audio/2026-12-12-04-openai-gpt-6-3-astra/001.mp3"
+  },
+  {
+   "en": "It is the company's first frontier model that understands sound and video directly.",
+   "zh": "这是该公司首个能直接理解声音和视频的前沿模型。",
+   "words": {
+    "frontier": {
+     "zh": "前沿的",
+     "pos": "adj."
+    },
+    "directly": {
+     "zh": "直接地",
+     "pos": "adv."
+    }
+   },
+    "audio": "audio/2026-12-12-04-openai-gpt-6-3-astra/002.mp3"
+  },
+  {
+   "en": "Older models first turned speech into text or split video into single frames.",
+   "zh": "此前的模型需要先把语音转成文字，或把视频拆成单帧。",
+   "words": {
+    "split": {
+     "zh": "拆分",
+     "pos": "v."
+    },
+    "frames": {
+     "zh": "画面帧",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-12-04-openai-gpt-6-3-astra/003.mp3"
+  },
+  {
+   "en": "The new model can link sound to people, actions and time in a video.",
+   "zh": "新模型能把声音与画面中的人物、动作和时间联系起来。",
+   "words": {
+    "link": {
+     "zh": "联系",
+     "pos": "v."
+    }
+   },
+   "shot": "shots/2026-12-12-04-openai-gpt-6-3-astra/004.jpg",
+    "audio": "audio/2026-12-12-04-openai-gpt-6-3-astra/004.mp3"
+  },
+  {
+   "en": "It also has a persistent mode, OpenAI said.",
+   "zh": "OpenAI 表示，它还引入了持续模式。",
+   "words": {
+    "persistent": {
+     "zh": "持续的",
+     "pos": "adj."
+    },
+    "mode": {
+     "zh": "模式",
+     "pos": "n."
+    }
+   },
+   "explanation": "persistent mode 指模型围绕同一目标长时间自主推进任务的工作模式。",
+    "audio": "audio/2026-12-12-04-openai-gpt-6-3-astra/005.mp3"
+  },
+  {
+   "en": "In this mode, it can work alone on one task for up to 24 hours.",
+   "zh": "在该模式下，它可以围绕同一任务自主工作最长 24 小时。",
+   "words": {
+    "alone": {
+     "zh": "单独地",
+     "pos": "adv."
+    }
+   },
+    "audio": "audio/2026-12-12-04-openai-gpt-6-3-astra/006.mp3"
+  },
+  {
+   "en": "On hard maths problems, it scored 78.5 percent with 24 hours per problem.",
+   "zh": "在一组高难度数学题上，每题给 24 小时，它得分 78.5%。",
+   "words": {
+    "maths": {
+     "zh": "数学",
+     "pos": "n."
+    },
+    "scored": {
+     "zh": "得分",
+     "pos": "v."
+    }
+   },
+    "audio": "audio/2026-12-12-04-openai-gpt-6-3-astra/007.mp3"
+  },
+  {
+   "en": "With normal reasoning, the same model scored 67.3 percent.",
+   "zh": "在常规最高推理强度下，同一模型得分 67.3%。",
+   "words": {
+    "reasoning": {
+     "zh": "推理",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-12-04-openai-gpt-6-3-astra/008.mp3"
+  },
+  {
+   "en": "API prices stay the same at 8 dollars per million input tokens.",
+   "zh": "API 定价保持不变，每百万输入词元 8 美元。",
+   "words": {
+    "tokens": {
+     "zh": "词元，模型处理文本的单位",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-12-04-openai-gpt-6-3-astra/009.mp3"
+  },
+  {
+   "en": "Paid ChatGPT users will get three times more usage than before.",
+   "zh": "付费 ChatGPT 用户的使用额度将提高到原来的三倍。",
+   "words": {
+    "usage": {
+     "zh": "使用量",
+     "pos": "n."
+    },
+    "paid": {
+     "zh": "付费的",
+     "pos": "adj."
+    }
+   },
+    "audio": "audio/2026-12-12-04-openai-gpt-6-3-astra/010.mp3"
+  },
+  {
+   "en": "The model is rolling out to Plus, Pro, Business, Edu and Enterprise users.",
+   "zh": "该模型将逐步向 Plus、Pro、Business、Edu 和 Enterprise 用户开放。",
+   "words": {
+    "rolling": {
+     "zh": "逐步推出",
+     "pos": "v."
+    }
+   },
+    "audio": "audio/2026-12-12-04-openai-gpt-6-3-astra/011.mp3"
+  }
+ ]
+}
