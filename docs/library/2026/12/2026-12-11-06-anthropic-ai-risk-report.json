@@ -1,0 +1,137 @@
+{
+ "title": "20261211 Anthropic Raises AI Risk Rating",
+ "sentences": [
+  {
+   "en": "Anthropic, a maker of AI, or artificial intelligence, models, raised a risk rating.",
+   "zh": "开发 AI（人工智能）模型的 Anthropic 上调了一项风险评级。",
+   "words": {
+    "raised": {
+     "zh": "上调",
+     "pos": "v."
+    },
+    "rating": {
+     "zh": "评级",
+     "pos": "n."
+    }
+   },
+   "explanation": "来源：凤凰网科技（凤凰网），2026-12-11。Anthropic 发布最新 AI 风险评估报告，上调对 AI 自动化研发风险的评估。",
+    "audio": "audio/2026-12-11-06-anthropic-ai-risk-report/001.mp3"
+  },
+  {
+   "en": "The rating covers AI that improves AI research without people.",
+   "zh": "这一评级针对的是无需人工即可改进 AI 研发的 AI。",
+   "words": {
+    "covers": {
+     "zh": "涵盖",
+     "pos": "v."
+    }
+   },
+    "audio": "audio/2026-12-11-06-anthropic-ai-risk-report/002.mp3"
+  },
+  {
+   "en": "Anthropic changed it from low to uncertain on December 11.",
+   "zh": "Anthropic 在 12 月 11 日将其从“低”调整为“不确定”。",
+   "words": {
+    "uncertain": {
+     "zh": "不确定的",
+     "pos": "adj."
+    }
+   },
+    "audio": "audio/2026-12-11-06-anthropic-ai-risk-report/003.mp3"
+  },
+  {
+   "en": "Its newest model, Model 7, can finish some research work alone.",
+   "zh": "其最新的内部模型“Model 7”能独立完成部分研发工作。",
+   "words": {
+    "alone": {
+     "zh": "独自",
+     "pos": "adv."
+    }
+   },
+    "audio": "audio/2026-12-11-06-anthropic-ai-risk-report/004.mp3"
+  },
+  {
+   "en": "The company said those results can go straight into production.",
+   "zh": "公司称这些成果可以直接投入生产。",
+   "words": {
+    "production": {
+     "zh": "生产",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-11-06-anthropic-ai-risk-report/005.mp3"
+  },
+  {
+   "en": "It has moved pre-training of its next frontier model to January 2027.",
+   "zh": "它已将下一代前沿模型的预训练推迟至 2027 年 1 月。",
+   "words": {
+    "pre-training": {
+     "zh": "预训练",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-11-06-anthropic-ai-risk-report/006.mp3"
+  },
+  {
+   "en": "It said the delay could be longer.",
+   "zh": "它表示推迟可能还会更久。",
+   "words": {},
+    "audio": "audio/2026-12-11-06-anthropic-ai-risk-report/007.mp3"
+  },
+  {
+   "en": "New frontier models must now wait 14 days before research use.",
+   "zh": "新的前沿模型投入使用前需经过 14 天等待期。",
+   "words": {
+    "frontier": {
+     "zh": "前沿的",
+     "pos": "adj."
+    }
+   },
+    "audio": "audio/2026-12-11-06-anthropic-ai-risk-report/008.mp3"
+  },
+  {
+   "en": "That waiting period is still being tested.",
+   "zh": "该等待期目前仍处于试验阶段。",
+   "words": {
+    "tested": {
+     "zh": "试验",
+     "pos": "v."
+    }
+   },
+    "audio": "audio/2026-12-11-06-anthropic-ai-risk-report/009.mp3"
+  },
+  {
+   "en": "Anthropic kept its alignment risk rating at low.",
+   "zh": "Anthropic 仍将对齐风险的评级维持在“低”。",
+   "words": {
+    "alignment": {
+     "zh": "对齐（让 AI 行为符合人类意图）",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-11-06-anthropic-ai-risk-report/010.mp3"
+  },
+  {
+   "en": "Alignment means making model behaviour follow human goals.",
+   "zh": "对齐指让模型行为符合人类目标。",
+   "words": {
+    "behaviour": {
+     "zh": "行为",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-11-06-anthropic-ai-risk-report/011.mp3"
+  },
+  {
+   "en": "It also said no lab can fully stop attackers from stealing model weights.",
+   "zh": "它还说，没有实验室能完全阻止攻击者窃取模型权重。",
+   "words": {
+    "weights": {
+     "zh": "（模型）权重",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-11-06-anthropic-ai-risk-report/012.mp3"
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "title": "20261211 China Launches Gaofen-7 02 Satellite",
+ "pronunciation": {
+  "gaofen": "gow-fen"
+ },
+ "sentences": [
+  {
+   "en": "China launched the Gaofen-7 02 satellite on December 11.",
+   "zh": "中国在 12 月 11 日发射了高分七号 02 卫星。",
+   "words": {
+    "launched": {
+     "zh": "发射",
+     "pos": "v."
+    }
+   },
+   "explanation": "来源：中国航天报（今日头条），2026-12-11。高分七号 02 卫星由长征四号乙运载火箭送入轨道。",
+    "audio": "audio/2026-12-11-05-gaofen-7-02-satellite/001.mp3"
+  },
+  {
+   "en": "A Long March 4B rocket carried it into space.",
+   "zh": "一枚长征四号乙运载火箭将它送入太空。",
+   "words": {
+    "carried": {
+     "zh": "运载",
+     "pos": "v."
+    }
+   },
+   "shot": "shots/2026-12-11-05-gaofen-7-02-satellite/002.jpg",
+    "audio": "audio/2026-12-11-05-gaofen-7-02-satellite/002.mp3"
+  },
+  {
+   "en": "The rocket lifted off at 11:11 a.m. from the Taiyuan Satellite Launch Center.",
+   "zh": "火箭于上午 11 时 11 分从太原卫星发射中心点火升空。",
+   "words": {
+    "lifted": {
+     "zh": "升空",
+     "pos": "v."
+    }
+   },
+   "shot": "shots/2026-12-11-05-gaofen-7-02-satellite/002.jpg",
+    "audio": "audio/2026-12-11-05-gaofen-7-02-satellite/003.mp3"
+  },
+  {
+   "en": "The satellite reached its planned orbit, and the mission was a success.",
+   "zh": "卫星进入预定轨道，发射任务取得成功。",
+   "words": {
+    "orbit": {
+     "zh": "轨道",
+     "pos": "n."
+    }
+   },
+   "shot": "shots/2026-12-11-05-gaofen-7-02-satellite/002.jpg",
+    "audio": "audio/2026-12-11-05-gaofen-7-02-satellite/004.mp3"
+  },
+  {
+   "en": "A unit of the China Aerospace Science and Technology Corporation built it.",
+   "zh": "这颗卫星由中国航天科技集团所属单位抓总研制。",
+   "words": {
+    "unit": {
+     "zh": "单位；下属机构",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-11-05-gaofen-7-02-satellite/005.mp3"
+  },
+  {
+   "en": "The Long March 4B is a three-stage rocket that burns liquid fuel.",
+   "zh": "长征四号乙是常温液体三级运载火箭。",
+   "words": {
+    "stage": {
+     "zh": "级（火箭分级）",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-11-05-gaofen-7-02-satellite/006.mp3"
+  },
+  {
+   "en": "It can put 3.3 tonnes into a 500-kilometre sun-synchronous orbit.",
+   "zh": "它可将 3.3 吨载荷送入 500 公里太阳同步轨道。",
+   "words": {
+    "tonnes": {
+     "zh": "吨",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-11-05-gaofen-7-02-satellite/007.mp3"
+  },
+  {
+   "en": "It can also launch one satellite or several satellites at once.",
+   "zh": "它也可以一次发射一颗或多颗卫星。",
+   "words": {
+    "at once": {
+     "zh": "同时",
+     "pos": "phr."
+    }
+   },
+    "audio": "audio/2026-12-11-05-gaofen-7-02-satellite/008.mp3"
+  },
+  {
+   "en": "This was the 685th flight of the Long March rocket family.",
+   "zh": "这是长征系列运载火箭的第 685 次飞行。",
+   "words": {
+    "flight": {
+     "zh": "飞行（发射次数）",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-11-05-gaofen-7-02-satellite/009.mp3"
+  }
+ ]
+}

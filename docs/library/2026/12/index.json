@@ -180,7 +180,17 @@
       "title": "20261211 Trump Blames Fed for Stock Drop",
       "level": "B1",
       "file": "2026-12-11-04-trump-fed-stock-drop.json"
+    },
+    {
+      "title": "20261211 China Launches Gaofen-7 02 Satellite",
+      "level": "B1",
+      "file": "2026-12-11-05-gaofen-7-02-satellite.json"
+    },
+    {
+      "title": "20261211 Anthropic Raises AI Risk Rating",
+      "level": "B1",
+      "file": "2026-12-11-06-anthropic-ai-risk-report.json"
     }
   ],
-  "articleCount": 36
+  "articleCount": 38
 }
