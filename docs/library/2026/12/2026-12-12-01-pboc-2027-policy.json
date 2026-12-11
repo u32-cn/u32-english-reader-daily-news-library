@@ -1,0 +1,173 @@
+{
+ "title": "20261212 China Central Bank Keeps Policy Loose",
+ "pronunciation": {},
+ "sentences": [
+  {
+   "en": "China's central bank will keep monetary policy moderately loose next year.",
+   "zh": "中国人民银行表示，明年将继续实施适度宽松的货币政策。",
+   "words": {
+    "moderately": {
+     "zh": "适度地",
+     "pos": "adv."
+    },
+    "loose": {
+     "zh": "宽松的",
+     "pos": "adj."
+    }
+   },
+   "explanation": "来源：中国人民银行（财联社），2026-12-11。适度宽松是货币政策的一种取向，意味着保持较低利率和充裕资金。",
+    "audio": "audio/2026-12-12-01-pboc-2027-policy/001.mp3"
+  },
+  {
+   "en": "The People's Bank of China announced the plan after a meeting on December 11.",
+   "zh": "中国人民银行在 12 月 11 日的会议后公布了这一安排。",
+   "words": {
+    "announced": {
+     "zh": "公布；宣布",
+     "pos": "v."
+    }
+   },
+    "audio": "audio/2026-12-12-01-pboc-2027-policy/002.mp3"
+  },
+  {
+   "en": "Governor Pan Gongsheng chaired the meeting, the bank said.",
+   "zh": "央行称，行长潘功胜主持了会议。",
+   "words": {
+    "governor": {
+     "zh": "行长",
+     "pos": "n."
+    },
+    "chaired": {
+     "zh": "主持",
+     "pos": "v."
+    }
+   },
+    "audio": "audio/2026-12-12-01-pboc-2027-policy/003.mp3"
+  },
+  {
+   "en": "It will use tools such as cuts to reserve requirements and interest rates.",
+   "zh": "央行将综合运用降准、降息等工具。",
+   "words": {
+    "reserve": {
+     "zh": "准备金",
+     "pos": "n."
+    },
+    "requirements": {
+     "zh": "要求；规定",
+     "pos": "n."
+    }
+   },
+   "explanation": "reserve requirement 指存款准备金率，即银行必须留在央行的存款比例。",
+    "audio": "audio/2026-12-12-01-pboc-2027-policy/004.mp3"
+  },
+  {
+   "en": "A reserve requirement is the share of deposits banks must hold.",
+   "zh": "存款准备金率是银行必须留存存款的比例。",
+   "words": {
+    "share": {
+     "zh": "份额；比例",
+     "pos": "n."
+    },
+    "deposits": {
+     "zh": "存款",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-12-01-pboc-2027-policy/005.mp3"
+  },
+  {
+   "en": "The bank said it will keep liquidity ample.",
+   "zh": "央行表示将保持流动性充裕。",
+   "words": {
+    "liquidity": {
+     "zh": "流动性，市场上可用的资金",
+     "pos": "n."
+    },
+    "ample": {
+     "zh": "充足的",
+     "pos": "adj."
+    }
+   },
+    "audio": "audio/2026-12-12-01-pboc-2027-policy/006.mp3"
+  },
+  {
+   "en": "It aims to keep the yuan exchange rate basically stable.",
+   "zh": "目标是保持人民币汇率基本稳定。",
+   "words": {
+    "exchange": {
+     "zh": "兑换；汇率",
+     "pos": "n."
+    },
+    "stable": {
+     "zh": "稳定的",
+     "pos": "adj."
+    }
+   },
+    "audio": "audio/2026-12-12-01-pboc-2027-policy/007.mp3"
+  },
+  {
+   "en": "It will support Central Huijin as a stabilization fund.",
+   "zh": "央行将支持中央汇金发挥稳定市场基金的作用。",
+   "words": {
+    "support": {
+     "zh": "支持",
+     "pos": "v."
+    }
+   },
+   "explanation": "中央汇金是国有投资机构，在市场下跌时买入股票以稳定股价。",
+    "audio": "audio/2026-12-12-01-pboc-2027-policy/008.mp3"
+  },
+  {
+   "en": "It will speed up building its own cross-border yuan payment system.",
+   "zh": "央行将加快建设自主可控的跨境人民币支付体系。",
+   "words": {
+    "cross-border": {
+     "zh": "跨境的",
+     "pos": "adj."
+    },
+    "payment": {
+     "zh": "支付",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-12-01-pboc-2027-policy/009.mp3"
+  },
+  {
+   "en": "It will also guide banks to support technology and small firms.",
+   "zh": "央行还将引导银行支持科技企业和中小企业。",
+   "words": {
+    "guide": {
+     "zh": "引导",
+     "pos": "v."
+    }
+   },
+    "audio": "audio/2026-12-12-01-pboc-2027-policy/010.mp3"
+  },
+  {
+   "en": "The meeting followed the Central Economic Work Conference on December 9 and 10.",
+   "zh": "这次会议是在 12 月 9 日至 10 日中央经济工作会议之后召开的。",
+   "words": {
+    "followed": {
+     "zh": "在……之后发生",
+     "pos": "v."
+    }
+   },
+    "audio": "audio/2026-12-12-01-pboc-2027-policy/011.mp3"
+  },
+  {
+   "en": "The plan sets the direction of economic policy for 2027.",
+   "zh": "这一安排确定了 2027 年经济政策的方向。",
+   "words": {
+    "direction": {
+     "zh": "方向",
+     "pos": "n."
+    },
+    "policy": {
+     "zh": "政策",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-12-01-pboc-2027-policy/012.mp3"
+  }
+ ]
+}

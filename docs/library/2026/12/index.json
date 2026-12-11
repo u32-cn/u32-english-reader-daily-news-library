@@ -200,7 +200,17 @@
       "title": "20261211 China Grain Output Hits 722 Million Tonnes",
       "level": "B1",
       "file": "2026-12-11-08-china-grain-harvest.json"
+    },
+    {
+      "title": "20261212 China Central Bank Keeps Policy Loose",
+      "level": "B1",
+      "file": "2026-12-12-01-pboc-2027-policy.json"
+    },
+    {
+      "title": "20261212 RayNeo Shows AI Smart Glasses",
+      "level": "B1",
+      "file": "2026-12-12-02-rayneo-ai-glasses.json"
     }
   ],
-  "articleCount": 40
+  "articleCount": 42
 }

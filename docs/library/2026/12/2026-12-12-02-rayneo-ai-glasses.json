@@ -1,0 +1,153 @@
+{
+ "title": "20261212 RayNeo Shows AI Smart Glasses",
+ "pronunciation": {
+  "rayneo": "ray-nee-oh"
+ },
+ "sentences": [
+  {
+   "en": "Chinese firm RayNeo showed a new pair of AI smart glasses on December 11.",
+   "zh": "中国公司雷鸟创新在 12 月 11 日展示了一款新的 AI 智能眼镜。",
+   "words": {
+    "firm": {
+     "zh": "公司",
+     "pos": "n."
+    }
+   },
+   "explanation": "来源：雷鸟创新（IT之家），2026-12-11。AI, or artificial intelligence, 指人工智能。",
+    "audio": "audio/2026-12-12-02-rayneo-ai-glasses/001.mp3"
+  },
+  {
+   "en": "The glasses are called RayNeo iO+ and will be launched in spring.",
+   "zh": "这款眼镜名为雷鸟 iO+，将于春季正式发布。",
+   "words": {
+    "launched": {
+     "zh": "发布；推出",
+     "pos": "v."
+    }
+   },
+    "audio": "audio/2026-12-12-02-rayneo-ai-glasses/002.mp3"
+  },
+  {
+   "en": "They weigh 45 grams and come in two colors.",
+   "zh": "整机重 45 克，有星云、摩卡两款配色。",
+   "words": {
+    "grams": {
+     "zh": "克",
+     "pos": "n."
+    }
+   },
+   "shot": "shots/2026-12-12-02-rayneo-ai-glasses/001.jpg",
+    "audio": "audio/2026-12-12-02-rayneo-ai-glasses/003.mp3"
+  },
+  {
+   "en": "The company said they use a fourth-generation color optical system.",
+   "zh": "公司称其首发第四代彩色光学系统。",
+   "words": {
+    "generation": {
+     "zh": "代",
+     "pos": "n."
+    },
+    "optical": {
+     "zh": "光学的",
+     "pos": "adj."
+    }
+   },
+   "explanation": "optical system 指眼镜里把画面光线送到眼睛的光学结构。",
+    "audio": "audio/2026-12-12-02-rayneo-ai-glasses/004.mp3"
+  },
+  {
+   "en": "The screen looks like a 32-inch display from 2 metres away.",
+   "zh": "屏幕在 2 米距离下等效 32 英寸的显示尺寸。",
+   "words": {
+    "display": {
+     "zh": "显示屏",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-12-02-rayneo-ai-glasses/005.mp3"
+  },
+  {
+   "en": "Peak brightness reaches 2,200 nits.",
+   "zh": "峰值亮度达 2,200 尼特。",
+   "words": {
+    "brightness": {
+     "zh": "亮度",
+     "pos": "n."
+    },
+    "nits": {
+     "zh": "尼特，亮度单位",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-12-02-rayneo-ai-glasses/006.mp3"
+  },
+  {
+   "en": "Users can switch between two-eye and one-eye color modes.",
+   "zh": "用户可在双目全彩与单目全彩两种模式间快速切换。",
+   "words": {
+    "switch": {
+     "zh": "切换",
+     "pos": "v."
+    },
+    "modes": {
+     "zh": "模式",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-12-02-rayneo-ai-glasses/007.mp3"
+  },
+  {
+   "en": "The two-eye mode shows maps clearly while walking.",
+   "zh": "走路时用双目全彩模式能更清楚地看地图导航。",
+   "words": {
+    "maps": {
+     "zh": "地图",
+     "pos": "n."
+    }
+   },
+   "shot": "shots/2026-12-12-02-rayneo-ai-glasses/002.jpg",
+    "audio": "audio/2026-12-12-02-rayneo-ai-glasses/008.mp3"
+  },
+  {
+   "en": "The one-eye mode helps people see the road when riding a bike.",
+   "zh": "骑车时切换到单目全彩模式，能更好看清前方路面。",
+   "words": {
+    "riding": {
+     "zh": "骑行",
+     "pos": "v."
+    }
+   },
+    "audio": "audio/2026-12-12-02-rayneo-ai-glasses/009.mp3"
+  },
+  {
+   "en": "A prediction engine shows flight and taxi cards on the lens.",
+   "zh": "行为预测引擎会把航班、打车等信息以卡片形式显示在镜片上。",
+   "words": {
+    "engine": {
+     "zh": "引擎",
+     "pos": "n."
+    },
+    "lens": {
+     "zh": "镜片",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-12-02-rayneo-ai-glasses/010.mp3"
+  },
+  {
+   "en": "The company has not announced the price yet.",
+   "zh": "公司尚未公布价格。",
+   "words": {
+    "price": {
+     "zh": "价格",
+     "pos": "n."
+    },
+    "announced": {
+     "zh": "公布",
+     "pos": "v."
+    }
+   },
+    "audio": "audio/2026-12-12-02-rayneo-ai-glasses/011.mp3"
+  }
+ ]
+}
