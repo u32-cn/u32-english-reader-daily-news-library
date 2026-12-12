@@ -240,7 +240,17 @@
       "title": "20261212 Hefei Opens Quantum Technology Conference",
       "level": "B1",
       "file": "2026-12-12-08-hefei-quantum-conference.json"
+    },
+    {
+      "title": "20261213 Airlines Breach Exposes Passenger Data",
+      "level": "B1",
+      "file": "2026-12-13-01-europe-airlines-data-breach.json"
+    },
+    {
+      "title": "20261213 Hikvision Drops Robot Unit Spin-Off",
+      "level": "B1",
+      "file": "2026-12-13-02-hikvision-hikrobot-ipo.json"
     }
   ],
-  "articleCount": 48
+  "articleCount": 50
 }

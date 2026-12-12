@@ -1,0 +1,126 @@
+{
+ "title": "20261213 Hikvision Drops Robot Unit Spin-Off",
+ "pronunciation": {
+  "hikvision": "hik-vizh-un",
+  "hikrobot": "hik-roh-bot"
+ },
+ "sentences": [
+  {
+   "en": "Hikvision has ended a plan to list its robot unit on ChiNext.",
+   "zh": "海康威视终止了让旗下机器人子公司到创业板上市的计划。",
+   "words": {
+    "ended": {
+     "zh": "终止",
+     "pos": "v."
+    },
+    "unit": {
+     "zh": "子公司",
+     "pos": "n."
+    }
+   },
+   "shot": "shots/2026-12-13-02-hikvision-hikrobot-ipo/001.jpg",
+   "explanation": "来源：海康威视（证券时报），2026-12-12。公司 12 月 11 日晚间公告董事会决议，距离启动筹备已近五年。",
+    "audio": "audio/2026-12-13-02-hikvision-hikrobot-ipo/001.mp3"
+  },
+  {
+   "en": "The company said its board approved the decision on December 11.",
+   "zh": "公司称，董事会于 12 月 11 日通过了这一决定。",
+   "words": {},
+    "audio": "audio/2026-12-13-02-hikvision-hikrobot-ipo/002.mp3"
+  },
+  {
+   "en": "It will also withdraw all share-sale application papers, the company said.",
+   "zh": "公司表示，将同时撤回全部上市申请文件。",
+   "words": {
+    "withdraw": {
+     "zh": "撤回",
+     "pos": "v."
+    }
+   },
+    "audio": "audio/2026-12-13-02-hikvision-hikrobot-ipo/003.mp3"
+  },
+  {
+   "en": "ChiNext is a stock market in Shenzhen for fast-growing firms.",
+   "zh": "创业板是深圳一个面向成长型企业的股票市场。",
+   "words": {
+    "stock": {
+     "zh": "股票的",
+     "pos": "adj."
+    }
+   },
+    "audio": "audio/2026-12-13-02-hikvision-hikrobot-ipo/004.mp3"
+  },
+  {
+   "en": "The unit, Hikrobot, makes machine vision and mobile robots.",
+   "zh": "这家子公司名为海康机器人，生产机器视觉产品和移动机器人。",
+   "words": {
+    "vision": {
+     "zh": "视觉",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-13-02-hikvision-hikrobot-ipo/005.mp3"
+  },
+  {
+   "en": "Hikvision started the spin-off plan in December 2021.",
+   "zh": "海康威视于 2021 年 12 月启动这项分拆计划。",
+   "words": {
+    "spin-off": {
+     "zh": "分拆",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-13-02-hikvision-hikrobot-ipo/006.mp3"
+  },
+  {
+   "en": "The Shenzhen exchange accepted the listing application in March 2023.",
+   "zh": "深交所于 2023 年 3 月受理其上市申请。",
+   "words": {},
+    "audio": "audio/2026-12-13-02-hikvision-hikrobot-ipo/007.mp3"
+  },
+  {
+   "en": "Hikrobot planned to raise about 6 billion yuan in the share sale.",
+   "zh": "海康机器人原计划在发行中募资约 60 亿元。",
+   "words": {
+    "raise": {
+     "zh": "募集",
+     "pos": "v."
+    }
+   },
+    "audio": "audio/2026-12-13-02-hikvision-hikrobot-ipo/008.mp3"
+  },
+  {
+   "en": "Hikvision said market conditions had changed.",
+   "zh": "海康威视称，是综合考虑了市场环境变化。",
+   "words": {
+    "conditions": {
+     "zh": "环境",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-13-02-hikvision-hikrobot-ipo/009.mp3"
+  },
+  {
+   "en": "The decision still needs approval from shareholders, the company said.",
+   "zh": "公司称，该决定尚需提交股东会审议。",
+   "words": {
+    "shareholders": {
+     "zh": "股东",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-13-02-hikvision-hikrobot-ipo/010.mp3"
+  },
+  {
+   "en": "Hikrobot has led global mobile robot shipments for three straight years.",
+   "zh": "海康机器人的移动机器人出货量已连续三年位居全球第一。",
+   "words": {
+    "shipments": {
+     "zh": "出货量",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-13-02-hikvision-hikrobot-ipo/011.mp3"
+  }
+ ]
+}

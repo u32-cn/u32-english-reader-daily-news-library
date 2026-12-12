@@ -1,0 +1,137 @@
+{
+ "title": "20261213 Airlines Breach Exposes Passenger Data",
+ "pronunciation": {
+  "apexx": "ay-pex"
+ },
+ "sentences": [
+  {
+   "en": "Two European budget airlines said a cyber attack exposed data on over 575,000 passengers.",
+   "zh": "两家欧洲廉价航空公司表示，一次网络攻击泄露了超过 57.5 万名乘客的信息。",
+   "words": {
+    "exposed": {
+     "zh": "使泄露",
+     "pos": "v."
+    }
+   },
+   "explanation": "来源：瑞安航空（新华社），2026-12-12。两家公司 12 月 11 日发布声明，攻击发生在第三方支付处理商系统内。",
+    "audio": "audio/2026-12-13-01-europe-airlines-data-breach/001.mp3"
+  },
+  {
+   "en": "The attack hit their shared payment processor, a company based in London.",
+   "zh": "攻击发生在两家公司共用的支付处理商身上，这家公司位于伦敦。",
+   "words": {
+    "processor": {
+     "zh": "处理商",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-13-01-europe-airlines-data-breach/002.mp3"
+  },
+  {
+   "en": "APEXX, the payment processor, has not commented on the incident.",
+   "zh": "这家名为阿佩克斯的支付处理商尚未就此事作出回应。",
+   "words": {},
+    "audio": "audio/2026-12-13-01-europe-airlines-data-breach/003.mp3"
+  },
+  {
+   "en": "A payment processor handles card payments for sellers.",
+   "zh": "支付处理商替商家处理刷卡付款。",
+   "words": {
+    "handles": {
+     "zh": "处理",
+     "pos": "v."
+    }
+   },
+    "audio": "audio/2026-12-13-01-europe-airlines-data-breach/004.mp3"
+  },
+  {
+   "en": "Ireland's Ryanair said about 500,000 of its passengers were affected.",
+   "zh": "爱尔兰瑞安航空称，约 50 万名乘客受到影响。",
+   "words": {
+    "affected": {
+     "zh": "受影响的",
+     "pos": "adj."
+    }
+   },
+   "shot": "shots/2026-12-13-01-europe-airlines-data-breach/004.jpg",
+    "audio": "audio/2026-12-13-01-europe-airlines-data-breach/005.mp3"
+  },
+  {
+   "en": "Names, contact details and booking numbers were taken, it said.",
+   "zh": "该公司称，姓名、联系方式和预订编号被窃取。",
+   "words": {
+    "booking": {
+     "zh": "预订",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-13-01-europe-airlines-data-breach/006.mp3"
+  },
+  {
+   "en": "No payment information was stolen, Ryanair added.",
+   "zh": "瑞安航空补充称，支付信息没有被窃取。",
+   "words": {
+    "stolen": {
+     "zh": "被窃取",
+     "pos": "v."
+    }
+   },
+    "audio": "audio/2026-12-13-01-europe-airlines-data-breach/007.mp3"
+  },
+  {
+   "en": "Britain's Jet2 said about 75,000 of its customers were affected.",
+   "zh": "英国捷特二航空称，约 7.5 万名客户受到影响。",
+   "words": {
+    "customers": {
+     "zh": "客户",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-13-01-europe-airlines-data-breach/008.mp3"
+  },
+  {
+   "en": "Payment details of 23 Jet2 customers were accessed.",
+   "zh": "其中 23 名捷特二航空客户的支付信息被访问。",
+   "words": {
+    "accessed": {
+     "zh": "被访问",
+     "pos": "v."
+    }
+   },
+    "audio": "audio/2026-12-13-01-europe-airlines-data-breach/009.mp3"
+  },
+  {
+   "en": "Ryanair said its own computer systems were not affected.",
+   "zh": "瑞安航空称，其自家电脑系统没有受到影响。",
+   "words": {
+    "systems": {
+     "zh": "系统",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-13-01-europe-airlines-data-breach/010.mp3"
+  },
+  {
+   "en": "Hungary's Wizz Air said some customer accounts were accessed on December 10.",
+   "zh": "匈牙利威兹航空称，12 月 10 日发现部分客户账户遭未经授权访问。",
+   "words": {
+    "accounts": {
+     "zh": "账户",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-13-01-europe-airlines-data-breach/011.mp3"
+  },
+  {
+   "en": "Email addresses leaked, but passwords and bank card details were safe.",
+   "zh": "客户的电子邮箱地址泄露，但密码和银行卡信息未失窃。",
+   "words": {
+    "passwords": {
+     "zh": "密码",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-13-01-europe-airlines-data-breach/012.mp3"
+  }
+ ]
+}
