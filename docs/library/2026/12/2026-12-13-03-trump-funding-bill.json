@@ -1,0 +1,139 @@
+{
+ "title": "20261213 Trump Signs Bill to Avert Shutdown",
+ "pronunciation": {
+  "trump": "trump"
+ },
+ "sentences": [
+  {
+   "en": "US President Donald Trump signed a short-term funding bill on December 12.",
+   "zh": "美国总统特朗普于 12 月 12 日签署了一项短期拨款法案。",
+   "words": {
+    "signed": {
+     "zh": "签署",
+     "pos": "v."
+    }
+   },
+   "shot": "shots/2026-12-13-03-trump-funding-bill/001.jpg",
+   "explanation": "来源：美国总统特朗普（国际在线），2026-12-12。特朗普当天签署法案，为大部分联邦政府机构提供资金至 2027 年 3 月 19 日。",
+    "audio": "audio/2026-12-13-03-trump-funding-bill/001.mp3"
+  },
+  {
+   "en": "The law keeps most federal agencies funded until March 19, 2027.",
+   "zh": "该法案为大部分联邦机构提供资金直到 2027 年 3 月 19 日。",
+   "words": {
+    "agencies": {
+     "zh": "机构",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-13-03-trump-funding-bill/002.mp3"
+  },
+  {
+   "en": "Congress passed it late on December 11, before the midnight deadline.",
+   "zh": "国会于 12 月 11 日晚在午夜截止期限前通过了该法案。",
+   "words": {},
+    "audio": "audio/2026-12-13-03-trump-funding-bill/003.mp3"
+  },
+  {
+   "en": "The Senate approved the bill by 82 votes to 14.",
+   "zh": "参议院以 82 票赞成、14 票反对通过该法案。",
+   "words": {
+    "senate": {
+     "zh": "参议院",
+     "pos": "n."
+    },
+    "approved": {
+     "zh": "通过",
+     "pos": "v."
+    }
+   },
+    "audio": "audio/2026-12-13-03-trump-funding-bill/004.mp3"
+  },
+  {
+   "en": "The House of Representatives had passed it on December 9.",
+   "zh": "众议院已于 12 月 9 日通过该法案。",
+   "words": {
+    "representatives": {
+     "zh": "代表（众议院议员）",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-13-03-trump-funding-bill/005.mp3"
+  },
+  {
+   "en": "The House vote was 344 to 74.",
+   "zh": "众议院表决结果为 344 票对 74 票。",
+   "words": {},
+    "audio": "audio/2026-12-13-03-trump-funding-bill/006.mp3"
+  },
+  {
+   "en": "A shutdown means the government stops some services because it lacks money.",
+   "zh": "政府停摆指政府因缺乏资金而停止部分服务。",
+   "words": {
+    "shutdown": {
+     "zh": "（政府）停摆",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-13-03-trump-funding-bill/007.mp3"
+  },
+  {
+   "en": "Three areas get money for the full fiscal year, until September 30, 2027.",
+   "zh": "有三个领域获得整个财年的拨款，直到 2027 年 9 月 30 日。",
+   "words": {
+    "fiscal": {
+     "zh": "财政的",
+     "pos": "adj."
+    }
+   },
+    "audio": "audio/2026-12-13-03-trump-funding-bill/008.mp3"
+  },
+  {
+   "en": "They are veterans affairs, military construction and the legislative branch.",
+   "zh": "它们分别是退伍军人事务、军事建设和国会立法部门。",
+   "words": {
+    "veterans": {
+     "zh": "退伍军人",
+     "pos": "n."
+    },
+    "legislative": {
+     "zh": "立法的",
+     "pos": "adj."
+    }
+   },
+    "audio": "audio/2026-12-13-03-trump-funding-bill/009.mp3"
+  },
+  {
+   "en": "Trump told reporters that the government would not shut down.",
+   "zh": "特朗普对记者表示，美国政府不会停摆。",
+   "words": {},
+    "audio": "audio/2026-12-13-03-trump-funding-bill/010.mp3"
+  },
+  {
+   "en": "Democrats won majorities in both chambers in the November midterm elections.",
+   "zh": "民主党在 11 月的中期选举中赢得两院多数席位。",
+   "words": {
+    "midterm": {
+     "zh": "中期的",
+     "pos": "adj."
+    },
+    "chambers": {
+     "zh": "（立法机构的）议院",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-13-03-trump-funding-bill/011.mp3"
+  },
+  {
+   "en": "New funding talks will begin after Democrats take control of Congress.",
+   "zh": "新一轮拨款谈判将在民主党掌控国会后展开。",
+   "words": {
+    "control": {
+     "zh": "控制权",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-13-03-trump-funding-bill/012.mp3"
+  }
+ ]
+}
