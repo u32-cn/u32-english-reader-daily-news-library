@@ -1,0 +1,128 @@
+{
+ "title": "20261212 Hefei Opens Quantum Technology Conference",
+ "pronunciation": {
+  "hefei": "huh-fay",
+  "anhui": "ahn-hway"
+ },
+ "sentences": [
+  {
+   "en": "A quantum technology conference opened in Hefei, Anhui, on December 12.",
+   "zh": "量子科技大会 12 月 12 日在安徽合肥开幕。",
+   "words": {
+    "quantum": {
+     "zh": "量子的",
+     "pos": "adj."
+    },
+    "conference": {
+     "zh": "大会",
+     "pos": "n."
+    }
+   },
+   "shot": "shots/2026-12-12-08-hefei-quantum-conference/001.jpg",
+   "explanation": "来源：人民网安徽频道（人民网），2026-12-12。会期三天，地点为合肥滨湖国际会展中心。",
+    "audio": "audio/2026-12-12-08-hefei-quantum-conference/001.mp3"
+  },
+  {
+   "en": "The meeting runs for three days, from December 12 to 14.",
+   "zh": "会议持续三天，从 12 月 12 日到 14 日。",
+   "words": {},
+    "audio": "audio/2026-12-12-08-hefei-quantum-conference/002.mp3"
+  },
+  {
+   "en": "It has one main forum and eight smaller ones.",
+   "zh": "大会设一场主论坛和八场专业子论坛。",
+   "words": {
+    "forum": {
+     "zh": "论坛",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-12-08-hefei-quantum-conference/003.mp3"
+  },
+  {
+   "en": "The smaller forums cover quantum communication, computing and measurement.",
+   "zh": "子论坛覆盖量子通信、量子计算和量子精密测量。",
+   "words": {
+    "communication": {
+     "zh": "通信",
+     "pos": "n."
+    },
+    "measurement": {
+     "zh": "测量",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-12-08-hefei-quantum-conference/004.mp3"
+  },
+  {
+   "en": "About 2,000 researchers, company staff and investors joined.",
+   "zh": "约 2000 名科研专家、企业代表和投资人参会。",
+   "words": {
+    "researchers": {
+     "zh": "研究人员",
+     "pos": "n."
+    },
+    "investors": {
+     "zh": "投资人",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-12-08-hefei-quantum-conference/005.mp3"
+  },
+  {
+   "en": "Firms from outside Anhui make up about 41.2 percent of attendees.",
+   "zh": "省外参会企业占比约 41.2%。",
+   "words": {},
+    "audio": "audio/2026-12-12-08-hefei-quantum-conference/006.mp3"
+  },
+  {
+   "en": "That is about 20 percentage points more than last year.",
+   "zh": "这比去年提升约 20 个百分点。",
+   "words": {},
+    "audio": "audio/2026-12-12-08-hefei-quantum-conference/007.mp3"
+  },
+  {
+   "en": "More than 20 central state-owned companies took part.",
+   "zh": "20 余家中央企业参会。",
+   "words": {
+    "state-owned": {
+     "zh": "国有的",
+     "pos": "adj."
+    }
+   },
+    "audio": "audio/2026-12-12-08-hefei-quantum-conference/008.mp3"
+  },
+  {
+   "en": "They presented work from a shared centre for quantum talent.",
+   "zh": "它们展示了央企量子人才科创空间的建设成效。",
+   "words": {},
+    "audio": "audio/2026-12-12-08-hefei-quantum-conference/009.mp3"
+  },
+  {
+   "en": "The event will also release new research and industry results.",
+   "zh": "大会期间还将发布一批重大科技和产业成果。",
+   "words": {
+    "release": {
+     "zh": "发布",
+     "pos": "v."
+    },
+    "results": {
+     "zh": "成果",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-12-08-hefei-quantum-conference/010.mp3"
+  },
+  {
+   "en": "Quantum technology is a front field for future industries.",
+   "zh": "量子科技是未来产业的前沿领域。",
+   "words": {
+    "front": {
+     "zh": "前沿",
+     "pos": "adj."
+    }
+   },
+    "audio": "audio/2026-12-12-08-hefei-quantum-conference/011.mp3"
+  }
+ ]
+}

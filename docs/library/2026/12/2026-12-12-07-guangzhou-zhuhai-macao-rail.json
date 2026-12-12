@@ -1,0 +1,132 @@
+{
+ "title": "20261212 Macao High-Speed Rail Link Breaks Ground",
+ "pronunciation": {
+  "hezhou": "huh-joh",
+  "hengqin": "hung-chin"
+ },
+ "sentences": [
+  {
+   "en": "A new high-speed railway section in Zhuhai started building on December 12.",
+   "zh": "珠海一段新的高铁线路 12 月 12 日开工。",
+   "words": {
+    "section": {
+     "zh": "区段",
+     "pos": "n."
+    }
+   },
+   "explanation": "来源：广东省人民政府（央视网），2026-12-12。开工活动在横琴粤澳深度合作区举行。",
+    "audio": "audio/2026-12-12-07-guangzhou-zhuhai-macao-rail/001.mp3"
+  },
+  {
+   "en": "The 15.6-kilometre section links Hezhou station with Hengqin.",
+   "zh": "这一段长 15.6 公里，连接鹤洲站与横琴。",
+   "words": {
+    "links": {
+     "zh": "连接",
+     "pos": "v."
+    }
+   },
+   "shot": "shots/2026-12-12-07-guangzhou-zhuhai-macao-rail/002.jpg",
+    "audio": "audio/2026-12-12-07-guangzhou-zhuhai-macao-rail/002.mp3"
+  },
+  {
+   "en": "It will cost more than 9.7 billion yuan.",
+   "zh": "项目投资超过 97 亿元人民币。",
+   "words": {
+    "billion": {
+     "zh": "十亿",
+     "pos": "num."
+    }
+   },
+    "audio": "audio/2026-12-12-07-guangzhou-zhuhai-macao-rail/003.mp3"
+  },
+  {
+   "en": "The line is part of the Beijing-Hong Kong-Macao corridor.",
+   "zh": "该线路是京哈—京港澳通道的一部分。",
+   "words": {
+    "corridor": {
+     "zh": "通道",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-12-07-guangzhou-zhuhai-macao-rail/004.mp3"
+  },
+  {
+   "en": "That corridor is one of China's eight north-south rail routes.",
+   "zh": "这条通道是中国“八纵八横”高铁网中的纵向通道之一。",
+   "words": {
+    "routes": {
+     "zh": "路线",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-12-07-guangzhou-zhuhai-macao-rail/005.mp3"
+  },
+  {
+   "en": "The project is also listed in the 15th Five-Year Plan.",
+   "zh": "该项目也被列入“十五五”规划纲要。",
+   "words": {
+    "listed": {
+     "zh": "列入",
+     "pos": "v."
+    }
+   },
+    "audio": "audio/2026-12-12-07-guangzhou-zhuhai-macao-rail/006.mp3"
+  },
+  {
+   "en": "Builders plan to finish the work in 2031.",
+   "zh": "建设方计划在 2031 年建成。",
+   "words": {
+    "builders": {
+     "zh": "建设方",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-12-07-guangzhou-zhuhai-macao-rail/007.mp3"
+  },
+  {
+   "en": "The section will join the Zhuhai-Zhaoqing line, now under construction.",
+   "zh": "该段将衔接正在建设的珠海至肇庆高铁。",
+   "words": {
+    "construction": {
+     "zh": "建设",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-12-07-guangzhou-zhuhai-macao-rail/008.mp3"
+  },
+  {
+   "en": "Hengqin will then have direct trains to most of China.",
+   "zh": "届时横琴将开行直达全国大部分地区的列车。",
+   "words": {
+    "direct": {
+     "zh": "直达的",
+     "pos": "adj."
+    }
+   },
+    "audio": "audio/2026-12-12-07-guangzhou-zhuhai-macao-rail/009.mp3"
+  },
+  {
+   "en": "Southern Zhuhai and Macao have no high-speed rail link today.",
+   "zh": "目前珠海南部和澳门还没有高铁通达。",
+   "words": {
+    "mainland": {
+     "zh": "内地",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-12-07-guangzhou-zhuhai-macao-rail/010.mp3"
+  },
+  {
+   "en": "The station will also connect with buses and new local roads.",
+   "zh": "车站还将配套公交接驳和市政道路改造。",
+   "words": {
+    "connect": {
+     "zh": "连接",
+     "pos": "v."
+    }
+   },
+    "audio": "audio/2026-12-12-07-guangzhou-zhuhai-macao-rail/011.mp3"
+  }
+ ]
+}
