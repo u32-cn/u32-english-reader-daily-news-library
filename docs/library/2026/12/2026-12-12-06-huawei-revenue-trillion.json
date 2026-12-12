@@ -1,0 +1,131 @@
+{
+ "title": "20261212 Huawei Revenue May Top One Trillion",
+ "pronunciation": {
+  "xu": "shoo",
+  "xinsheng": "shin-shung"
+ },
+ "sentences": [
+  {
+   "en": "Huawei said on December 12 that its 2026 revenue may pass 1 trillion yuan.",
+   "zh": "华为 12 月 12 日表示，其 2026 年营收可能突破 1 万亿元人民币。",
+   "words": {
+    "revenue": {
+     "zh": "营收",
+     "pos": "n."
+    },
+    "pass": {
+     "zh": "超过",
+     "pos": "v."
+    }
+   },
+   "explanation": "来源：华为（澎湃新闻），2026-12-12。数据来自华为轮值董事长徐直军在供应伙伴大会上的致辞。",
+    "audio": "audio/2026-12-12-06-huawei-revenue-trillion/001.mp3"
+  },
+  {
+   "en": "The company called the result a record high and better than expected.",
+   "zh": "公司称这一结果创下历史新高，好于预期。",
+   "words": {
+    "record": {
+     "zh": "创纪录的",
+     "pos": "adj."
+    }
+   },
+    "audio": "audio/2026-12-12-06-huawei-revenue-trillion/002.mp3"
+  },
+  {
+   "en": "Rotating Chairman Eric Xu gave the figures in a speech to suppliers.",
+   "zh": "轮值董事长徐直军在面向供应商的致辞中给出了这些数字。",
+   "words": {
+    "suppliers": {
+     "zh": "供应商",
+     "pos": "n."
+    },
+    "rotating": {
+     "zh": "轮值的",
+     "pos": "adj."
+    }
+   },
+   "shot": "shots/2026-12-12-06-huawei-revenue-trillion/003.jpg",
+    "audio": "audio/2026-12-12-06-huawei-revenue-trillion/003.mp3"
+  },
+  {
+   "en": "Huawei posted the speech on Xinsheng Community, its internal forum.",
+   "zh": "华为把这份致辞发布在其内部论坛“心声社区”上。",
+   "words": {},
+   "explanation": "Xinsheng Community（心声社区）是华为员工的内部网上论坛。",
+    "audio": "audio/2026-12-12-06-huawei-revenue-trillion/004.mp3"
+  },
+  {
+   "en": "Xu said Huawei shipped more than 1 million Ascend chips in 2026.",
+   "zh": "徐直军说，华为 2026 年昇腾芯片发货量突破 100 万。",
+   "words": {
+    "shipped": {
+     "zh": "出货",
+     "pos": "v."
+    }
+   },
+    "audio": "audio/2026-12-12-06-huawei-revenue-trillion/005.mp3"
+  },
+  {
+   "en": "Ascend is Huawei's chip family for AI, or artificial intelligence.",
+   "zh": "昇腾是华为面向人工智能的芯片系列。",
+   "words": {
+    "chip": {
+     "zh": "芯片",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-12-06-huawei-revenue-trillion/006.mp3"
+  },
+  {
+   "en": "That was more than the company had planned at the start of the year.",
+   "zh": "这一数字高于公司年初的计划。",
+   "words": {
+    "planned": {
+     "zh": "计划",
+     "pos": "v."
+    }
+   },
+    "audio": "audio/2026-12-12-06-huawei-revenue-trillion/007.mp3"
+  },
+  {
+   "en": "He said Ascend shipments could grow ten times in five years.",
+   "zh": "他表示，昇腾发货量未来五年有望增长 10 倍。",
+   "words": {
+    "shipments": {
+     "zh": "发货量",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-12-06-huawei-revenue-trillion/008.mp3"
+  },
+  {
+   "en": "Each new Ascend generation should double computing power, he added.",
+   "zh": "他补充说，昇腾每一代新芯片的算力应翻一倍。",
+   "words": {},
+    "audio": "audio/2026-12-12-06-huawei-revenue-trillion/009.mp3"
+  },
+  {
+   "en": "He also said supply is Huawei's main limit in the coming years.",
+   "zh": "他还说，未来几年供应不足是华为的主要短板。",
+   "words": {
+    "supply": {
+     "zh": "供应",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-12-06-huawei-revenue-trillion/010.mp3"
+  },
+  {
+   "en": "Huawei needs enough parts to keep growing, he said.",
+   "zh": "他说，华为需要足够的零部件才能继续增长。",
+   "words": {
+    "parts": {
+     "zh": "零部件",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-12-06-huawei-revenue-trillion/011.mp3"
+  }
+ ]
+}

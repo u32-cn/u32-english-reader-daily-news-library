@@ -1,0 +1,129 @@
+{
+ "title": "20261212 Nasdaq-100 Adds Anthropic in Reshuffle",
+ "pronunciation": {
+  "anthropic": "an-throp-ik"
+ },
+ "sentences": [
+  {
+   "en": "Nasdaq said on December 11 that five companies will join its Nasdaq-100 Index.",
+   "zh": "纳斯达克 12 月 11 日表示，将有五家公司加入纳斯达克 100 指数。",
+   "words": {
+    "index": {
+     "zh": "指数",
+     "pos": "n."
+    }
+   },
+   "explanation": "来源：纳斯达克（新浪财经），2026-12-12。纳斯达克在美国时间 12 月 11 日公布年度成分股调整结果。",
+    "audio": "audio/2026-12-12-05-nasdaq-100-reconstitution/001.mp3"
+  },
+  {
+   "en": "The change takes effect before the market opens on Monday, December 21.",
+   "zh": "调整将于 12 月 21 日周一开盘前生效。",
+   "words": {
+    "effect": {
+     "zh": "生效",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-12-05-nasdaq-100-reconstitution/002.mp3"
+  },
+  {
+   "en": "The Nasdaq-100 Index tracks 100 of the largest non-financial companies listed on Nasdaq.",
+   "zh": "纳斯达克 100 指数跟踪在纳斯达克上市的 100 家最大的非金融公司。",
+   "words": {
+    "tracks": {
+     "zh": "跟踪",
+     "pos": "v."
+    },
+    "listed": {
+     "zh": "上市的",
+     "pos": "adj."
+    }
+   },
+    "audio": "audio/2026-12-12-05-nasdaq-100-reconstitution/003.mp3"
+  },
+  {
+   "en": "The new members are Anthropic, General Motors, Hilton, Kimberly-Clark and Medline.",
+   "zh": "新纳入的公司是 Anthropic、通用汽车、希尔顿、金佰利和 Medline。",
+   "words": {
+    "members": {
+     "zh": "成员",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-12-05-nasdaq-100-reconstitution/004.mp3"
+  },
+  {
+   "en": "Anthropic trades under the ticker ANT.",
+   "zh": "Anthropic 的交易代码是 ANT。",
+   "words": {
+    "ticker": {
+     "zh": "股票交易代码",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-12-05-nasdaq-100-reconstitution/005.mp3"
+  },
+  {
+   "en": "It joined under Nasdaq's fast entry rules, the exchange said.",
+   "zh": "纳斯达克表示，该公司依据快速纳入规则进入指数。",
+   "words": {
+    "rules": {
+     "zh": "规则",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-12-05-nasdaq-100-reconstitution/006.mp3"
+  },
+  {
+   "en": "Nasdaq announced those rules on December 3.",
+   "zh": "纳斯达克在 12 月 3 日公布了这些规则。",
+   "words": {
+    "announced": {
+     "zh": "公布",
+     "pos": "v."
+    }
+   },
+    "audio": "audio/2026-12-12-05-nasdaq-100-reconstitution/007.mp3"
+  },
+  {
+   "en": "Five other companies will leave the index on the same day.",
+   "zh": "另外五家公司将在同一天退出该指数。",
+   "words": {
+    "leave": {
+     "zh": "退出",
+     "pos": "v."
+    }
+   },
+    "audio": "audio/2026-12-12-05-nasdaq-100-reconstitution/008.mp3"
+  },
+  {
+   "en": "They are Alnylam, CoreWeave, DexCom, Microchip and Old Dominion.",
+   "zh": "它们分别是 Alnylam、CoreWeave、德康医疗、微芯科技和 Old Dominion。",
+   "words": {},
+    "audio": "audio/2026-12-12-05-nasdaq-100-reconstitution/009.mp3"
+  },
+  {
+   "en": "More than 200 investment products track the index, Nasdaq said.",
+   "zh": "纳斯达克表示，有 200 多只投资产品跟踪该指数。",
+   "words": {
+    "products": {
+     "zh": "产品",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-12-05-nasdaq-100-reconstitution/010.mp3"
+  },
+  {
+   "en": "Those products hold over 800 billion dollars in assets.",
+   "zh": "这些产品持有的资产超过 8000 亿美元。",
+   "words": {
+    "assets": {
+     "zh": "资产",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-12-05-nasdaq-100-reconstitution/011.mp3"
+  }
+ ]
+}

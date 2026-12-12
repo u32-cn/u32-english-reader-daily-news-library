@@ -220,7 +220,17 @@
       "title": "20261212 OpenAI Releases GPT-6.3 Astra",
       "level": "B1",
       "file": "2026-12-12-04-openai-gpt-6-3-astra.json"
+    },
+    {
+      "title": "20261212 Nasdaq-100 Adds Anthropic in Reshuffle",
+      "level": "B1",
+      "file": "2026-12-12-05-nasdaq-100-reconstitution.json"
+    },
+    {
+      "title": "20261212 Huawei Revenue May Top One Trillion",
+      "level": "B1",
+      "file": "2026-12-12-06-huawei-revenue-trillion.json"
     }
   ],
-  "articleCount": 44
+  "articleCount": 46
 }
