@@ -1,0 +1,140 @@
+{
+ "title": "20261213 Quantum Firm Releases Computer OS",
+ "pronunciation": {
+  "guodun": "gwoh-doon",
+  "ez-q": "ee-zee-kyoo"
+ },
+ "sentences": [
+  {
+   "en": "QuantumCTek released a home-made quantum computer operating system, ez-Q OS, on December 13.",
+   "zh": "国盾量子于 12 月 13 日发布国产量子计算操作系统 ez-Q OS。",
+   "words": {
+    "released": {
+     "zh": "发布",
+     "pos": "v."
+    }
+   },
+   "shot": "shots/2026-12-13-06-guodun-quantum-os/001.jpg",
+   "explanation": "来源：国盾量子（上海证券报），2026-12-13。产品名为 ez-Q OS，由科大国盾量子技术股份有限公司在 2026 量子科技和产业大会上发布。",
+    "audio": "audio/2026-12-13-06-guodun-quantum-os/001.mp3"
+  },
+  {
+   "en": "An operating system, or OS, is software that runs the hardware and programs.",
+   "zh": "操作系统（OS）是运行硬件与程序的软件。",
+   "words": {
+    "software": {
+     "zh": "软件",
+     "pos": "n."
+    },
+    "hardware": {
+     "zh": "硬件",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-13-06-guodun-quantum-os/002.mp3"
+  },
+  {
+   "en": "The system lets a quantum computer work with many machines and users.",
+   "zh": "该系统能让量子计算机支持多台整机与多用户协同运行。",
+   "words": {},
+    "audio": "audio/2026-12-13-06-guodun-quantum-os/003.mp3"
+  },
+  {
+   "en": "It receives user programs and controls cooling and measuring equipment.",
+   "zh": "它接收用户程序，并控制制冷与测控设备。",
+   "words": {},
+    "audio": "audio/2026-12-13-06-guodun-quantum-os/004.mp3"
+  },
+  {
+   "en": "It covers automatic calibration, measurement, task scheduling and electronics control.",
+   "zh": "功能覆盖自动校准、测量、任务调度和电子学控制。",
+   "words": {
+    "automatic": {
+     "zh": "自动的",
+     "pos": "adj."
+    },
+    "scheduling": {
+     "zh": "调度",
+     "pos": "n."
+    }
+   },
+   "shot": "shots/2026-12-13-06-guodun-quantum-os/001.jpg",
+    "audio": "audio/2026-12-13-06-guodun-quantum-os/005.mp3"
+  },
+  {
+   "en": "Before, researchers set each setting by hand and often tried many times.",
+   "zh": "过去，研究人员需要手动逐项设置，往往反复试错。",
+   "words": {
+    "researchers": {
+     "zh": "研究人员",
+     "pos": "n."
+    },
+    "setting": {
+     "zh": "设置项、参数",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-13-06-guodun-quantum-os/006.mp3"
+  },
+  {
+   "en": "Now two commands can flip a quantum bit and then measure it.",
+   "zh": "现在只需两条指令，就能完成翻转量子比特再测量的操作。",
+   "words": {
+    "commands": {
+     "zh": "指令",
+     "pos": "n."
+    },
+    "flip": {
+     "zh": "翻转",
+     "pos": "v."
+    }
+   },
+    "audio": "audio/2026-12-13-06-guodun-quantum-os/007.mp3"
+  },
+  {
+   "en": "QuantumCTek is the only company that joined the Zuchongzhi experiments.",
+   "zh": "国盾量子是唯一参与“祖冲之号”实验的企业单位。",
+   "words": {
+    "experiments": {
+     "zh": "实验",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-13-06-guodun-quantum-os/008.mp3"
+  },
+  {
+   "en": "It began work on quantum computing in 2015.",
+   "zh": "该公司从 2015 年起布局量子计算领域。",
+   "words": {},
+    "audio": "audio/2026-12-13-06-guodun-quantum-os/009.mp3"
+  },
+  {
+   "en": "The technology came from the University of Science and Technology of China.",
+   "zh": "该成果技术来源于中国科学技术大学。",
+   "words": {
+    "technology": {
+     "zh": "技术",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-13-06-guodun-quantum-os/010.mp3"
+  },
+  {
+   "en": "Test versions already ran at China Telecom Quantum and Zhejiang University.",
+   "zh": "内测版本已在中电信量子集团、浙江大学等单位应用。",
+   "words": {},
+    "audio": "audio/2026-12-13-06-guodun-quantum-os/011.mp3"
+  },
+  {
+   "en": "The conference in Hefei runs from December 12 to 14.",
+   "zh": "这场大会在合肥举行，会期为 12 月 12 日至 14 日。",
+   "words": {
+    "conference": {
+     "zh": "大会",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-13-06-guodun-quantum-os/012.mp3"
+  }
+ ]
+}

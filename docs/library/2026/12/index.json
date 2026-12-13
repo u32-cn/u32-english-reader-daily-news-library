@@ -265,7 +265,17 @@
       "title": "20261213 Malaysia Rail Link Opens First Section",
       "level": "B1",
       "file": "2026-12-13-05-malaysia-ecrl-first-section.json"
+    },
+    {
+      "title": "20261213 Quantum Firm Releases Computer OS",
+      "level": "B1",
+      "file": "2026-12-13-06-guodun-quantum-os.json"
+    },
+    {
+      "title": "20261213 Sanao Nuclear Unit Joins Grid",
+      "level": "B1",
+      "file": "2026-12-13-07-sanao-nuclear-grid.json"
     }
   ],
-  "articleCount": 53
+  "articleCount": 55
 }

@@ -1,0 +1,135 @@
+{
+ "title": "20261213 Sanao Nuclear Unit Joins Grid",
+ "pronunciation": {
+  "sanao": "san-ow",
+  "hualong": "hwah-long"
+ },
+ "sentences": [
+  {
+   "en": "Unit 2 of the Sanao nuclear plant in Zhejiang joined the power grid on December 13.",
+   "zh": "浙江三澳核电项目 2 号机组于 12 月 13 日首次并网发电。",
+   "words": {},
+   "explanation": "来源：中国广核集团（证券时报），2026-12-13。并网时间为 12 月 13 日 12 时 38 分，机组发出第一度电，具备向电网输入电力的能力。",
+    "audio": "audio/2026-12-13-07-sanao-nuclear-grid/001.mp3"
+  },
+  {
+   "en": "The plant is in Cangnan county, Wenzhou.",
+   "zh": "该核电站位于温州苍南县。",
+   "words": {},
+    "audio": "audio/2026-12-13-07-sanao-nuclear-grid/002.mp3"
+  },
+  {
+   "en": "It is the first Hualong One nuclear project in the Yangtze River Delta.",
+   "zh": "它是长三角地区首个“华龙一号”核电项目。",
+   "words": {
+    "delta": {
+     "zh": "三角洲",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-13-07-sanao-nuclear-grid/003.mp3"
+  },
+  {
+   "en": "Unit 1 of the project started producing power on April 29, 2026.",
+   "zh": "该项目的 1 号机组已于 2026 年 4 月 29 日投产发电。",
+   "words": {
+    "producing": {
+     "zh": "生产（电力）",
+     "pos": "v."
+    }
+   },
+    "audio": "audio/2026-12-13-07-sanao-nuclear-grid/004.mp3"
+  },
+  {
+   "en": "Construction of Unit 2 began on December 30, 2021.",
+   "zh": "2 号机组于 2021 年 12 月 30 日开工建设。",
+   "words": {},
+    "audio": "audio/2026-12-13-07-sanao-nuclear-grid/005.mp3"
+  },
+  {
+   "en": "It is the fourth nuclear unit that CGN connected to the grid this year.",
+   "zh": "这是中广核今年并网的第 4 台核电机组。",
+   "words": {
+    "connected": {
+     "zh": "并入（电网）",
+     "pos": "v."
+    }
+   },
+    "audio": "audio/2026-12-13-07-sanao-nuclear-grid/006.mp3"
+  },
+  {
+   "en": "The project is China's first nuclear plant to bring in private capital.",
+   "zh": "该项目是全国首个引入民营资本的核电项目。",
+   "words": {
+    "private": {
+     "zh": "民营的、私人的",
+     "pos": "adj."
+    },
+    "capital": {
+     "zh": "资本",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-13-07-sanao-nuclear-grid/007.mp3"
+  },
+  {
+   "en": "Builders used 24 core devices made in China for the first time.",
+   "zh": "建设中首次实现 24 项核心设备国产化应用。",
+   "words": {
+    "devices": {
+     "zh": "设备",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-13-07-sanao-nuclear-grid/008.mp3"
+  },
+  {
+   "en": "They also added more than 1,500 local firms to the supplier list.",
+   "zh": "1500 余家地方企业被纳入供应商库。",
+   "words": {
+    "supplier": {
+     "zh": "供应商",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-13-07-sanao-nuclear-grid/009.mp3"
+  },
+  {
+   "en": "The unit will now run tests with rising power levels.",
+   "zh": "机组接下来将进入带负荷试运行，逐步提升功率。",
+   "words": {
+    "levels": {
+     "zh": "水平、档位",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-13-07-sanao-nuclear-grid/010.mp3"
+  },
+  {
+   "en": "It is expected to start full operation in 2027.",
+   "zh": "预计将于 2027 年正式投产发电。",
+   "words": {
+    "expected": {
+     "zh": "预计",
+     "pos": "v."
+    }
+   },
+    "audio": "audio/2026-12-13-07-sanao-nuclear-grid/011.mp3"
+  },
+  {
+   "en": "Then it should send more than 9 billion kilowatt-hours of clean power each year.",
+   "zh": "届时每年可输出清洁电力超过 90 亿千瓦时。",
+   "words": {
+    "kilowatt-hours": {
+     "zh": "千瓦时（度）",
+     "pos": "n."
+    },
+    "clean": {
+     "zh": "清洁的",
+     "pos": "adj."
+    }
+   },
+    "audio": "audio/2026-12-13-07-sanao-nuclear-grid/012.mp3"
+  }
+ ]
+}
