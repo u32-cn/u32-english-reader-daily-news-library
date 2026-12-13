@@ -1,0 +1,140 @@
+{
+ "title": "20261213 Gates Warns AI Fuels Cyberattacks",
+ "pronunciation": {
+  "gates": "gayts",
+  "brad": "brad"
+ },
+ "sentences": [
+  {
+   "en": "Microsoft cofounder Bill Gates warned that AI, or artificial intelligence, makes cyberattacks easier.",
+   "zh": "微软联合创始人比尔·盖茨警告说，人工智能（AI）让网络攻击变得更容易。",
+   "words": {
+    "cofounder": {
+     "zh": "联合创始人",
+     "pos": "n."
+    },
+    "cyberattacks": {
+     "zh": "网络攻击",
+     "pos": "n."
+    }
+   },
+   "shot": "shots/2026-12-13-04-gates-ai-cyberattacks/001.jpg",
+   "explanation": "来源：比尔·盖茨（央视财经），2026-12-13。盖茨近日接受采访时表示，AI 技术进步正在降低网络攻击的门槛，黑客正借助能力更强的 AI 模型发起攻击。",
+    "audio": "audio/2026-12-13-04-gates-ai-cyberattacks/001.mp3"
+  },
+  {
+   "en": "Hackers are using stronger AI models to attack computer systems, he said.",
+   "zh": "他说，黑客正在使用更强的 AI 模型攻击计算机系统。",
+   "words": {
+    "hackers": {
+     "zh": "黑客",
+     "pos": "n."
+    }
+   },
+   "shot": "shots/2026-12-13-04-gates-ai-cyberattacks/001.jpg",
+    "audio": "audio/2026-12-13-04-gates-ai-cyberattacks/002.mp3"
+  },
+  {
+   "en": "He expects more cyberattacks next year, possibly every week.",
+   "zh": "他预计明年网络攻击会增多，可能每周都会发生。",
+   "words": {},
+    "audio": "audio/2026-12-13-04-gates-ai-cyberattacks/003.mp3"
+  },
+  {
+   "en": "Gates said he told US government officials about this risk recently.",
+   "zh": "盖茨说，他近期已向美国政府官员提示了这一风险。",
+   "words": {
+    "officials": {
+     "zh": "官员",
+     "pos": "n."
+    },
+    "risk": {
+     "zh": "风险",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-13-04-gates-ai-cyberattacks/004.mp3"
+  },
+  {
+   "en": "Such attacks can cause data loss and even stop business operations.",
+   "zh": "这类攻击可能造成数据丢失，甚至导致业务停摆。",
+   "words": {
+    "operations": {
+     "zh": "运营、业务",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-13-04-gates-ai-cyberattacks/005.mp3"
+  },
+  {
+   "en": "He said this is a realistic judgment, not an exaggeration.",
+   "zh": "他表示，这是现实判断，并非夸大风险。",
+   "words": {
+    "realistic": {
+     "zh": "现实的",
+     "pos": "adj."
+    },
+    "exaggeration": {
+     "zh": "夸大",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-13-04-gates-ai-cyberattacks/006.mp3"
+  },
+  {
+   "en": "Microsoft President Brad Smith also warned about AI agents.",
+   "zh": "微软总裁布拉德·史密斯也就 AI 智能体发出了警告。",
+   "words": {
+    "agents": {
+     "zh": "智能体（可自主执行任务的程序）",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-13-04-gates-ai-cyberattacks/007.mp3"
+  },
+  {
+   "en": "These agents may give attackers skills once limited to top hacking groups.",
+   "zh": "这些智能体可能让攻击者掌握过去只有高水平攻击组织才具备的能力。",
+   "words": {},
+    "audio": "audio/2026-12-13-04-gates-ai-cyberattacks/008.mp3"
+  },
+  {
+   "en": "Gates called for a new AI regulator to review frontier models.",
+   "zh": "盖茨呼吁设立专门的 AI 监管机构，审查前沿大模型。",
+   "words": {
+    "regulator": {
+     "zh": "监管机构",
+     "pos": "n."
+    },
+    "frontier": {
+     "zh": "前沿的",
+     "pos": "adj."
+    }
+   },
+    "audio": "audio/2026-12-13-04-gates-ai-cyberattacks/009.mp3"
+  },
+  {
+   "en": "He said models need built-in security tools that no one can remove.",
+   "zh": "他说，模型应当内置无法被移除的安全防护与追踪机制。",
+   "words": {},
+    "audio": "audio/2026-12-13-04-gates-ai-cyberattacks/010.mp3"
+  },
+  {
+   "en": "For example, a model should refuse to make smallpox virus and record the request.",
+   "zh": "例如，如果有人要求模型生成天花病毒，模型应拒绝并记录该请求。",
+   "words": {
+    "refuse": {
+     "zh": "拒绝",
+     "pos": "v."
+    }
+   },
+    "audio": "audio/2026-12-13-04-gates-ai-cyberattacks/011.mp3"
+  },
+  {
+   "en": "He said safety checks should run during development, launch and daily operation.",
+   "zh": "他说，安全管控应在模型开发、上线和运行的全流程常态化开展。",
+   "words": {},
+    "audio": "audio/2026-12-13-04-gates-ai-cyberattacks/012.mp3"
+  }
+ ]
+}

@@ -255,7 +255,17 @@
       "title": "20261213 Trump Signs Bill to Avert Shutdown",
       "level": "B1",
       "file": "2026-12-13-03-trump-funding-bill.json"
+    },
+    {
+      "title": "20261213 Gates Warns AI Fuels Cyberattacks",
+      "level": "B1",
+      "file": "2026-12-13-04-gates-ai-cyberattacks.json"
+    },
+    {
+      "title": "20261213 Malaysia Rail Link Opens First Section",
+      "level": "B1",
+      "file": "2026-12-13-05-malaysia-ecrl-first-section.json"
     }
   ],
-  "articleCount": 51
+  "articleCount": 53
 }

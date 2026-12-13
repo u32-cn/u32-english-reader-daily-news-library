@@ -1,0 +1,142 @@
+{
+ "title": "20261213 Malaysia Rail Link Opens First Section",
+ "pronunciation": {
+  "kota": "koh-tah",
+  "bharu": "bah-roo",
+  "gombak": "gom-bak",
+  "anwar": "an-wahr",
+  "loke": "loh-kay"
+ },
+ "sentences": [
+  {
+   "en": "Malaysia's East Coast Rail Link opened its first section on December 12.",
+   "zh": "马来西亚东海岸铁路于 12 月 12 日开通首段工程。",
+   "words": {
+    "section": {
+     "zh": "路段、部分",
+     "pos": "n."
+    }
+   },
+   "explanation": "来源：新华社（人民网），2026-12-13。该铁路由中国交通建设集团有限公司承建，是中马共建“一带一路”的旗舰项目。",
+    "audio": "audio/2026-12-13-05-malaysia-ecrl-first-section/001.mp3"
+  },
+  {
+   "en": "The Kota Bharu to Gombak line is about 520 kilometres long.",
+   "zh": "这条从哥打巴鲁到鹅唛的线路长约 520 公里。",
+   "words": {
+    "line": {
+     "zh": "线路",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-13-05-malaysia-ecrl-first-section/002.mp3"
+  },
+  {
+   "en": "It has 16 stations across four states, including Kelantan and Selangor.",
+   "zh": "全线设有 16 座车站，途经吉兰丹、雪兰莪等四个州。",
+   "words": {
+    "stations": {
+     "zh": "车站",
+     "pos": "n."
+    },
+    "states": {
+     "zh": "州",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-13-05-malaysia-ecrl-first-section/003.mp3"
+  },
+  {
+   "en": "China Communications Construction Company built the railway.",
+   "zh": "这条铁路由中国交通建设集团有限公司承建。",
+   "words": {},
+    "audio": "audio/2026-12-13-05-malaysia-ecrl-first-section/004.mp3"
+  },
+  {
+   "en": "It is Malaysia's first standard gauge electric railway for passengers and freight.",
+   "zh": "它是马来西亚历史上首条采用标准轨距的电气化客货共线铁路。",
+   "words": {
+    "standard": {
+     "zh": "标准的（标准轨距）",
+     "pos": "adj."
+    },
+    "freight": {
+     "zh": "货运",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-13-05-malaysia-ecrl-first-section/005.mp3"
+  },
+  {
+   "en": "The whole line is designed to be more than 600 kilometres long.",
+   "zh": "线路设计全长 600 多公里。",
+   "words": {},
+    "audio": "audio/2026-12-13-05-malaysia-ecrl-first-section/006.mp3"
+  },
+  {
+   "en": "Prime Minister Anwar Ibrahim spoke at the opening ceremony in Gombak.",
+   "zh": "马来西亚总理安瓦尔在鹅唛举行的开通运营仪式上致辞。",
+   "words": {
+    "ceremony": {
+     "zh": "仪式",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-13-05-malaysia-ecrl-first-section/007.mp3"
+  },
+  {
+   "en": "He said the railway is an important project for Malaysia and ASEAN.",
+   "zh": "他表示，这条铁路对马来西亚和东盟都是重要项目。",
+   "words": {
+    "project": {
+     "zh": "项目",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-13-05-malaysia-ecrl-first-section/008.mp3"
+  },
+  {
+   "en": "Transport Minister Anthony Loke said it will link ports and industrial parks.",
+   "zh": "交通部长陆兆福表示，它将连接东西海岸的港口和工业园区。",
+   "words": {
+    "ports": {
+     "zh": "港口",
+     "pos": "n."
+    },
+    "industrial": {
+     "zh": "工业的",
+     "pos": "adj."
+    }
+   },
+    "audio": "audio/2026-12-13-05-malaysia-ecrl-first-section/009.mp3"
+  },
+  {
+   "en": "He said the line will support economic growth across the region.",
+   "zh": "他说，这条线路将支持区域经济增长。",
+   "words": {},
+    "audio": "audio/2026-12-13-05-malaysia-ecrl-first-section/010.mp3"
+  },
+  {
+   "en": "The builder said the railway will connect with lines in northern Malaysia.",
+   "zh": "承建方表示，该铁路将向北衔接马来西亚北部铁路网络。",
+   "words": {
+    "builder": {
+     "zh": "承建方",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-13-05-malaysia-ecrl-first-section/011.mp3"
+  },
+  {
+   "en": "The second phase of the project is still under construction.",
+   "zh": "该项目的第二段工程仍在建设中。",
+   "words": {
+    "phase": {
+     "zh": "阶段、期",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-13-05-malaysia-ecrl-first-section/012.mp3"
+  }
+ ]
+}
