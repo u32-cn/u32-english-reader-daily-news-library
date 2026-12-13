@@ -285,7 +285,17 @@
       "title": "20261214 Serbia Factory Blasts Kill 13",
       "level": "B1",
       "file": "2026-12-14-02-serbia-factory-blast.json"
+    },
+    {
+      "title": "20261214 Gansu Quake Strikes Huining",
+      "level": "B1",
+      "file": "2026-12-14-03-gansu-huining-earthquake.json"
+    },
+    {
+      "title": "20261214 China Macau Payment Link Opens",
+      "level": "B1",
+      "file": "2026-12-14-04-china-macau-payment-connect.json"
     }
   ],
-  "articleCount": 57
+  "articleCount": 59
 }

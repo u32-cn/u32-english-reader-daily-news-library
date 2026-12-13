@@ -1,0 +1,126 @@
+{
+ "title": "20261214 Gansu Quake Strikes Huining",
+ "pronunciation": {
+  "huining": "hway-ning",
+  "baiyin": "bye-yin",
+  "lanzhou": "lan-joh",
+  "dingxi": "ding-shee"
+ },
+ "sentences": [
+  {
+   "en": "A magnitude 5.8 earthquake struck Huining county in Gansu, China, on December 14.",
+   "zh": "12 月 14 日，中国甘肃会宁县发生 5.8 级地震。",
+   "words": {
+    "magnitude": {
+     "zh": "震级",
+     "pos": "n."
+    },
+    "struck": {
+     "zh": "袭击、发生于",
+     "pos": "v."
+    }
+   },
+   "explanation": "来源：中国地震台网（央视新闻），2026-12-14。中国地震台网正式测定，地震发生于北京时间 12 月 14 日 5 时 13 分，震中位于北纬 35.79 度、东经 105.38 度。",
+    "audio": "audio/2026-12-14-03-gansu-huining-earthquake/001.mp3"
+  },
+  {
+   "en": "The quake hit at 5:13 am, and its focus lay 10 kilometres down.",
+   "zh": "地震发生在凌晨 5 时 13 分，震源深度 10 公里。",
+   "words": {
+    "focus": {
+     "zh": "震源",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-14-03-gansu-huining-earthquake/002.mp3"
+  },
+  {
+   "en": "Huining county belongs to Baiyin city in Gansu province.",
+   "zh": "会宁县隶属甘肃省白银市。",
+   "words": {},
+    "audio": "audio/2026-12-14-03-gansu-huining-earthquake/003.mp3"
+  },
+  {
+   "en": "Its centre was at 35.79 degrees north and 105.38 degrees east.",
+   "zh": "震中位于北纬 35.79 度、东经 105.38 度。",
+   "words": {
+    "degrees": {
+     "zh": "度（经纬度单位）",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-14-03-gansu-huining-earthquake/004.mp3"
+  },
+  {
+   "en": "The centre lay 31 kilometres from the county seat of Huining.",
+   "zh": "震中距会宁县城 31 公里。",
+   "words": {
+    "centre": {
+     "zh": "震中",
+     "pos": "n."
+    },
+    "kilometres": {
+     "zh": "公里",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-14-03-gansu-huining-earthquake/005.mp3"
+  },
+  {
+   "en": "It was 143 kilometres from Lanzhou, the capital of Gansu.",
+   "zh": "震中距甘肃省会兰州 143 公里。",
+   "words": {
+    "capital": {
+     "zh": "省会、首都",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-14-03-gansu-huining-earthquake/006.mp3"
+  },
+  {
+   "en": "People in Baiyin, Lanzhou and Dingxi reported strong shaking.",
+   "zh": "白银、兰州、定西等地的群众反映有明显震感。",
+   "words": {
+    "shaking": {
+     "zh": "震动、摇晃",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-14-03-gansu-huining-earthquake/007.mp3"
+  },
+  {
+   "en": "The quake was the largest within 200 kilometres in five years.",
+   "zh": "这是震中周边 200 公里内近五年来最大的一次地震。",
+   "words": {},
+    "audio": "audio/2026-12-14-03-gansu-huining-earthquake/008.mp3"
+  },
+  {
+   "en": "That area had 28 quakes of magnitude 3 or higher in the same period.",
+   "zh": "同一时期，该区域发生 3 级以上地震 28 次。",
+   "words": {},
+    "audio": "audio/2026-12-14-03-gansu-huining-earthquake/009.mp3"
+  },
+  {
+   "en": "A magnitude, or M, is a number that shows the power of a quake.",
+   "zh": "震级（记作 M）是表示地震能量大小的数值。",
+   "words": {
+    "power": {
+     "zh": "能量、威力",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-14-03-gansu-huining-earthquake/010.mp3"
+  },
+  {
+   "en": "The epicenter is the point on the ground above where the quake starts.",
+   "zh": "震中就是震源正上方的地面位置。",
+   "words": {
+    "epicenter": {
+     "zh": "震中",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-14-03-gansu-huining-earthquake/011.mp3"
+  }
+ ]
+}

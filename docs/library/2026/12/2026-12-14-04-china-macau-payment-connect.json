@@ -1,0 +1,140 @@
+{
+ "title": "20261214 China Macau Payment Link Opens",
+ "pronunciation": {
+  "macau": "muh-kow",
+  "pataca": "puh-tah-kuh"
+ },
+ "sentences": [
+  {
+   "en": "A new payment link between mainland China and Macau started on December 14.",
+   "zh": "内地与澳门之间的一项新支付通道于 12 月 14 日启用。",
+   "words": {
+    "mainland": {
+     "zh": "内地、大陆",
+     "pos": "n."
+    },
+    "link": {
+     "zh": "连接、通道",
+     "pos": "n."
+    }
+   },
+   "explanation": "来源：中国人民银行、澳门金融管理局（证券之星），2026-12-14。该服务名为“跨境支付通（内地—澳门）”，把内地网上支付跨行清算系统与澳门快速支付系统直接连接起来。",
+    "audio": "audio/2026-12-14-04-china-macau-payment-connect/001.mp3"
+  },
+  {
+   "en": "The service is called Payment Connect.",
+   "zh": "这项服务名为“跨境支付通”。",
+   "words": {},
+    "audio": "audio/2026-12-14-04-china-macau-payment-connect/002.mp3"
+  },
+  {
+   "en": "It joins the mainland's online payment clearing system with Macau's fast payment system.",
+   "zh": "它把内地的网上支付跨行清算系统与澳门快速支付系统对接。",
+   "words": {
+    "clearing": {
+     "zh": "清算",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-14-04-china-macau-payment-connect/003.mp3"
+  },
+  {
+   "en": "Ten mainland banks and twelve Macau banks joined in the first stage.",
+   "zh": "首阶段有 10 家内地银行和 12 家澳门银行参与。",
+   "words": {
+    "stage": {
+     "zh": "阶段",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-14-04-china-macau-payment-connect/004.mp3"
+  },
+  {
+   "en": "Customers can send money in yuan or pataca, Macau's currency.",
+   "zh": "客户可以汇出人民币，也可以汇出澳门元（澳门当地货币）。",
+   "words": {
+    "currency": {
+     "zh": "货币",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-14-04-china-macau-payment-connect/005.mp3"
+  },
+  {
+   "en": "They use mobile or online banking to move the money.",
+   "zh": "他们通过手机银行或网上银行完成转账。",
+   "words": {
+    "mobile": {
+     "zh": "手机的、移动的",
+     "pos": "adj."
+    }
+   },
+    "audio": "audio/2026-12-14-04-china-macau-payment-connect/006.mp3"
+  },
+  {
+   "en": "The money reaches the other side in real time.",
+   "zh": "资金实现实时到账。",
+   "words": {},
+    "audio": "audio/2026-12-14-04-china-macau-payment-connect/007.mp3"
+  },
+  {
+   "en": "The link builds on a similar service between the mainland and Hong Kong.",
+   "zh": "这一通道沿用了内地与香港已有的同类服务做法。",
+   "words": {
+    "similar": {
+     "zh": "类似的",
+     "pos": "adj."
+    },
+    "builds": {
+     "zh": "建立在…之上",
+     "pos": "v."
+    }
+   },
+    "audio": "audio/2026-12-14-04-china-macau-payment-connect/008.mp3"
+  },
+  {
+   "en": "Both sides plan to add more banks later.",
+   "zh": "两地后续将稳妥扩大参与银行范围。",
+   "words": {
+    "add": {
+     "zh": "增加",
+     "pos": "v."
+    }
+   },
+    "audio": "audio/2026-12-14-04-china-macau-payment-connect/009.mp3"
+  },
+  {
+   "en": "Macau is a special administrative region of China.",
+   "zh": "澳门是中国的特别行政区。",
+   "words": {
+    "region": {
+     "zh": "行政区、地区",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-14-04-china-macau-payment-connect/010.mp3"
+  },
+  {
+   "en": "The service now covers all three parts of the Greater Bay Area.",
+   "zh": "该服务至此覆盖粤港澳大湾区三地。",
+   "words": {
+    "covers": {
+     "zh": "覆盖",
+     "pos": "v."
+    }
+   },
+    "audio": "audio/2026-12-14-04-china-macau-payment-connect/011.mp3"
+  },
+  {
+   "en": "The two central banking bodies announced the plan earlier.",
+   "zh": "两地央行此前公布了这一安排。",
+   "words": {
+    "bodies": {
+     "zh": "机构",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-14-04-china-macau-payment-connect/012.mp3"
+  }
+ ]
+}
