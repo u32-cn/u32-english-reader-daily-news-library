@@ -1,0 +1,134 @@
+{
+ "title": "20261214 Hormuz Mines Hit Five Tankers",
+ "pronunciation": {
+  "hormuz": "hor-mooz",
+  "ghanem": "gah-nem"
+ },
+ "sentences": [
+  {
+   "en": "Two more oil tankers hit mines and caught fire in the Strait of Hormuz.",
+   "zh": "又有两艘油轮在霍尔木兹海峡触雷起火。",
+   "words": {
+    "tankers": {
+     "zh": "油轮、油船",
+     "pos": "n."
+    }
+   },
+   "explanation": "来源：伊朗伊斯兰革命卫队（央视新闻），2026-12-13。声明称，这两艘油轮在“过去几个小时”内触雷，一艘在加尼姆岛北部海域，一艘在霍尔木兹海峡东部海域。",
+    "audio": "audio/2026-12-14-01-hormuz-tankers-mines/001.mp3"
+  },
+  {
+   "en": "Iran's Revolutionary Guard Corps announced the two incidents on December 13.",
+   "zh": "伊朗伊斯兰革命卫队 12 月 13 日通报了这两起事故。",
+   "words": {
+    "announced": {
+     "zh": "宣布、通报",
+     "pos": "v."
+    }
+   },
+    "audio": "audio/2026-12-14-01-hormuz-tankers-mines/002.mp3"
+  },
+  {
+   "en": "One tanker burned in waters north of Ghanem Island.",
+   "zh": "其中一艘在加尼姆岛北部海域起火。",
+   "words": {},
+    "audio": "audio/2026-12-14-01-hormuz-tankers-mines/003.mp3"
+  },
+  {
+   "en": "The other exploded in the eastern part of the strait.",
+   "zh": "另一艘在海峡东部触雷爆炸。",
+   "words": {
+    "exploded": {
+     "zh": "爆炸",
+     "pos": "v."
+    }
+   },
+    "audio": "audio/2026-12-14-01-hormuz-tankers-mines/004.mp3"
+  },
+  {
+   "en": "Five tankers have now burned in the waterway since that morning.",
+   "zh": "算上这两起，当天早上以来已有五艘油轮在该海域起火爆炸。",
+   "words": {
+    "waterway": {
+     "zh": "水道、航道",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-14-01-hormuz-tankers-mines/005.mp3"
+  },
+  {
+   "en": "The strait is a narrow sea passage between Iran and Oman.",
+   "zh": "霍尔木兹海峡是伊朗与阿曼之间的一条狭窄海上通道。",
+   "words": {
+    "strait": {
+     "zh": "海峡",
+     "pos": "n."
+    },
+    "passage": {
+     "zh": "通道、航道",
+     "pos": "n."
+    }
+   },
+   "shot": "shots/2026-12-14-01-hormuz-tankers-mines/006.jpg",
+    "audio": "audio/2026-12-14-01-hormuz-tankers-mines/006.mp3"
+  },
+  {
+   "en": "It connects the Persian Gulf with the Gulf of Oman.",
+   "zh": "它连接波斯湾与阿曼湾。",
+   "words": {},
+   "shot": "shots/2026-12-14-01-hormuz-tankers-mines/006.jpg",
+    "audio": "audio/2026-12-14-01-hormuz-tankers-mines/007.mp3"
+  },
+  {
+   "en": "A large share of the world's oil travels through it by ship.",
+   "zh": "世界上很大一部分石油经这里由船只运输。",
+   "words": {
+    "share": {
+     "zh": "份额、比例",
+     "pos": "n."
+    },
+    "travels": {
+     "zh": "运送、通行",
+     "pos": "v."
+    }
+   },
+    "audio": "audio/2026-12-14-01-hormuz-tankers-mines/008.mp3"
+  },
+  {
+   "en": "A mine, or a bomb hidden in water, explodes when a ship hits it.",
+   "zh": "水雷，即藏在水下的炸弹，在船只触碰时爆炸。",
+   "words": {},
+    "audio": "audio/2026-12-14-01-hormuz-tankers-mines/009.mp3"
+  },
+  {
+   "en": "The Guard said the waterway remains under its control.",
+   "zh": "革命卫队表示，该水道仍处于其管控之下。",
+   "words": {
+    "remains": {
+     "zh": "仍然是、保持",
+     "pos": "v."
+    }
+   },
+    "audio": "audio/2026-12-14-01-hormuz-tankers-mines/010.mp3"
+  },
+  {
+   "en": "It warned ships to avoid unauthorized routes and follow its rules.",
+   "zh": "它警告船只不要走未经许可的航线，并遵守其规定。",
+   "words": {
+    "warned": {
+     "zh": "警告",
+     "pos": "v."
+    },
+    "unauthorized": {
+     "zh": "未经许可的",
+     "pos": "adj."
+    },
+    "routes": {
+     "zh": "航线",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-14-01-hormuz-tankers-mines/011.mp3"
+  }
+ ]
+}

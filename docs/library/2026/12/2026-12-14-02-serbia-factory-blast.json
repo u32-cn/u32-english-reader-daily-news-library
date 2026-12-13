@@ -1,0 +1,129 @@
+{
+ "title": "20261214 Serbia Factory Blasts Kill 13",
+ "pronunciation": {
+  "baric": "bah-reech",
+  "zastava": "zah-stah-vah",
+  "tervo": "ter-voh"
+ },
+ "sentences": [
+  {
+   "en": "Blasts at an explosives factory in Serbia killed at least 13 people.",
+   "zh": "塞尔维亚一家炸药工厂发生爆炸，至少 13 人死亡。",
+   "words": {
+    "blasts": {
+     "zh": "爆炸",
+     "pos": "n."
+    },
+    "explosives": {
+     "zh": "炸药",
+     "pos": "n."
+    }
+   },
+   "explanation": "来源：美联社（AP News），2026-12-13。爆炸发生在 12 月 12 日，位于贝尔格莱德附近巴里奇镇的炸药厂；文章更新时，调查人员尚未确定爆炸原因。",
+    "audio": "audio/2026-12-14-02-serbia-factory-blast/001.mp3"
+  },
+  {
+   "en": "More than 1,700 people were injured.",
+   "zh": "超过 1700 人受伤。",
+   "words": {
+    "injured": {
+     "zh": "受伤的",
+     "pos": "adj."
+    }
+   },
+    "audio": "audio/2026-12-14-02-serbia-factory-blast/002.mp3"
+  },
+  {
+   "en": "The factory is in Baric, and the blasts happened on December 12.",
+   "zh": "工厂位于巴里奇，爆炸发生在 12 月 12 日。",
+   "words": {},
+    "audio": "audio/2026-12-14-02-serbia-factory-blast/003.mp3"
+  },
+  {
+   "en": "Investigators have not yet found what caused the explosions.",
+   "zh": "调查人员尚未查明爆炸原因。",
+   "words": {
+    "investigators": {
+     "zh": "调查人员",
+     "pos": "n."
+    },
+    "caused": {
+     "zh": "导致、引起",
+     "pos": "v."
+    }
+   },
+    "audio": "audio/2026-12-14-02-serbia-factory-blast/004.mp3"
+  },
+  {
+   "en": "The blasts damaged homes nearby and forced residents to leave.",
+   "zh": "爆炸损毁了附近民房，居民被迫撤离。",
+   "words": {
+    "residents": {
+     "zh": "居民",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-14-02-serbia-factory-blast/005.mp3"
+  },
+  {
+   "en": "Explosives factories are dangerous places, where mistakes can be deadly.",
+   "zh": "炸药工厂属于高危场所，一次失误就可能致命。",
+   "words": {
+    "deadly": {
+     "zh": "致命的",
+     "pos": "adj."
+    }
+   },
+    "audio": "audio/2026-12-14-02-serbia-factory-blast/006.mp3"
+  },
+  {
+   "en": "Serbia has had several incidents at defense sites before.",
+   "zh": "塞尔维亚此前在国防相关厂区多次发生事故。",
+   "words": {
+    "defense": {
+     "zh": "国防",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-14-02-serbia-factory-blast/007.mp3"
+  },
+  {
+   "en": "Fires or explosions with many deaths hit such sites in 2006, 2009 and 2017.",
+   "zh": "2006 年、2009 年和 2017 年，此类厂区曾发生造成多人死亡的火灾或爆炸。",
+   "words": {},
+    "audio": "audio/2026-12-14-02-serbia-factory-blast/008.mp3"
+  },
+  {
+   "en": "On December 12, a fire broke out at a military vehicles factory.",
+   "zh": "12 月 12 日，一家军用车辆工厂也发生火灾。",
+   "words": {},
+    "audio": "audio/2026-12-14-02-serbia-factory-blast/009.mp3"
+  },
+  {
+   "en": "That plant, Zastava TERVO, also lies in central Serbia.",
+   "zh": "这家名为 Zastava TERVO 的工厂同样位于塞尔维亚中部。",
+   "words": {
+    "plant": {
+     "zh": "工厂",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-14-02-serbia-factory-blast/010.mp3"
+  },
+  {
+   "en": "European officials have warned that attacks on defense sites are rising.",
+   "zh": "欧洲多国官员警告称，针对国防相关厂区的袭击正在增加。",
+   "words": {
+    "officials": {
+     "zh": "官员",
+     "pos": "n."
+    },
+    "rising": {
+     "zh": "上升、增加",
+     "pos": "adj."
+    }
+   },
+    "audio": "audio/2026-12-14-02-serbia-factory-blast/011.mp3"
+  }
+ ]
+}

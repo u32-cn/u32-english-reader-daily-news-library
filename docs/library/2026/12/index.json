@@ -275,7 +275,17 @@
       "title": "20261213 Sanao Nuclear Unit Joins Grid",
       "level": "B1",
       "file": "2026-12-13-07-sanao-nuclear-grid.json"
+    },
+    {
+      "title": "20261214 Hormuz Mines Hit Five Tankers",
+      "level": "B1",
+      "file": "2026-12-14-01-hormuz-tankers-mines.json"
+    },
+    {
+      "title": "20261214 Serbia Factory Blasts Kill 13",
+      "level": "B1",
+      "file": "2026-12-14-02-serbia-factory-blast.json"
     }
   ],
-  "articleCount": 55
+  "articleCount": 57
 }
