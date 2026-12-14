@@ -1,0 +1,126 @@
+{
+ "title": "20261215 US Stocks Fall as Tech Slides",
+ "sentences": [
+  {
+   "en": "All three main US stock indexes fell on December 14 in New York trading.",
+   "zh": "美国三大主要股指 12 月 14 日在纽约交易时段全部下跌。",
+   "words": {
+    "indexes": {
+     "zh": "指数",
+     "pos": "n."
+    },
+    "fell": {
+     "zh": "下跌",
+     "pos": "v."
+    }
+   },
+   "explanation": "来源：新华社（网易新闻），2026-12-15。新华社纽约 12 月 14 日电，数据为该交易日收盘值。",
+    "audio": "audio/2026-12-15-04-us-stocks-fall/001.mp3"
+  },
+  {
+   "en": "The Dow Jones Industrial Average dropped 494.33 points, or 1.01%, to 48,499.55.",
+   "zh": "道琼斯工业平均指数下跌 494.33 点，跌幅 1.01%，收于 48499.55 点。",
+   "words": {
+    "dropped": {
+     "zh": "下跌",
+     "pos": "v."
+    },
+    "points": {
+     "zh": "点",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-15-04-us-stocks-fall/002.mp3"
+  },
+  {
+   "en": "The S&P 500 lost 81.59 points and closed at 6,984.58.",
+   "zh": "标普 500 指数下跌 81.59 点，收于 6984.58 点。",
+   "words": {
+    "closed": {
+     "zh": "收盘",
+     "pos": "v."
+    }
+   },
+    "audio": "audio/2026-12-15-04-us-stocks-fall/003.mp3"
+  },
+  {
+   "en": "Its drop was 1.15%.",
+   "zh": "其跌幅为 1.15%。",
+    "audio": "audio/2026-12-15-04-us-stocks-fall/004.mp3"
+  },
+  {
+   "en": "The Nasdaq Composite fell 279.21 points to 23,308.75.",
+   "zh": "纳斯达克综合指数下跌 279.21 点，收于 23308.75 点。",
+   "words": {
+    "composite": {
+     "zh": "综合（指数）",
+     "pos": "adj."
+    }
+   },
+    "audio": "audio/2026-12-15-04-us-stocks-fall/005.mp3"
+  },
+  {
+   "en": "That was a decline of 1.18%.",
+   "zh": "跌幅为 1.18%。",
+    "audio": "audio/2026-12-15-04-us-stocks-fall/006.mp3"
+  },
+  {
+   "en": "Eight of the 11 S&P 500 sectors ended lower.",
+   "zh": "标普 500 的 11 个板块中有 8 个收跌。",
+   "words": {
+    "sectors": {
+     "zh": "板块",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-15-04-us-stocks-fall/007.mp3"
+  },
+  {
+   "en": "Technology was the weakest of the 11 sectors, down 1.97%.",
+   "zh": "在 11 个板块中科技表现最弱，下跌 1.97%。",
+   "words": {
+    "technology": {
+     "zh": "科技",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-15-04-us-stocks-fall/008.mp3"
+  },
+  {
+   "en": "Utilities led the gainers with a rise of 0.82%.",
+   "zh": "公用事业板块领涨，涨幅为 0.82%。",
+   "words": {
+    "utilities": {
+     "zh": "公用事业",
+     "pos": "n."
+    },
+    "gainers": {
+     "zh": "上涨者",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-15-04-us-stocks-fall/009.mp3"
+  },
+  {
+   "en": "The Dow tracks 30 large US companies.",
+   "zh": "道指追踪美国 30 家大型公司。",
+    "audio": "audio/2026-12-15-04-us-stocks-fall/010.mp3"
+  },
+  {
+   "en": "The Nasdaq Composite lists many technology companies.",
+   "zh": "纳斯达克综合指数包含许多科技公司。",
+   "words": {
+    "lists": {
+     "zh": "包含、列出",
+     "pos": "v."
+    }
+   },
+    "audio": "audio/2026-12-15-04-us-stocks-fall/011.mp3"
+  },
+  {
+   "en": "The S&P 500 covers 500 large companies in the United States.",
+   "zh": "标普 500 覆盖美国 500 家大型公司。",
+    "audio": "audio/2026-12-15-04-us-stocks-fall/012.mp3"
+  }
+ ]
+}

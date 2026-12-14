@@ -325,7 +325,17 @@
       "title": "20261215 Volkswagen Loses India Tax Case",
       "level": "B1",
       "file": "2026-12-15-02-volkswagen-india-tax.json"
+    },
+    {
+      "title": "20261215 Oracle Cloud Revenue Jumps 80%",
+      "level": "B1",
+      "file": "2026-12-15-03-oracle-cloud-revenue.json"
+    },
+    {
+      "title": "20261215 US Stocks Fall as Tech Slides",
+      "level": "B1",
+      "file": "2026-12-15-04-us-stocks-fall.json"
     }
   ],
-  "articleCount": 65
+  "articleCount": 67
 }

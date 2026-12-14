@@ -1,0 +1,134 @@
+{
+ "title": "20261215 Oracle Cloud Revenue Jumps 80%",
+ "pronunciation": {
+  "oracle": "or-uh-kuhl",
+  "abilene": "ab-uh-leen"
+ },
+ "sentences": [
+  {
+   "en": "Oracle reported strong growth in its cloud business on December 14.",
+   "zh": "甲骨文 12 月 14 日公布了云业务的强劲增长。",
+   "words": {
+    "cloud": {
+     "zh": "云（云计算）",
+     "pos": "n."
+    }
+   },
+   "explanation": "来源：甲骨文公司（新浪财经），2026-12-15。财报于美股 12 月 14 日盘后发布，财季截至 11 月 30 日。",
+    "audio": "audio/2026-12-15-03-oracle-cloud-revenue/001.mp3"
+  },
+  {
+   "en": "Revenue rose 38% to $22.1 billion in the quarter ending November 30.",
+   "zh": "在截至 11 月 30 日的财季，营收增长 38% 至 221 亿美元。",
+   "words": {
+    "revenue": {
+     "zh": "营收",
+     "pos": "n."
+    },
+    "quarter": {
+     "zh": "财季",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-15-03-oracle-cloud-revenue/002.mp3"
+  },
+  {
+   "en": "Cloud revenue rose 80% to $14.3 billion.",
+   "zh": "云业务收入增长 80%，达到 143 亿美元。",
+    "audio": "audio/2026-12-15-03-oracle-cloud-revenue/003.mp3"
+  },
+  {
+   "en": "Revenue from cloud infrastructure more than doubled to $10.0 billion.",
+   "zh": "云基础设施收入增长逾一倍，达到 100 亿美元。",
+   "words": {
+    "infrastructure": {
+     "zh": "基础设施",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-15-03-oracle-cloud-revenue/004.mp3"
+  },
+  {
+   "en": "Adjusted earnings were $2.04 a share, above analyst estimates of $1.89.",
+   "zh": "调整后每股收益为 2.04 美元，高于分析师预期的 1.89 美元。",
+   "words": {
+    "adjusted": {
+     "zh": "调整后的",
+     "pos": "adj."
+    },
+    "estimates": {
+     "zh": "预期、估计",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-15-03-oracle-cloud-revenue/005.mp3"
+  },
+  {
+   "en": "Remaining performance obligations, or contracted sales, reached $638 billion.",
+   "zh": "剩余履约义务（即已签约销售额）达到 6380 亿美元。",
+   "words": {
+    "obligations": {
+     "zh": "义务",
+     "pos": "n."
+    },
+    "contracted": {
+     "zh": "已签约的",
+     "pos": "adj."
+    }
+   },
+    "audio": "audio/2026-12-15-03-oracle-cloud-revenue/006.mp3"
+  },
+  {
+   "en": "That was $115 billion more than a year earlier.",
+   "zh": "这比一年前多出 1150 亿美元。",
+    "audio": "audio/2026-12-15-03-oracle-cloud-revenue/007.mp3"
+  },
+  {
+   "en": "Oracle signed $42 billion in new cloud contracts with Google, Meta and others.",
+   "zh": "甲骨文与谷歌、Meta 等客户签下 420 亿美元新云合同。",
+   "words": {
+    "contracts": {
+     "zh": "合同",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-15-03-oracle-cloud-revenue/008.mp3"
+  },
+  {
+   "en": "Oracle also finished a large AI, or artificial intelligence, data center in Abilene, Texas.",
+   "zh": "甲骨文还在得克萨斯州阿比林建成一座大型 AI（人工智能）数据中心。",
+    "audio": "audio/2026-12-15-03-oracle-cloud-revenue/009.mp3"
+  },
+  {
+   "en": "The company said its investment plan through fiscal 2030 is fully funded.",
+   "zh": "公司称其到 2030 财年的投资计划已获全额资金。",
+   "words": {
+    "fiscal": {
+     "zh": "财政的、财年的",
+     "pos": "adj."
+    },
+    "funded": {
+     "zh": "有资金的",
+     "pos": "adj."
+    }
+   },
+    "audio": "audio/2026-12-15-03-oracle-cloud-revenue/010.mp3"
+  },
+  {
+   "en": "Oracle shares rose about 4% in after-hours trading.",
+   "zh": "甲骨文股价在盘后交易中上涨约 4%。",
+    "audio": "audio/2026-12-15-03-oracle-cloud-revenue/011.mp3"
+  },
+  {
+   "en": "The stock has still fallen 49% this year.",
+   "zh": "但该股今年以来仍下跌 49%。",
+   "words": {
+    "stock": {
+     "zh": "股票",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-15-03-oracle-cloud-revenue/012.mp3"
+  }
+ ]
+}
