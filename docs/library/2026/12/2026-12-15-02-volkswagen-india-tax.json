@@ -1,0 +1,114 @@
+{
+ "title": "20261215 Volkswagen Loses India Tax Case",
+ "sentences": [
+  {
+   "en": "An Indian court rejected Volkswagen's challenge to a $1.2 billion tax bill.",
+   "zh": "印度一家法院驳回了大众汽车对一张 12 亿美元税单的异议。",
+   "words": {
+    "bill": {
+     "zh": "账单、税单",
+     "pos": "n."
+    }
+   },
+   "explanation": "来源：路透社（澎湃新闻），2026-12-14。孟买高等法院当天作出裁决，涉及大众印度子公司进口报关方式。",
+    "audio": "audio/2026-12-15-02-volkswagen-india-tax/001.mp3"
+  },
+  {
+   "en": "The Bombay High Court issued the ruling on December 14.",
+   "zh": "孟买高等法院 12 月 14 日作出该裁决。",
+   "words": {
+    "ruling": {
+     "zh": "裁决",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-15-02-volkswagen-india-tax/002.mp3"
+  },
+  {
+   "en": "The court told tax officials to continue the case by the rules.",
+   "zh": "法院要求税务部门按程序继续推进此案。",
+    "audio": "audio/2026-12-15-02-volkswagen-india-tax/003.mp3"
+  },
+  {
+   "en": "It gave Volkswagen six weeks to answer the tax notice.",
+   "zh": "法院给大众六周时间回应税务通知。",
+    "audio": "audio/2026-12-15-02-volkswagen-india-tax/004.mp3"
+  },
+  {
+   "en": "India says Volkswagen shipped car parts separately and paid a 10% tariff.",
+   "zh": "印度方面称，大众分批进口汽车零部件，只缴了 10% 的关税。",
+   "words": {
+    "tariff": {
+     "zh": "关税",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-15-02-volkswagen-india-tax/005.mp3"
+  },
+  {
+   "en": "The company then put the parts together at its local plants.",
+   "zh": "随后公司在当地工厂把这些零部件组装成车。",
+   "words": {
+    "plants": {
+     "zh": "工厂",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-15-02-volkswagen-india-tax/006.mp3"
+  },
+  {
+   "en": "India charges 30% to 35% on imports of complete car kits.",
+   "zh": "印度对整车散件进口征收 30% 至 35% 的关税。",
+    "audio": "audio/2026-12-15-02-volkswagen-india-tax/007.mp3"
+  },
+  {
+   "en": "Officials examined imports from 2012 to 2024.",
+   "zh": "调查人员核查了 2012 年至 2024 年的进口记录。",
+   "words": {
+    "imports": {
+     "zh": "进口货物",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-15-02-volkswagen-india-tax/008.mp3"
+  },
+  {
+   "en": "The bill covers unpaid taxes and penalties not yet set.",
+   "zh": "这张税单包含未缴税款和尚未确定的罚款。",
+   "words": {
+    "penalties": {
+     "zh": "罚款",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-15-02-volkswagen-india-tax/009.mp3"
+  },
+  {
+   "en": "Volkswagen has called the case a matter of life and death.",
+   "zh": "大众曾称此案关系到其印度业务的生死存亡。",
+    "audio": "audio/2026-12-15-02-volkswagen-india-tax/010.mp3"
+  },
+  {
+   "en": "The ruling allows Volkswagen to appeal to India's Supreme Court.",
+   "zh": "该裁决允许大众向印度最高法院上诉。",
+   "words": {
+    "appeal": {
+     "zh": "上诉",
+     "pos": "v."
+    }
+   },
+    "audio": "audio/2026-12-15-02-volkswagen-india-tax/011.mp3"
+  },
+  {
+   "en": "The company denies the charges and says it will keep cooperating.",
+   "zh": "公司否认相关指控，并表示将继续配合调查。",
+   "words": {
+    "denies": {
+     "zh": "否认",
+     "pos": "v."
+    }
+   },
+    "audio": "audio/2026-12-15-02-volkswagen-india-tax/012.mp3"
+  }
+ ]
+}

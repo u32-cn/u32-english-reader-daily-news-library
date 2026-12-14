@@ -1,0 +1,116 @@
+{
+ "title": "20261215 Russia Plans Three Holiday Ceasefires",
+ "pronunciation": {
+  "putin": "poo-teen"
+ },
+ "sentences": [
+  {
+   "en": "Russia said on December 14 that its troops will stop fighting three times.",
+   "zh": "俄罗斯 12 月 14 日表示，其军队将停火三次。",
+   "words": {
+    "troops": {
+     "zh": "军队",
+     "pos": "n."
+    }
+   },
+   "explanation": "来源：俄罗斯国防部（新华社），2026-12-14。停火安排在传统节日与新年期间，由俄联合部队集群指挥部下达命令。",
+    "audio": "audio/2026-12-15-01-russia-holiday-ceasefires/001.mp3"
+  },
+  {
+   "en": "Each pause will last two days along the whole front line in Ukraine.",
+   "zh": "每次停火持续两天，覆盖乌克兰整条交火线。",
+   "words": {
+    "pause": {
+     "zh": "暂停、停火",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-15-01-russia-holiday-ceasefires/002.mp3"
+  },
+  {
+   "en": "The first pause runs from December 24 to December 26.",
+   "zh": "第一次停火从 12 月 24 日持续到 12 月 26 日。",
+    "audio": "audio/2026-12-15-01-russia-holiday-ceasefires/003.mp3"
+  },
+  {
+   "en": "The second covers December 31 to January 2, 2027.",
+   "zh": "第二次为 12 月 31 日至 2027 年 1 月 2 日。",
+    "audio": "audio/2026-12-15-01-russia-holiday-ceasefires/004.mp3"
+  },
+  {
+   "en": "The third runs from January 6 to January 8.",
+   "zh": "第三次为 1 月 6 日至 1 月 8 日。",
+    "audio": "audio/2026-12-15-01-russia-holiday-ceasefires/005.mp3"
+  },
+  {
+   "en": "Russia's defence ministry announced the plan on social media.",
+   "zh": "俄罗斯国防部在社交媒体上公布了这一计划。",
+   "words": {
+    "defence": {
+     "zh": "国防",
+     "pos": "n."
+    },
+    "ministry": {
+     "zh": "部",
+     "pos": "n."
+    },
+    "announced": {
+     "zh": "宣布",
+     "pos": "v."
+    }
+   },
+    "audio": "audio/2026-12-15-01-russia-holiday-ceasefires/006.mp3"
+  },
+  {
+   "en": "It said artillery, missiles, aircraft and drones will stop strikes.",
+   "zh": "俄方称炮兵、导弹、航空兵和无人机将停止打击。",
+   "words": {
+    "artillery": {
+     "zh": "炮兵",
+     "pos": "n."
+    },
+    "drones": {
+     "zh": "无人机",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-15-01-russia-holiday-ceasefires/007.mp3"
+  },
+  {
+   "en": "The order covers strikes across all of Ukraine.",
+   "zh": "该命令涵盖对乌克兰全境的打击。",
+   "words": {
+    "strikes": {
+     "zh": "打击、袭击",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-15-01-russia-holiday-ceasefires/008.mp3"
+  },
+  {
+   "en": "Moscow said it would answer in kind if Ukraine breaks a pause.",
+   "zh": "莫斯科表示，若乌克兰破坏停火，俄方将对等回应。",
+    "audio": "audio/2026-12-15-01-russia-holiday-ceasefires/009.mp3"
+  },
+  {
+   "en": "Putin and Trump spoke by phone for 45 minutes on December 11.",
+   "zh": "普京与特朗普 12 月 11 日通电话 45 分钟。",
+    "audio": "audio/2026-12-15-01-russia-holiday-ceasefires/010.mp3"
+  },
+  {
+   "en": "The Kremlin said Putin proposed two of the three pauses.",
+   "zh": "克里姆林宫称，普京提议了其中两次停火。",
+   "words": {
+    "kremlin": {
+     "zh": "克里姆林宫（俄罗斯总统府）",
+     "pos": "n."
+    },
+    "proposed": {
+     "zh": "提议",
+     "pos": "v."
+    }
+   },
+    "audio": "audio/2026-12-15-01-russia-holiday-ceasefires/011.mp3"
+  }
+ ]
+}
