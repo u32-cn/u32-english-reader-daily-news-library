@@ -305,7 +305,17 @@
       "title": "20261214 PBOC Adds 63 Billion Yuan to Market",
       "level": "B1",
       "file": "2026-12-14-06-pboc-reverse-repo.json"
+    },
+    {
+      "title": "20261214 China Moves Excise Tax to Shops",
+      "level": "B1",
+      "file": "2026-12-14-07-china-excise-tax-retail.json"
+    },
+    {
+      "title": "20261214 South Korea Opens AI Agents to All",
+      "level": "B1",
+      "file": "2026-12-14-08-south-korea-ai-for-all.json"
     }
   ],
-  "articleCount": 61
+  "articleCount": 63
 }

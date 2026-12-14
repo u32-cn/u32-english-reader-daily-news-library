@@ -1,0 +1,141 @@
+{
+ "title": "20261214 China Moves Excise Tax to Shops",
+ "pronunciation": {
+  "excise": "ek-size",
+  "jewellery": "joo-uhl-ree"
+ },
+ "sentences": [
+  {
+   "en": "China will change where it collects excise tax on some goods.",
+   "zh": "中国将调整部分商品的消费税征收环节。",
+   "words": {
+    "excise": {
+     "zh": "消费税",
+     "pos": "n."
+    }
+   },
+   "explanation": "来源：财政部、海关总署、税务总局（新华网），2026-12-14。三部门当天联合发布《关于调整消费税征收环节等有关事项的公告》。",
+    "audio": "audio/2026-12-14-07-china-excise-tax-retail/001.mp3"
+  },
+  {
+   "en": "The finance ministry, customs and tax administration announced the plan on December 14.",
+   "zh": "财政部、海关总署和税务总局于 12 月 14 日公布该方案。",
+   "words": {
+    "customs": {
+     "zh": "海关",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-14-07-china-excise-tax-retail/002.mp3"
+  },
+  {
+   "en": "The new rules start on January 1, 2027.",
+   "zh": "新规自 2027 年 1 月 1 日起施行。",
+   "words": {
+    "rules": {
+     "zh": "规定",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-14-07-china-excise-tax-retail/003.mp3"
+  },
+  {
+   "en": "Excise tax is a tax on certain goods, such as cars and fuel.",
+   "zh": "消费税是对汽车、成品油等特定商品征收的税。",
+   "words": {},
+   "shot": "shots/2026-12-14-07-china-excise-tax-retail/004.jpg",
+    "audio": "audio/2026-12-14-07-china-excise-tax-retail/004.mp3"
+  },
+  {
+   "en": "For cars, motorcycles, yachts and jewellery, the tax moves to the retail step.",
+   "zh": "小汽车、摩托车、游艇和其他贵重首饰及珠宝玉石的征税环节后移至零售环节。",
+   "words": {
+    "retail": {
+     "zh": "零售",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-14-07-china-excise-tax-retail/005.mp3"
+  },
+  {
+   "en": "These goods were taxed at the factory or import step before.",
+   "zh": "这些商品此前在生产（进口）环节征税。",
+   "words": {
+    "factory": {
+     "zh": "工厂",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-14-07-china-excise-tax-retail/006.mp3"
+  },
+  {
+   "en": "Fireworks will be taxed at both the production and wholesale steps.",
+   "zh": "烟花爆竹改为在生产环节和批发环节征税。",
+   "words": {
+    "wholesale": {
+     "zh": "批发",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-14-07-china-excise-tax-retail/007.mp3"
+  },
+  {
+   "en": "Yachts will have two rates: 10 percent and 15 percent.",
+   "zh": "游艇将适用两档税率：10% 和 15%。",
+   "words": {
+    "rates": {
+     "zh": "税率",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-14-07-china-excise-tax-retail/008.mp3"
+  },
+  {
+   "en": "The rate depends on the length of the boat.",
+   "zh": "税率取决于艇身长度。",
+   "words": {},
+    "audio": "audio/2026-12-14-07-china-excise-tax-retail/009.mp3"
+  },
+  {
+   "en": "Tax on other precious jewellery falls from 10 percent to 5 percent.",
+   "zh": "其他贵重首饰及珠宝玉石的税率由 10% 降至 5%。",
+   "words": {
+    "precious": {
+     "zh": "贵重的",
+     "pos": "adj."
+    },
+    "jewellery": {
+     "zh": "珠宝首饰",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-14-07-china-excise-tax-retail/010.mp3"
+  },
+  {
+   "en": "Disposable wooden chopsticks will no longer carry the tax.",
+   "zh": "木制一次性筷子不再征收消费税。",
+   "words": {
+    "disposable": {
+     "zh": "一次性的",
+     "pos": "adj."
+    },
+    "chopsticks": {
+     "zh": "筷子",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-14-07-china-excise-tax-retail/011.mp3"
+  },
+  {
+   "en": "Sellers still pay the tax, so shoppers need no new paperwork.",
+   "zh": "纳税人为销售方，消费者无需办理新的申报手续。",
+   "words": {
+    "paperwork": {
+     "zh": "申报材料、手续",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-14-07-china-excise-tax-retail/012.mp3"
+  }
+ ]
+}

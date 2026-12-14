@@ -1,0 +1,142 @@
+{
+ "title": "20261214 South Korea Opens AI Agents to All",
+ "pronunciation": {
+  "kakao": "kah-kow",
+  "kt": "kay-tee"
+ },
+ "sentences": [
+  {
+   "en": "South Korea will open AI, or artificial intelligence, agents to the public.",
+   "zh": "韩国将向公众开放 AI（人工智能）智能体服务。",
+   "words": {
+    "agents": {
+     "zh": "智能体",
+     "pos": "n."
+    }
+   },
+   "explanation": "来源：韩国科学技术信息通信部（The Star），2026-12-14。AI 首次出现即 artificial intelligence 的缩写，指人工智能。",
+   "shot": "shots/2026-12-14-08-south-korea-ai-for-all/001.jpg",
+    "audio": "audio/2026-12-14-08-south-korea-ai-for-all/001.mp3"
+  },
+  {
+   "en": "The service starts on December 15 and can reach about 52 million people.",
+   "zh": "该服务自 12 月 15 日启用，可覆盖约 5200 万人。",
+   "words": {
+    "service": {
+     "zh": "服务",
+     "pos": "n."
+    },
+    "reach": {
+     "zh": "覆盖、触达",
+     "pos": "v."
+    }
+   },
+   "shot": "shots/2026-12-14-08-south-korea-ai-for-all/001.jpg",
+    "audio": "audio/2026-12-14-08-south-korea-ai-for-all/002.mp3"
+  },
+  {
+   "en": "The government announced the service, called AI for All, on December 14.",
+   "zh": "韩国政府于 12 月 14 日公布这项名为“AI for All”的服务。",
+   "words": {
+    "service": {
+     "zh": "服务",
+     "pos": "n."
+    },
+    "announced": {
+     "zh": "公布",
+     "pos": "v."
+    }
+   },
+   "shot": "shots/2026-12-14-08-south-korea-ai-for-all/001.jpg",
+    "audio": "audio/2026-12-14-08-south-korea-ai-for-all/003.mp3"
+  },
+  {
+   "en": "People can reach the agents by phone, text message or mobile app.",
+   "zh": "民众可通过电话、短信或手机应用接入这些智能体。",
+   "words": {
+    "reach": {
+     "zh": "联系、接入",
+     "pos": "v."
+    }
+   },
+    "audio": "audio/2026-12-14-08-south-korea-ai-for-all/004.mp3"
+  },
+  {
+   "en": "They can also use KakaoTalk, a popular chat app, and television.",
+   "zh": "也可以使用常用聊天软件 KakaoTalk 和电视。",
+   "words": {
+    "popular": {
+     "zh": "流行的",
+     "pos": "adj."
+    }
+   },
+    "audio": "audio/2026-12-14-08-south-korea-ai-for-all/005.mp3"
+  },
+  {
+   "en": "Three firms, SK Telecom, Kakao and KT, will run the service.",
+   "zh": "该服务由 SK 电讯、Kakao 和 KT 三家公司运营。",
+   "words": {
+    "firms": {
+     "zh": "公司",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-14-08-south-korea-ai-for-all/006.mp3"
+  },
+  {
+   "en": "The agents can book train tickets or reserve public facilities for users.",
+   "zh": "智能体可替用户预订火车票或预约公共设施。",
+   "words": {
+    "book": {
+     "zh": "预订",
+     "pos": "v."
+    },
+    "reserve": {
+     "zh": "预约",
+     "pos": "v."
+    }
+   },
+    "audio": "audio/2026-12-14-08-south-korea-ai-for-all/007.mp3"
+  },
+  {
+   "en": "They can also help people get government certificates.",
+   "zh": "它们还能协助民众办理政府证明。",
+   "words": {},
+    "audio": "audio/2026-12-14-08-south-korea-ai-for-all/008.mp3"
+  },
+  {
+   "en": "The plan aims to reach older people and those with less digital access.",
+   "zh": "该计划旨在覆盖老年人和数字服务可及性较低的人群。",
+   "words": {},
+    "audio": "audio/2026-12-14-08-south-korea-ai-for-all/009.mp3"
+  },
+  {
+   "en": "The agents can find welfare benefits that fit each person.",
+   "zh": "智能体可找出适合每个人的福利待遇。",
+   "words": {
+    "welfare": {
+     "zh": "福利",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-14-08-south-korea-ai-for-all/010.mp3"
+  },
+  {
+   "en": "The ministry called the plan a world first.",
+   "zh": "韩国科技信息通信部称该计划为世界首创。",
+   "words": {},
+    "audio": "audio/2026-12-14-08-south-korea-ai-for-all/011.mp3"
+  },
+  {
+   "en": "Feedback from users will be used to improve accuracy and reduce bias.",
+   "zh": "用户反馈将用于提升准确性、减少偏见。",
+   "words": {
+    "bias": {
+     "zh": "偏见",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-14-08-south-korea-ai-for-all/012.mp3"
+  }
+ ]
+}
