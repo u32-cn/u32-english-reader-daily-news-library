@@ -1,0 +1,111 @@
+{
+ "title": "20261214 PBOC Adds 63 Billion Yuan to Market",
+ "pronunciation": {
+  "yuan": "yoo-an"
+ },
+ "sentences": [
+  {
+   "en": "China's central bank added money to the banking system on December 14.",
+   "zh": "中国央行 12 月 14 日向银行体系投放资金。",
+   "words": {
+    "system": {
+     "zh": "体系",
+     "pos": "n."
+    }
+   },
+   "explanation": "来源：中国人民银行（新浪财经），2026-12-14。当天公告为公开市场业务交易公告〔2026〕第 242 号。",
+    "audio": "audio/2026-12-14-06-pboc-reverse-repo/001.mp3"
+  },
+  {
+   "en": "The People's Bank of China lent 319 billion yuan to banks for one night.",
+   "zh": "中国人民银行开展 3190 亿元隔夜资金投放。",
+   "words": {},
+    "audio": "audio/2026-12-14-06-pboc-reverse-repo/002.mp3"
+  },
+  {
+   "en": "The rate for this overnight loan was 1.25 percent.",
+   "zh": "该隔夜操作利率为 1.25%。",
+   "words": {
+    "rate": {
+     "zh": "利率",
+     "pos": "n."
+    },
+    "percent": {
+     "zh": "百分比",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-14-06-pboc-reverse-repo/003.mp3"
+  },
+  {
+   "en": "Banks had to repay 256 billion yuan on the same day.",
+   "zh": "当日有 2560 亿元到期需要归还。",
+   "words": {
+    "repay": {
+     "zh": "偿还",
+     "pos": "v."
+    }
+   },
+    "audio": "audio/2026-12-14-06-pboc-reverse-repo/004.mp3"
+  },
+  {
+   "en": "So the central bank added a net 63 billion yuan.",
+   "zh": "因此央行当日净投放 630 亿元。",
+   "words": {
+    "net": {
+     "zh": "净的",
+     "pos": "adj."
+    }
+   },
+    "audio": "audio/2026-12-14-06-pboc-reverse-repo/005.mp3"
+  },
+  {
+   "en": "It described the move as a reverse repurchase, or reverse repo.",
+   "zh": "央行将这一操作称为逆回购。",
+   "words": {
+    "reverse": {
+     "zh": "逆的、反向的",
+     "pos": "adj."
+    },
+    "repurchase": {
+     "zh": "回购",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-14-06-pboc-reverse-repo/006.mp3"
+  },
+  {
+   "en": "In a reverse repo, the bank buys bonds and agrees to sell them later.",
+   "zh": "逆回购即央行买入债券、约定到期再卖出。",
+   "words": {
+    "bonds": {
+     "zh": "债券",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-14-06-pboc-reverse-repo/007.mp3"
+  },
+  {
+   "en": "The bank said it fully met demand from its main trading partners.",
+   "zh": "央行称全额满足了一级交易商的需求。",
+   "words": {
+    "demand": {
+     "zh": "需求",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-14-06-pboc-reverse-repo/008.mp3"
+  },
+  {
+   "en": "Such operations help keep short-term money rates stable.",
+   "zh": "此类操作有助于保持短期资金利率平稳。",
+   "words": {
+    "operations": {
+     "zh": "操作",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-14-06-pboc-reverse-repo/009.mp3"
+  }
+ ]
+}

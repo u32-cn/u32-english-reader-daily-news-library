@@ -1,0 +1,136 @@
+{
+ "title": "20261214 Zhuhai Airshow Closes With Record Deals",
+ "pronunciation": {
+  "zhuhai": "joo-hi",
+  "guangdong": "gwong-dong"
+ },
+ "sentences": [
+  {
+   "en": "The 16th China International Aviation and Aerospace Exhibition closed on December 13.",
+   "zh": "第十六届中国国际航空航天博览会于 12 月 13 日闭幕。",
+   "words": {
+    "exhibition": {
+     "zh": "展览会、博览会",
+     "pos": "n."
+    },
+    "aviation": {
+     "zh": "航空",
+     "pos": "n."
+    }
+   },
+   "explanation": "来源：新华社（光明网），2026-12-14。展会全称为中国国际航空航天博览会，在广东珠海举办，为期七天。",
+   "shot": "shots/2026-12-14-05-zhuhai-airshow-closes/001.jpg",
+    "audio": "audio/2026-12-14-05-zhuhai-airshow-closes/001.mp3"
+  },
+  {
+   "en": "The show took place in Zhuhai, a city in Guangdong province.",
+   "zh": "展会举办地在广东省珠海市。",
+   "words": {
+    "province": {
+     "zh": "省",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-14-05-zhuhai-airshow-closes/002.mp3"
+  },
+  {
+   "en": "It ran for seven days.",
+   "zh": "展期共七天。",
+   "words": {},
+    "audio": "audio/2026-12-14-05-zhuhai-airshow-closes/003.mp3"
+  },
+  {
+   "en": "The main area received 554,000 visitors.",
+   "zh": "主展区共接待 55.4 万人次参观。",
+   "words": {
+    "visitors": {
+     "zh": "参观者",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-14-05-zhuhai-airshow-closes/004.mp3"
+  },
+  {
+   "en": "Companies signed deals worth about 298 billion yuan.",
+   "zh": "企业签订的协议总值约 2980 亿元人民币。",
+   "words": {
+    "deals": {
+     "zh": "协议、交易",
+     "pos": "n."
+    }
+   },
+   "explanation": "2980 亿元为该届航展签订合作协议的总值，主办方称再创新高。",
+    "audio": "audio/2026-12-14-05-zhuhai-airshow-closes/005.mp3"
+  },
+  {
+   "en": "The organizer said 1,146 companies from 50 countries and regions joined.",
+   "zh": "主办方称，共有来自 50 个国家和地区的 1146 家企业参展。",
+   "words": {
+    "organizer": {
+     "zh": "主办方",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-14-05-zhuhai-airshow-closes/006.mp3"
+  },
+  {
+   "en": "More than 250 aircraft and about 10 naval ships were on display.",
+   "zh": "参展飞机超过 250 架，另有约 10 艘现役舰艇及先进船舶实装展出。",
+   "words": {
+    "aircraft": {
+     "zh": "飞机",
+     "pos": "n."
+    },
+    "naval": {
+     "zh": "海军的、舰艇的",
+     "pos": "adj."
+    }
+   },
+    "audio": "audio/2026-12-14-05-zhuhai-airshow-closes/007.mp3"
+  },
+  {
+   "en": "New engines and other equipment filled the indoor halls.",
+   "zh": "馆内展出了新型发动机等大批装备。",
+   "words": {
+    "engines": {
+     "zh": "发动机",
+     "pos": "n."
+    },
+    "equipment": {
+     "zh": "装备",
+     "pos": "n."
+    }
+   },
+   "shot": "shots/2026-12-14-05-zhuhai-airshow-closes/002.jpg",
+    "audio": "audio/2026-12-14-05-zhuhai-airshow-closes/008.mp3"
+  },
+  {
+   "en": "The event also hosted 254 meetings and forums.",
+   "zh": "展会期间还举办了 254 场会议论坛活动。",
+   "words": {
+    "forums": {
+     "zh": "论坛",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-14-05-zhuhai-airshow-closes/009.mp3"
+  },
+  {
+   "en": "Guangdong province and the Chinese air force organized the show together.",
+   "zh": "本届航展由广东省人民政府和中国人民解放军空军共同主办。",
+   "words": {
+    "force": {
+     "zh": "部队、军种",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-14-05-zhuhai-airshow-closes/010.mp3"
+  },
+  {
+   "en": "The next exhibition will run from November 6 to 12, 2028, in Zhuhai.",
+   "zh": "第十七届中国航展将于 2028 年 11 月 6 日至 12 日在珠海举行。",
+   "words": {},
+    "audio": "audio/2026-12-14-05-zhuhai-airshow-closes/011.mp3"
+  }
+ ]
+}

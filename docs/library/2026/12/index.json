@@ -295,7 +295,17 @@
       "title": "20261214 China Macau Payment Link Opens",
       "level": "B1",
       "file": "2026-12-14-04-china-macau-payment-connect.json"
+    },
+    {
+      "title": "20261214 Zhuhai Airshow Closes With Record Deals",
+      "level": "B1",
+      "file": "2026-12-14-05-zhuhai-airshow-closes.json"
+    },
+    {
+      "title": "20261214 PBOC Adds 63 Billion Yuan to Market",
+      "level": "B1",
+      "file": "2026-12-14-06-pboc-reverse-repo.json"
     }
   ],
-  "articleCount": 59
+  "articleCount": 61
 }
