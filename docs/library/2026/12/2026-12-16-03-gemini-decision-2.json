@@ -1,0 +1,145 @@
+{
+  "title": "20261216 Google Releases Gemini Decision 2",
+  "pronunciation": {},
+  "sentences": [
+    {
+      "en": "Google released Gemini Decision 2, a new decision model, on December 16.",
+      "zh": "谷歌于 12 月 16 日发布新一款决策模型 Gemini Decision 2。",
+      "words": {
+        "released": {
+          "zh": "发布",
+          "pos": "v."
+        }
+      },
+      "explanation": "来源：谷歌（财联社），2026-12-16\n决策模型不逐字生成文本，而是直接给出每个选项的概率分数。",
+      "shot": "shots/2026-12-16-03-gemini-decision-2/001.jpg",
+      "audio": "audio/2026-12-16-03-gemini-decision-2/001.mp3"
+    },
+    {
+      "en": "A decision model is an AI, or artificial intelligence, tool that returns scores.",
+      "zh": "决策模型是一种 AI（人工智能）工具，会返回分数。",
+      "words": {
+        "returns": {
+          "zh": "返回（结果）",
+          "pos": "v."
+        },
+        "scores": {
+          "zh": "分数",
+          "pos": "n."
+        }
+      },
+      "explanation": "scores 在这里是名词，指模型给每个选项打出的概率分数。",
+      "audio": "audio/2026-12-16-03-gemini-decision-2/002.mp3"
+    },
+    {
+      "en": "Unlike chatbots, it does not write text word by word.",
+      "zh": "与聊天机器人不同，它不会逐字写出文本。",
+      "words": {
+        "chatbots": {
+          "zh": "聊天机器人",
+          "pos": "n."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-16-03-gemini-decision-2/003.mp3"
+    },
+    {
+      "en": "It takes text, images, audio, video, or PDFs as input.",
+      "zh": "它可以接收文本、图像、音频、视频或 PDF 作为输入。",
+      "words": {
+        "input": {
+          "zh": "输入",
+          "pos": "n."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-16-03-gemini-decision-2/004.mp3"
+    },
+    {
+      "en": "The model leads the Artificial Analysis Decision Index, Google said.",
+      "zh": "谷歌称，该模型在 Artificial Analysis 决策指数上领先。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2026-12-16-03-gemini-decision-2/005.mp3"
+    },
+    {
+      "en": "Its score rose 13 points to 79, tying for the top spot.",
+      "zh": "其得分提高 13 分，达到 79 分，并列第一。",
+      "words": {
+        "tying": {
+          "zh": "并列（与……得分相同）",
+          "pos": "v."
+        }
+      },
+      "explanation": "tie for the top spot 指与其他模型并列第一名。",
+      "audio": "audio/2026-12-16-03-gemini-decision-2/006.mp3"
+    },
+    {
+      "en": "It runs faster than Gemini Decision 1, Google said.",
+      "zh": "谷歌称，它比 Gemini Decision 1 运行更快。",
+      "words": {
+        "faster": {
+          "zh": "更快",
+          "pos": "adj."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-16-03-gemini-decision-2/007.mp3"
+    },
+    {
+      "en": "Latency fell to 120-170 ms.",
+      "zh": "延迟降至 120 至 170 毫秒。",
+      "words": {
+        "latency": {
+          "zh": "延迟",
+          "pos": "n."
+        }
+      },
+      "explanation": "ms 是毫秒（millisecond）的缩写。",
+      "audio": "audio/2026-12-16-03-gemini-decision-2/008.mp3"
+    },
+    {
+      "en": "The price stays at $0.10 per 1M input tokens, with free output tokens.",
+      "zh": "价格保持在每 100 万输入 Token 0.10 美元，输出 Token 免费。",
+      "words": {
+        "tokens": {
+          "zh": "词元（模型处理文本的基本单位）",
+          "pos": "n."
+        }
+      },
+      "explanation": "1M 即 100 万；Token 是模型处理文本的基本单位。",
+      "audio": "audio/2026-12-16-03-gemini-decision-2/009.mp3"
+    },
+    {
+      "en": "It handles up to 256K tokens in one request.",
+      "zh": "一次请求最多可处理 25.6 万个 Token。",
+      "words": {
+        "request": {
+          "zh": "请求",
+          "pos": "n."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-16-03-gemini-decision-2/010.mp3"
+    },
+    {
+      "en": "Developers can try it now in Google AI Studio and Gemini for business.",
+      "zh": "开发者现在可以在 Google AI Studio 和 Gemini for business 中试用。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2026-12-16-03-gemini-decision-2/011.mp3"
+    },
+    {
+      "en": "Since last month, teams have scored more than 30 billion decisions.",
+      "zh": "自上月推出以来，各团队已通过该接口完成超过 300 亿次决策评分。",
+      "words": {
+        "decisions": {
+          "zh": "决策",
+          "pos": "n."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-16-03-gemini-decision-2/012.mp3"
+    }
+  ]
+}

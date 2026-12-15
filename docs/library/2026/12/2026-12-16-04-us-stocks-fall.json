@@ -1,0 +1,138 @@
+{
+  "title": "20261216 US Stocks Fall, Nvidia Hits Low",
+  "pronunciation": {},
+  "sentences": [
+    {
+      "en": "US stocks fell on December 15 as all three major indexes closed lower.",
+      "zh": "12 月 15 日美股下跌，三大主要指数集体收低。",
+      "words": {
+        "major": {
+          "zh": "主要的",
+          "pos": "adj."
+        },
+        "indexes": {
+          "zh": "指数",
+          "pos": "n."
+        }
+      },
+      "explanation": "来源：财联社（新浪财经），2026-12-16\n美股 12 月 15 日高开低走，三大指数集体收跌。",
+      "audio": "audio/2026-12-16-04-us-stocks-fall/001.mp3"
+    },
+    {
+      "en": "The Dow Jones Industrial Average fell 1.62%, and the S&P 500 dropped 1.3%.",
+      "zh": "道琼斯工业平均指数跌 1.62%，标普 500 指数跌 1.3%。",
+      "words": {
+        "dropped": {
+          "zh": "下跌",
+          "pos": "v."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-16-04-us-stocks-fall/002.mp3"
+    },
+    {
+      "en": "The Nasdaq Composite declined 0.87%.",
+      "zh": "纳斯达克综合指数跌 0.87%。",
+      "words": {
+        "declined": {
+          "zh": "下跌",
+          "pos": "v."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-16-04-us-stocks-fall/003.mp3"
+    },
+    {
+      "en": "The Dow and the Nasdaq are now negative for the year.",
+      "zh": "道指和纳指今年以来已转为下跌。",
+      "words": {},
+      "explanation": "negative for the year 指年初至今的涨跌幅为负。",
+      "audio": "audio/2026-12-16-04-us-stocks-fall/004.mp3"
+    },
+    {
+      "en": "Nvidia fell more than 3%, hitting a new low for the year.",
+      "zh": "英伟达跌超 3%，续创年内新低。",
+      "words": {
+        "low": {
+          "zh": "低点",
+          "pos": "n."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-16-04-us-stocks-fall/005.mp3"
+    },
+    {
+      "en": "It has dropped over 50% from its October high.",
+      "zh": "其股价较 10 月高点已回落超过 50%。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2026-12-16-04-us-stocks-fall/006.mp3"
+    },
+    {
+      "en": "Its market value has fallen by $2.9 trillion.",
+      "zh": "其总市值蒸发了 2.9 万亿美元。",
+      "words": {
+        "trillion": {
+          "zh": "万亿",
+          "pos": "n."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-16-04-us-stocks-fall/007.mp3"
+    },
+    {
+      "en": "Oracle rose almost 10%, its best day since November 23.",
+      "zh": "甲骨文涨近 10%，创 11 月 23 日以来最佳单日表现。",
+      "words": {
+        "rose": {
+          "zh": "上涨",
+          "pos": "v."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-16-04-us-stocks-fall/008.mp3"
+    },
+    {
+      "en": "Its cloud infrastructure revenue grew by nearly 150% last quarter.",
+      "zh": "其上季度云基础设施营收增长近 150%。",
+      "words": {
+        "revenue": {
+          "zh": "营收",
+          "pos": "n."
+        },
+        "quarter": {
+          "zh": "季度",
+          "pos": "n."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-16-04-us-stocks-fall/009.mp3"
+    },
+    {
+      "en": "Anthropic rose almost 5%, reaching another record high.",
+      "zh": "Anthropic 涨近 5%，再创历史新高。",
+      "words": {
+        "record": {
+          "zh": "创纪录的",
+          "pos": "adj."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-16-04-us-stocks-fall/010.mp3"
+    },
+    {
+      "en": "Apple and Google fell over 1%, and Netflix also dropped.",
+      "zh": "苹果和谷歌跌超 1%，奈飞也下跌。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2026-12-16-04-us-stocks-fall/011.mp3"
+    },
+    {
+      "en": "Tesla and SpaceX rose over 1%.",
+      "zh": "特斯拉和 SpaceX 涨超 1%。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2026-12-16-04-us-stocks-fall/012.mp3"
+    }
+  ]
+}
