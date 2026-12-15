@@ -1,0 +1,142 @@
+{
+ "title": "20261215 Hygon Releases Shengsuan 4 Chip",
+ "pronunciation": {
+  "hygon": "hai-gon",
+  "shengsuan": "shung-swahn"
+ },
+ "sentences": [
+  {
+   "en": "Hygon Information released a new AI, or artificial intelligence, chip in Beijing on December 15.",
+   "zh": "海光信息 12 月 15 日在北京发布了一款新的 AI（人工智能）芯片。",
+   "words": {
+    "released": {
+     "zh": "发布",
+     "pos": "v."
+    }
+   },
+   "explanation": "来源：海光信息（澎湃新闻），2026-12-15。发布会在北京举行的光合组织 2026 人工智能创新大会上。公司 12 月 14 日晚公告，芯片已开始向重点客户送样。",
+   "shot": "shots/2026-12-15-06-hygon-shengsuan-4/001.jpg",
+    "audio": "audio/2026-12-15-06-hygon-shengsuan-4/001.mp3"
+  },
+  {
+   "en": "The chip is called Shengsuan 4, or DCU-4G.",
+   "zh": "这款芯片名为深算四号，即 DCU-4G。",
+   "words": {
+    "chip": {
+     "zh": "芯片",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-15-06-hygon-shengsuan-4/002.mp3"
+  },
+  {
+   "en": "It is designed to train large models and run high-volume inference.",
+   "zh": "它面向大模型训练和高通量推理。",
+   "words": {
+    "inference": {
+     "zh": "推理",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-15-06-hygon-shengsuan-4/003.mp3"
+  },
+  {
+   "en": "Hygon says the chip uses a domestic manufacturing process.",
+   "zh": "海光称该芯片采用国产工艺制造。",
+   "words": {
+    "manufacturing": {
+     "zh": "制造",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-15-06-hygon-shengsuan-4/004.mp3"
+  },
+  {
+   "en": "It comes in three versions for single computers, servers and large clusters.",
+   "zh": "它有三个版本，分别用于单机、服务器和大型集群。",
+   "words": {
+    "versions": {
+     "zh": "版本",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-15-06-hygon-shengsuan-4/005.mp3"
+  },
+  {
+   "en": "Compared with the older Shengsuan 3, it removed double-precision units.",
+   "zh": "与上一代深算三号相比，它取消了双精度计算单元。",
+   "words": {},
+    "audio": "audio/2026-12-15-06-hygon-shengsuan-4/006.mp3"
+  },
+  {
+   "en": "It raises low-precision speed, cache and interconnect bandwidth.",
+   "zh": "它提升了低精度计算性能、缓存容量和互联带宽。",
+   "words": {
+    "cache": {
+     "zh": "缓存",
+     "pos": "n."
+    },
+    "bandwidth": {
+     "zh": "带宽",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-15-06-hygon-shengsuan-4/007.mp3"
+  },
+  {
+   "en": "It also keeps software compatibility with the earlier generation.",
+   "zh": "它还保持了与上一代产品的软件兼容性。",
+   "words": {},
+    "audio": "audio/2026-12-15-06-hygon-shengsuan-4/008.mp3"
+  },
+  {
+   "en": "Hygon used diamond materials and water cooling to remove heat.",
+   "zh": "海光采用金刚石材料和水冷技术散热。",
+   "words": {
+    "diamond": {
+     "zh": "金刚石",
+     "pos": "n."
+    },
+    "cooling": {
+     "zh": "冷却、散热",
+     "pos": "n."
+    }
+   },
+   "shot": "shots/2026-12-15-06-hygon-shengsuan-4/009.jpg",
+    "audio": "audio/2026-12-15-06-hygon-shengsuan-4/009.mp3"
+  },
+  {
+   "en": "Chairman Li Jun said chip making limits single-chip speed.",
+   "zh": "董事长厉军表示，芯片制造工艺限制了单芯片性能。",
+   "words": {
+    "chairman": {
+     "zh": "董事长",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-15-06-hygon-shengsuan-4/010.mp3"
+  },
+  {
+   "en": "He said the company will link more chips together to close the gap.",
+   "zh": "他说公司将通过更多芯片互联来缩小差距。",
+   "words": {
+    "gap": {
+     "zh": "差距",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-15-06-hygon-shengsuan-4/011.mp3"
+  },
+  {
+   "en": "Hygon said the chip is now being tested by key customers.",
+   "zh": "海光表示，该芯片目前正由重点客户测试。",
+   "words": {
+    "customers": {
+     "zh": "客户",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-15-06-hygon-shengsuan-4/012.mp3"
+  }
+ ]
+}

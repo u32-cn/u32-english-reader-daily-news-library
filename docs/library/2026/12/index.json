@@ -335,7 +335,17 @@
       "title": "20261215 US Stocks Fall as Tech Slides",
       "level": "B1",
       "file": "2026-12-15-04-us-stocks-fall.json"
+    },
+    {
+      "title": "20261215 China Drill Sets Deep-Sea Record",
+      "level": "B1",
+      "file": "2026-12-15-05-hainiu-3-deep-sea-record.json"
+    },
+    {
+      "title": "20261215 Hygon Releases Shengsuan 4 Chip",
+      "level": "B1",
+      "file": "2026-12-15-06-hygon-shengsuan-4.json"
     }
   ],
-  "articleCount": 67
+  "articleCount": 69
 }

@@ -1,0 +1,133 @@
+{
+ "title": "20261215 China Drill Sets Deep-Sea Record",
+ "pronunciation": {
+  "hainiu": "high-nyoh"
+ },
+ "sentences": [
+  {
+   "en": "A Chinese deep-sea drilling machine has set a new world record for drilling depth.",
+   "zh": "中国一台深海钻机创造了钻探深度的新世界纪录。",
+   "words": {
+    "drilling": {
+     "zh": "钻探",
+     "pos": "n."
+    },
+    "depth": {
+     "zh": "深度",
+     "pos": "n."
+    }
+   },
+   "explanation": "来源：新华社（新华网），2026-12-15。机器名为“海牛Ⅲ号”，即全海深海底取芯钻机系统，由湖南科技大学团队研发。海试于 12 月 11 日凌晨结束。",
+    "audio": "audio/2026-12-15-05-hainiu-3-deep-sea-record/001.mp3"
+  },
+  {
+   "en": "The machine, called Hainiu III, finished a 23-day sea trial, Xinhua reported on December 15.",
+   "zh": "这台名为“海牛Ⅲ号”的机器完成了历时 23 天的海试，新华社 12 月 15 日报道。",
+   "words": {
+    "trial": {
+     "zh": "试验、海试",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-15-05-hainiu-3-deep-sea-record/002.mp3"
+  },
+  {
+   "en": "It drilled four test holes at depths of 7,681 to 7,742.5 metres in the Pacific.",
+   "zh": "它在太平洋底 7681 米至 7742.5 米的水深完成了 4 个试验孔的钻探。",
+   "words": {
+    "holes": {
+     "zh": "孔、钻孔",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-15-05-hainiu-3-deep-sea-record/003.mp3"
+  },
+  {
+   "en": "That is deeper than the 7,608 metres reached by Japan's drilling ship Chikyu.",
+   "zh": "这比日本“地球号”钻探船创造的 7608 米更深。",
+   "words": {
+    "reached": {
+     "zh": "达到",
+     "pos": "v."
+    }
+   },
+    "audio": "audio/2026-12-15-05-hainiu-3-deep-sea-record/004.mp3"
+  },
+  {
+   "en": "The team also collected hard rock samples from the ocean crust at 7,733 metres.",
+   "zh": "团队还在 7733 米深的大洋底采集到洋壳硬岩样品。",
+   "words": {
+    "crust": {
+     "zh": "（洋）壳",
+     "pos": "n."
+    },
+    "samples": {
+     "zh": "样品",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-15-05-hainiu-3-deep-sea-record/005.mp3"
+  },
+  {
+   "en": "It is the first time such samples were collected at that depth.",
+   "zh": "这是首次在这一深度采集到此类样品。",
+   "words": {},
+    "audio": "audio/2026-12-15-05-hainiu-3-deep-sea-record/006.mp3"
+  },
+  {
+   "en": "It was built by a team at Hunan University of Science and Technology.",
+   "zh": "它由湖南科技大学的一个团队研制。",
+   "words": {
+    "built": {
+     "zh": "建造、研制",
+     "pos": "v."
+    }
+   },
+    "audio": "audio/2026-12-15-05-hainiu-3-deep-sea-record/007.mp3"
+  },
+  {
+   "en": "It can work by remote control in water deeper than 7,000 metres.",
+   "zh": "它可以在超过 7000 米深的水下通过遥控作业。",
+   "words": {
+    "remote": {
+     "zh": "远程的",
+     "pos": "adj."
+    }
+   },
+    "audio": "audio/2026-12-15-05-hainiu-3-deep-sea-record/008.mp3"
+  },
+  {
+   "en": "It is the first machine able to do heavy construction work at such depths.",
+   "zh": "它是首台能在如此深度开展重载工程施工的设备。",
+   "words": {
+    "construction": {
+     "zh": "施工、建造",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-15-05-hainiu-3-deep-sea-record/009.mp3"
+  },
+  {
+   "en": "The project is part of a national deep-sea technology programme.",
+   "zh": "该项目是国家深海技术专项的一部分。",
+   "words": {
+    "programme": {
+     "zh": "专项、计划",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-15-05-hainiu-3-deep-sea-record/010.mp3"
+  },
+  {
+   "en": "The drill will help scientists study the deepest parts of the ocean floor.",
+   "zh": "这台钻机将帮助科学家研究海底最深处。",
+   "words": {
+    "floor": {
+     "zh": "（海）底",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-15-05-hainiu-3-deep-sea-record/011.mp3"
+  }
+ ]
+}
