@@ -1,0 +1,150 @@
+{
+  "title": "20261216 Changxin Plans a Big Share Buyback",
+  "pronunciation": {
+    "changxin": "chahng-shin"
+  },
+  "sentences": [
+    {
+      "en": "Changxin Technology plans to buy back its own shares for up to 50 billion yuan.",
+      "zh": "长鑫科技计划回购自家股份，金额最高 500 亿元。",
+      "words": {
+        "shares": {
+          "zh": "股票、股份",
+          "pos": "n."
+        }
+      },
+      "explanation": "来源：长鑫科技（新浪财经），2026-12-15\n长鑫科技在上海证券交易所上市，代码 688825。",
+      "audio": "audio/2026-12-16-02-changxin-share-buyback/001.mp3"
+    },
+    {
+      "en": "The company announced the plan on December 15.",
+      "zh": "公司在 12 月 15 日公布了这一回购方案。",
+      "words": {
+        "announced": {
+          "zh": "公布",
+          "pos": "v."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-16-02-changxin-share-buyback/002.mp3"
+    },
+    {
+      "en": "It will spend at least 25 billion yuan and at most 50 billion yuan.",
+      "zh": "回购金额不低于 250 亿元，最高不超过 500 亿元。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2026-12-16-02-changxin-share-buyback/003.mp3"
+    },
+    {
+      "en": "The buyback price will not be higher than 63.78 yuan per share.",
+      "zh": "回购价格不高于每股 63.78 元。",
+      "words": {
+        "buyback": {
+          "zh": "回购",
+          "pos": "n."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-16-02-changxin-share-buyback/004.mp3"
+    },
+    {
+      "en": "The shares would be about 0.06% to 0.12% of the company's total.",
+      "zh": "按价格上限测算，回购股份约占公司总股本的 0.06% 至 0.12%。",
+      "words": {
+        "total": {
+          "zh": "总数、全部",
+          "pos": "n."
+        }
+      },
+      "explanation": "这里的 total 指公司全部股本。",
+      "audio": "audio/2026-12-16-02-changxin-share-buyback/005.mp3"
+    },
+    {
+      "en": "Some shares, worth 500 million to 1 billion yuan, will pay employee stock plans.",
+      "zh": "其中价值 5 亿至 10 亿元的股份用于股权激励或员工持股计划。",
+      "words": {
+        "employee": {
+          "zh": "员工",
+          "pos": "n."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-16-02-changxin-share-buyback/006.mp3"
+    },
+    {
+      "en": "Another 500 million to 1 billion yuan of shares will be cancelled.",
+      "zh": "另有价值 5 亿至 10 亿元的股份将被注销。",
+      "words": {
+        "cancelled": {
+          "zh": "注销、取消",
+          "pos": "v."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-16-02-changxin-share-buyback/007.mp3"
+    },
+    {
+      "en": "Cancelling shares reduces the company's registered capital.",
+      "zh": "注销股份会减少公司的注册资本。",
+      "words": {
+        "registered": {
+          "zh": "注册的",
+          "pos": "adj."
+        },
+        "capital": {
+          "zh": "资本",
+          "pos": "n."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-16-02-changxin-share-buyback/008.mp3"
+    },
+    {
+      "en": "The rest, 1.5 billion to 3 billion yuan, will protect the company's value.",
+      "zh": "剩余 15 亿至 30 亿元用于维护公司价值。",
+      "words": {
+        "protect": {
+          "zh": "维护、保护",
+          "pos": "v."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-16-02-changxin-share-buyback/009.mp3"
+    },
+    {
+      "en": "Shareholders approved the plan on December 9.",
+      "zh": "股东会已于 12 月 9 日通过这一方案。",
+      "words": {
+        "shareholders": {
+          "zh": "股东",
+          "pos": "n."
+        },
+        "approved": {
+          "zh": "批准、通过",
+          "pos": "v."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-16-02-changxin-share-buyback/010.mp3"
+    },
+    {
+      "en": "The buyback must finish within 12 months after that vote.",
+      "zh": "回购须在股东会通过后 12 个月内完成。",
+      "words": {
+        "months": {
+          "zh": "月",
+          "pos": "n."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-16-02-changxin-share-buyback/011.mp3"
+    },
+    {
+      "en": "The part that protects company value must finish within 3 months.",
+      "zh": "其中用于维护公司价值的部分须在 3 个月内实施。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2026-12-16-02-changxin-share-buyback/012.mp3"
+    }
+  ]
+}

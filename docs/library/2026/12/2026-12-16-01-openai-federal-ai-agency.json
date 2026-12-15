@@ -1,0 +1,151 @@
+{
+  "title": "20261216 OpenAI Proposes a Federal AI Agency",
+  "pronunciation": {},
+  "sentences": [
+    {
+      "en": "OpenAI asked the US to build a federal agency for AI, or artificial intelligence.",
+      "zh": "OpenAI 请求美国为 AI（人工智能）设立一个联邦机构。",
+      "words": {
+        "federal": {
+          "zh": "联邦的",
+          "pos": "adj."
+        },
+        "agency": {
+          "zh": "机构",
+          "pos": "n."
+        }
+      },
+      "explanation": "来源：OpenAI（Digit），2026-12-15\n美国目前没有专门监管 AI 的联邦机构，AI 规则主要由各州自行推进。",
+      "shot": "shots/2026-12-16-01-openai-federal-ai-agency/001.jpg",
+      "audio": "audio/2026-12-16-01-openai-federal-ai-agency/001.mp3"
+    },
+    {
+      "en": "Its CEO, Sam Altman, and President Greg Brockman made the pitch on December 15.",
+      "zh": "公司首席执行官萨姆·奥尔特曼和总裁格雷格·布罗克曼于 12 月 15 日提出这一方案。",
+      "words": {
+        "pitch": {
+          "zh": "推销、推介（方案）",
+          "pos": "n."
+        }
+      },
+      "explanation": "pitch 指向决策者推介一个想法。",
+      "shot": "shots/2026-12-16-01-openai-federal-ai-agency/001.jpg",
+      "audio": "audio/2026-12-16-01-openai-federal-ai-agency/002.mp3"
+    },
+    {
+      "en": "They spoke with Congress and with the Trump administration in Washington.",
+      "zh": "他们在华盛顿与国会和特朗普政府进行了沟通。",
+      "words": {
+        "congress": {
+          "zh": "美国国会",
+          "pos": "n."
+        }
+      },
+      "explanation": "Congress 是美国的立法机构，由参议院和众议院组成。",
+      "shot": "shots/2026-12-16-01-openai-federal-ai-agency/001.jpg",
+      "audio": "audio/2026-12-16-01-openai-federal-ai-agency/003.mp3"
+    },
+    {
+      "en": "Altman first showed the plan at the G20 summit in Florida on December 14.",
+      "zh": "奥尔特曼此前已在 12 月 14 日于佛罗里达州举行的 G20 峰会上介绍该方案。",
+      "words": {
+        "summit": {
+          "zh": "峰会",
+          "pos": "n."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-16-01-openai-federal-ai-agency/004.mp3"
+    },
+    {
+      "en": "The plan also calls for a second, international body with the same goals.",
+      "zh": "方案还提议设立第二个国际机构，目标相同。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2026-12-16-01-openai-federal-ai-agency/005.mp3"
+    },
+    {
+      "en": "The federal agency would set limits on the most powerful AI systems.",
+      "zh": "该联邦机构将为最强大的 AI 系统划定能力上限。",
+      "words": {
+        "limits": {
+          "zh": "上限、限制",
+          "pos": "n."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-16-01-openai-federal-ai-agency/006.mp3"
+    },
+    {
+      "en": "Developers would pass safety checks before moving past those limits.",
+      "zh": "开发企业须通过安全检查，才能突破这些上限。",
+      "words": {
+        "developers": {
+          "zh": "开发企业",
+          "pos": "n."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-16-01-openai-federal-ai-agency/007.mp3"
+    },
+    {
+      "en": "The agency could inspect AI work itself or use independent experts.",
+      "zh": "该机构可以自行检查 AI 研发，也可以委托独立专家。",
+      "words": {
+        "inspect": {
+          "zh": "检查、审查",
+          "pos": "v."
+        },
+        "experts": {
+          "zh": "专家",
+          "pos": "n."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-16-01-openai-federal-ai-agency/008.mp3"
+    },
+    {
+      "en": "Companies that fail the checks would have to fix risks first.",
+      "zh": "未通过检查的企业须先化解风险。",
+      "words": {
+        "risks": {
+          "zh": "风险",
+          "pos": "n."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-16-01-openai-federal-ai-agency/009.mp3"
+    },
+    {
+      "en": "OpenAI said AI should advance only as fast as people can control it.",
+      "zh": "OpenAI 表示，AI 的发展速度不应超过人类能够控制的速度。",
+      "words": {
+        "advance": {
+          "zh": "向前发展",
+          "pos": "v."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-16-01-openai-federal-ai-agency/010.mp3"
+    },
+    {
+      "en": "No such agency exists yet, and Congress would have to create it.",
+      "zh": "目前还没有这样的机构，需要国会立法设立。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2026-12-16-01-openai-federal-ai-agency/011.mp3"
+    },
+    {
+      "en": "OpenAI said it would also work with California and other states.",
+      "zh": "OpenAI 表示，也会与加州及其他州合作。",
+      "words": {
+        "states": {
+          "zh": "州",
+          "pos": "n."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-16-01-openai-federal-ai-agency/012.mp3"
+    }
+  ]
+}

@@ -355,7 +355,17 @@
       "title": "20261215 US Curbs Quantum and Chip Tools",
       "level": "B1",
       "file": "2026-12-15-08-us-quantum-export-curbs.json"
+    },
+    {
+      "title": "20261216 OpenAI Proposes a Federal AI Agency",
+      "level": "B1",
+      "file": "2026-12-16-01-openai-federal-ai-agency.json"
+    },
+    {
+      "title": "20261216 Changxin Plans a Big Share Buyback",
+      "level": "B1",
+      "file": "2026-12-16-02-changxin-share-buyback.json"
     }
   ],
-  "articleCount": 71
+  "articleCount": 73
 }
