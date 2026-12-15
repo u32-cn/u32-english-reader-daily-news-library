@@ -1,0 +1,133 @@
+{
+ "title": "20261215 Alibaba Releases HappyOyster 1.5",
+ "pronunciation": {
+  "happyoyster": "hap-ee-oy-ster"
+ },
+ "sentences": [
+  {
+   "en": "Alibaba released a new world model called HappyOyster 1.5 on December 15.",
+   "zh": "阿里巴巴 12 月 15 日发布了一个名叫“快乐生蚝 1.5”的新世界模型。",
+   "words": {
+    "model": {
+     "zh": "模型",
+     "pos": "n."
+    },
+    "released": {
+     "zh": "发布",
+     "pos": "v."
+    }
+   },
+   "explanation": "来源：阿里巴巴（IT之家），2026-12-15。由阿里 ATH 团队研发，1.0 版本于 2026 年 4 月发布，目前可在官网体验。",
+   "shot": "shots/2026-12-15-07-happyoyster-1-5/001.jpg",
+    "audio": "audio/2026-12-15-07-happyoyster-1-5/001.mp3"
+  },
+  {
+   "en": "A world model builds an interactive scene and shows it as live video.",
+   "zh": "世界模型构建一个可交互的场景，并以实时视频的形式呈现。",
+   "words": {
+    "interactive": {
+     "zh": "可交互的",
+     "pos": "adj."
+    }
+   },
+    "audio": "audio/2026-12-15-07-happyoyster-1-5/002.mp3"
+  },
+  {
+   "en": "Users can change the scene while the video is still being generated.",
+   "zh": "用户可以在视频仍在生成时改变场景。",
+   "words": {
+    "generated": {
+     "zh": "生成",
+     "pos": "v."
+    }
+   },
+    "audio": "audio/2026-12-15-07-happyoyster-1-5/003.mp3"
+  },
+  {
+   "en": "The new version adds text commands that work during generation.",
+   "zh": "新版本新增了在生成过程中生效的文本指令。",
+   "words": {
+    "commands": {
+     "zh": "指令",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-15-07-happyoyster-1-5/004.mp3"
+  },
+  {
+   "en": "It can respond to a command in about one second.",
+   "zh": "它对一条指令的响应时间约为 1 秒。",
+   "words": {
+    "respond": {
+     "zh": "响应",
+     "pos": "v."
+    }
+   },
+    "audio": "audio/2026-12-15-07-happyoyster-1-5/005.mp3"
+  },
+  {
+   "en": "It can also keep generating video for more than three minutes.",
+   "zh": "它还能持续生成三分多钟的视频。",
+   "words": {},
+    "audio": "audio/2026-12-15-07-happyoyster-1-5/006.mp3"
+  },
+  {
+   "en": "The video quality is now 720p.",
+   "zh": "视频画质目前为 720p。",
+   "words": {},
+    "audio": "audio/2026-12-15-07-happyoyster-1-5/007.mp3"
+  },
+  {
+   "en": "Alibaba said it reduced flicker and texture drift in long videos.",
+   "zh": "阿里称它减少了长视频中的画面闪烁和纹理漂移。",
+   "words": {
+    "flicker": {
+     "zh": "闪烁",
+     "pos": "n."
+    },
+    "texture": {
+     "zh": "纹理",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-15-07-happyoyster-1-5/008.mp3"
+  },
+  {
+   "en": "A new memory system keeps objects and places stable when the camera turns back.",
+   "zh": "新的记忆系统让镜头折返时物体和场景位置保持稳定。",
+   "words": {
+    "memory": {
+     "zh": "记忆",
+     "pos": "n."
+    },
+    "camera": {
+     "zh": "镜头、摄像机",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-15-07-happyoyster-1-5/009.mp3"
+  },
+  {
+   "en": "The first version, HappyOyster, came out in April 2026.",
+   "zh": "第一个版本 HappyOyster 于 2026 年 4 月推出。",
+   "words": {
+    "version": {
+     "zh": "版本",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-15-07-happyoyster-1-5/010.mp3"
+  },
+  {
+   "en": "The service is now open to users on its official website.",
+   "zh": "该服务现已在官网上向用户开放。",
+   "words": {
+    "website": {
+     "zh": "网站",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-15-07-happyoyster-1-5/011.mp3"
+  }
+ ]
+}

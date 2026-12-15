@@ -345,7 +345,17 @@
       "title": "20261215 Hygon Releases Shengsuan 4 Chip",
       "level": "B1",
       "file": "2026-12-15-06-hygon-shengsuan-4.json"
+    },
+    {
+      "title": "20261215 Alibaba Releases HappyOyster 1.5",
+      "level": "B1",
+      "file": "2026-12-15-07-happyoyster-1-5.json"
+    },
+    {
+      "title": "20261215 US Curbs Quantum and Chip Tools",
+      "level": "B1",
+      "file": "2026-12-15-08-us-quantum-export-curbs.json"
     }
   ],
-  "articleCount": 69
+  "articleCount": 71
 }

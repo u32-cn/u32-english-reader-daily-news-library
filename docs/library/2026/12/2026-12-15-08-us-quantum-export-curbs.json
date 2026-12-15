@@ -1,0 +1,134 @@
+{
+ "title": "20261215 US Curbs Quantum and Chip Tools",
+ "sentences": [
+  {
+   "en": "The United States began requiring licenses on December 15 for four kinds of technology.",
+   "zh": "美国自 12 月 15 日起对四类技术开始实行许可管理。",
+   "words": {
+    "licenses": {
+     "zh": "许可证",
+     "pos": "n."
+    }
+   },
+   "explanation": "来源：美国商务部工业与安全局（JETRO），2026-12-15。规则于 12 月 11 日公布，12 月 15 日在《联邦公报》刊登并当日生效，公众意见征询为期 60 天。",
+    "audio": "audio/2026-12-15-08-us-quantum-export-curbs/001.mp3"
+  },
+  {
+   "en": "The rule comes from the Bureau of Industry and Security.",
+   "zh": "该规则由工业与安全局发布。",
+   "words": {},
+    "audio": "audio/2026-12-15-08-us-quantum-export-curbs/002.mp3"
+  },
+  {
+   "en": "The bureau is part of the Commerce Department.",
+   "zh": "该局隶属商务部。",
+   "words": {},
+    "audio": "audio/2026-12-15-08-us-quantum-export-curbs/003.mp3"
+  },
+  {
+   "en": "The first item is large helium refrigeration systems, which keep quantum computers very cold.",
+   "zh": "第一类是大型氦制冷系统，用于给量子计算机提供极低温环境。",
+   "words": {
+    "helium": {
+     "zh": "氦",
+     "pos": "n."
+    },
+    "refrigeration": {
+     "zh": "制冷",
+     "pos": "n."
+    },
+    "quantum": {
+     "zh": "量子",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-15-08-us-quantum-export-curbs/004.mp3"
+  },
+  {
+   "en": "Quantum computers are new machines that may be much faster at some tasks.",
+   "zh": "量子计算机是新型机器，在某些任务上可能快得多。",
+   "words": {},
+    "audio": "audio/2026-12-15-08-us-quantum-export-curbs/005.mp3"
+  },
+  {
+   "en": "The second item is software for designing chips that work at very low temperatures.",
+   "zh": "第二类是用于设计极低温工作芯片的软件。",
+   "words": {
+    "temperatures": {
+     "zh": "温度",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-15-08-us-quantum-export-curbs/006.mp3"
+  },
+  {
+   "en": "The third is ultra-stable resonator cavities, which are precision parts for quantum devices.",
+   "zh": "第三类是超稳定谐振腔，即量子设备用的精密部件。",
+   "words": {
+    "resonator": {
+     "zh": "谐振腔、共振器",
+     "pos": "n."
+    },
+    "precision": {
+     "zh": "精密的",
+     "pos": "adj."
+    }
+   },
+    "audio": "audio/2026-12-15-08-us-quantum-export-curbs/007.mp3"
+  },
+  {
+   "en": "The fourth covers software and technology for backside power delivery in chips.",
+   "zh": "第四类涉及芯片背面供电的软件与技术。",
+   "words": {
+    "delivery": {
+     "zh": "输送、供电",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-15-08-us-quantum-export-curbs/008.mp3"
+  },
+  {
+   "en": "Finished chips built with backside power delivery are not covered.",
+   "zh": "用背面供电工艺制成的成品芯片不在管制范围内。",
+   "words": {},
+    "audio": "audio/2026-12-15-08-us-quantum-export-curbs/009.mp3"
+  },
+  {
+   "en": "All exports of these items now need a license, wherever they go.",
+   "zh": "这些物项的出口现在无论去向哪里都需要许可证。",
+   "words": {
+    "exports": {
+     "zh": "出口",
+     "pos": "n."
+    }
+   },
+    "audio": "audio/2026-12-15-08-us-quantum-export-curbs/010.mp3"
+  },
+  {
+   "en": "Each request will be judged case by case.",
+   "zh": "每份申请将逐案审查。",
+   "words": {
+    "judged": {
+     "zh": "审查、判定",
+     "pos": "v."
+    }
+   },
+    "audio": "audio/2026-12-15-08-us-quantum-export-curbs/011.mp3"
+  },
+  {
+   "en": "The remaining exceptions cover mainly the US government and allied countries.",
+   "zh": "保留的许可例外主要针对美国政府及盟国。",
+   "words": {
+    "exceptions": {
+     "zh": "例外",
+     "pos": "n."
+    },
+    "allied": {
+     "zh": "结盟的",
+     "pos": "adj."
+    }
+   },
+    "audio": "audio/2026-12-15-08-us-quantum-export-curbs/012.mp3"
+  }
+ ]
+}
