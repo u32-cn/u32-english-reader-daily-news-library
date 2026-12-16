@@ -1,0 +1,142 @@
+{
+  "title": "20261217 US Stocks Close Higher as Chips Rally",
+  "sentences": [
+    {
+      "en": "US stocks closed higher on Wednesday, led by chip companies.",
+      "zh": "美国股市周三收高，芯片公司领涨。",
+      "words": {
+        "closed": {
+          "zh": "收盘",
+          "pos": "v."
+        }
+      },
+      "explanation": "来源：中新经纬（网易），2026-12-17\n这是美东时间周三（12 月 16 日）美股收盘情况。",
+      "shot": "shots/2026-12-17-04-us-stocks-chip-rally/001.jpg",
+      "audio": "audio/2026-12-17-04-us-stocks-chip-rally/001.mp3"
+    },
+    {
+      "en": "The Dow Jones Industrial Average rose 0.43% to 47,916.42.",
+      "zh": "道琼斯工业平均指数上涨 0.43%，收于 47,916.42 点。",
+      "words": {
+        "average": {
+          "zh": "平均指数",
+          "pos": "n."
+        }
+      },
+      "explanation": "道琼斯工业平均指数追踪 30 家大型美国上市公司。",
+      "shot": "shots/2026-12-17-04-us-stocks-chip-rally/001.jpg",
+      "audio": "audio/2026-12-17-04-us-stocks-chip-rally/002.mp3"
+    },
+    {
+      "en": "The S&P 500 rose 1.17% to 6,974.08.",
+      "zh": "标普 500 指数上涨 1.17%，收于 6,974.08 点。",
+      "words": {},
+      "explanation": "标普 500 指数追踪美国约 500 家大型上市公司。",
+      "shot": "shots/2026-12-17-04-us-stocks-chip-rally/001.jpg",
+      "audio": "audio/2026-12-17-04-us-stocks-chip-rally/003.mp3"
+    },
+    {
+      "en": "The Nasdaq Composite rose 1.48% to 23,448.50.",
+      "zh": "纳斯达克综合指数上涨 1.48%，收于 23,448.50 点。",
+      "words": {
+        "composite": {
+          "zh": "综合指数",
+          "pos": "n."
+        }
+      },
+      "explanation": "纳斯达克综合指数以科技股为主。",
+      "audio": "audio/2026-12-17-04-us-stocks-chip-rally/004.mp3"
+    },
+    {
+      "en": "The Philadelphia Semiconductor Index jumped 5.99% on the day.",
+      "zh": "费城半导体指数当日大涨 5.99%。",
+      "words": {
+        "semiconductor": {
+          "zh": "半导体",
+          "pos": "n."
+        }
+      },
+      "explanation": "该指数追踪美国主要的半导体公司股价。",
+      "audio": "audio/2026-12-17-04-us-stocks-chip-rally/005.mp3"
+    },
+    {
+      "en": "AMD and ARM rose more than 9%, and Qualcomm gained over 7%.",
+      "zh": "AMD 和 ARM 涨超 9%，高通涨超 7%。",
+      "words": {
+        "gained": {
+          "zh": "上涨",
+          "pos": "v."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-17-04-us-stocks-chip-rally/006.mp3"
+    },
+    {
+      "en": "Nvidia and Meta rose more than 3%, while TSMC and Intel rose over 4%.",
+      "zh": "英伟达和 Meta 涨超 3%，台积电和英特尔涨超 4%。",
+      "words": {
+        "rose": {
+          "zh": "上涨",
+          "pos": "v."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-17-04-us-stocks-chip-rally/007.mp3"
+    },
+    {
+      "en": "Memory chip stocks also rallied, with SanDisk, Western Digital and Seagate up over 11%.",
+      "zh": "存储芯片股同样大涨，闪迪、西部数据和希捷涨超 11%。",
+      "words": {
+        "rallied": {
+          "zh": "反弹、大涨",
+          "pos": "v."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-17-04-us-stocks-chip-rally/008.mp3"
+    },
+    {
+      "en": "SK Hynix rose more than 9%, and Micron Technology gained over 7%.",
+      "zh": "SK 海力士涨超 9%，美光科技涨超 7%。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2026-12-17-04-us-stocks-chip-rally/009.mp3"
+    },
+    {
+      "en": "Oil prices rose, with WTI crude gaining 2.97% to $78.34 a barrel.",
+      "zh": "油价上涨，WTI 原油期货涨 2.97%，至每桶 78.34 美元。",
+      "words": {
+        "crude": {
+          "zh": "原油",
+          "pos": "n."
+        }
+      },
+      "explanation": "WTI 是美国西得克萨斯中质原油期货。",
+      "audio": "audio/2026-12-17-04-us-stocks-chip-rally/010.mp3"
+    },
+    {
+      "en": "Brent crude rose 3.62% to $86.18 a barrel.",
+      "zh": "布伦特原油上涨 3.62%，至每桶 86.18 美元。",
+      "words": {
+        "barrel": {
+          "zh": "桶",
+          "pos": "n."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-17-04-us-stocks-chip-rally/011.mp3"
+    },
+    {
+      "en": "Spot gold fell more than 1% to $3,659.78 an ounce.",
+      "zh": "现货黄金跌超 1%，报每盎司 3,659.78 美元。",
+      "words": {
+        "ounce": {
+          "zh": "盎司",
+          "pos": "n."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-17-04-us-stocks-chip-rally/012.mp3"
+    }
+  ]
+}

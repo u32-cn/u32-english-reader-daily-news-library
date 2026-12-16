@@ -1,0 +1,132 @@
+{
+  "title": "20261217 Google to Pay $1 Billion to Settle FTC Case",
+  "sentences": [
+    {
+      "en": "Google agreed to pay $1 billion to settle Federal Trade Commission claims about children's data.",
+      "zh": "谷歌同意支付 10 亿美元，就美国联邦贸易委员会关于儿童数据的指控达成和解。",
+      "words": {
+        "agreed": {
+          "zh": "同意",
+          "pos": "v."
+        },
+        "settle": {
+          "zh": "和解、了结",
+          "pos": "v."
+        }
+      },
+      "explanation": "来源：Google（CNBC），2026-12-16\n美国联邦贸易委员会（FTC）是美国负责消费者保护的联邦机构。",
+      "shot": "shots/2026-12-17-03-google-ftc-settlement/001.jpg",
+      "audio": "audio/2026-12-17-03-google-ftc-settlement/001.mp3"
+    },
+    {
+      "en": "The company will also let schools use Search without AI, or artificial intelligence, features.",
+      "zh": "该公司还将允许学校使用不含人工智能功能的搜索服务。",
+      "words": {
+        "features": {
+          "zh": "功能",
+          "pos": "n."
+        }
+      },
+      "explanation": "AI 首次出现时写作 AI, or artificial intelligence；这里指搜索结果里的 AI 概览、AI 模式等功能。",
+      "audio": "audio/2026-12-17-03-google-ftc-settlement/002.mp3"
+    },
+    {
+      "en": "Parents can do the same for their children's accounts through Family Link.",
+      "zh": "家长也可以通过 Family Link 为孩子的账户做同样的设置。",
+      "words": {},
+      "explanation": "Family Link 是谷歌的家长控制应用。",
+      "audio": "audio/2026-12-17-03-google-ftc-settlement/003.mp3"
+    },
+    {
+      "en": "The settlement is the largest ever under the Children's Online Privacy Protection Act.",
+      "zh": "这是美国《儿童在线隐私保护法》下达成的最大金额和解。",
+      "words": {
+        "privacy": {
+          "zh": "隐私",
+          "pos": "n."
+        }
+      },
+      "explanation": "COPPA 要求网站在收集 13 岁以下儿童个人信息前取得家长同意。",
+      "audio": "audio/2026-12-17-03-google-ftc-settlement/004.mp3"
+    },
+    {
+      "en": "The prior record was a $400 million TikTok settlement in August.",
+      "zh": "此前的最高纪录是 TikTok 在 8 月达成的 4 亿美元和解。",
+      "words": {},
+      "explanation": "谷歌此前还曾就 YouTube 儿童数据问题支付 1.7 亿美元和解。",
+      "audio": "audio/2026-12-17-03-google-ftc-settlement/005.mp3"
+    },
+    {
+      "en": "The agency said Google offered its Gemini chatbot to users under 13.",
+      "zh": "该机构称，谷歌向 13 岁以下用户提供了其 Gemini 聊天机器人。",
+      "words": {
+        "agency": {
+          "zh": "机构",
+          "pos": "n."
+        },
+        "offered": {
+          "zh": "提供、推出",
+          "pos": "v."
+        }
+      },
+      "explanation": "Gemini 是谷歌的人工智能聊天机器人。",
+      "audio": "audio/2026-12-17-03-google-ftc-settlement/006.mp3"
+    },
+    {
+      "en": "It said the company did not get parents' permission first.",
+      "zh": "该机构表示，谷歌事先没有取得家长的许可。",
+      "words": {
+        "permission": {
+          "zh": "许可、同意",
+          "pos": "n."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-17-03-google-ftc-settlement/007.mp3"
+    },
+    {
+      "en": "Google made the change in a blog post on Wednesday.",
+      "zh": "谷歌周三在一篇博客文章中宣布了这一调整。",
+      "words": {},
+      "explanation": "谷歌教育业务负责人 Chris Phillips 在文中说，学校和孩子家长希望对孩子使用的 AI 产品有更多控制权。",
+      "shot": "shots/2026-12-17-03-google-ftc-settlement/001.jpg",
+      "audio": "audio/2026-12-17-03-google-ftc-settlement/008.mp3"
+    },
+    {
+      "en": "Schools can choose a Search version without AI Overviews, AI Mode, or Lens.",
+      "zh": "学校可以选择不含 AI 概览、AI 模式和 Lens 的搜索版本。",
+      "words": {
+        "version": {
+          "zh": "版本",
+          "pos": "n."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-17-03-google-ftc-settlement/009.mp3"
+    },
+    {
+      "en": "Students can still use Web, Images, Videos, News, and Books tabs.",
+      "zh": "学生仍然可以使用网页、图片、视频、新闻和图书等标签页。",
+      "words": {
+        "tabs": {
+          "zh": "标签页",
+          "pos": "n."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-17-03-google-ftc-settlement/010.mp3"
+    },
+    {
+      "en": "The settlement was expected to be filed in court on Wednesday.",
+      "zh": "该和解协议预计于周三提交法院。",
+      "words": {
+        "filed": {
+          "zh": "提交（法律文件）",
+          "pos": "v."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-17-03-google-ftc-settlement/011.mp3"
+    }
+  ]
+}

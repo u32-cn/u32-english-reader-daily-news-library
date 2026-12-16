@@ -405,7 +405,17 @@
       "title": "20261217 Databricks Valued at $236 Billion",
       "level": "B1",
       "file": "2026-12-17-02-databricks-funding.json"
+    },
+    {
+      "title": "20261217 Google to Pay $1 Billion to Settle FTC Case",
+      "level": "B1",
+      "file": "2026-12-17-03-google-ftc-settlement.json"
+    },
+    {
+      "title": "20261217 US Stocks Close Higher as Chips Rally",
+      "level": "B1",
+      "file": "2026-12-17-04-us-stocks-chip-rally.json"
     }
   ],
-  "articleCount": 81
+  "articleCount": 83
 }
