@@ -385,7 +385,17 @@
       "title": "20261216 Fed Official Signals More Rate Rises",
       "level": "B1",
       "file": "2026-12-16-06-williams-fed-tightening.json"
+    },
+    {
+      "title": "20261216 ByteDance Launches Seedance 2.6 Video Model",
+      "level": "B1",
+      "file": "2026-12-16-07-seedance-2-6.json"
+    },
+    {
+      "title": "20261216 China Stocks End Mixed, ChiNext Rises",
+      "level": "B1",
+      "file": "2026-12-16-08-china-stocks-mixed.json"
     }
   ],
-  "articleCount": 77
+  "articleCount": 79
 }

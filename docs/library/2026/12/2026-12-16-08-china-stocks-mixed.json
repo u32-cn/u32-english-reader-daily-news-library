@@ -1,0 +1,147 @@
+{
+  "title": "20261216 China Stocks End Mixed, ChiNext Rises",
+  "sentences": [
+    {
+      "en": "Chinese stocks ended mixed on Wednesday, December 16.",
+      "zh": "12 月 16 日星期三，中国股市各指数涨跌不一。",
+      "words": {
+        "mixed": {
+          "zh": "涨跌不一的",
+          "pos": "adj."
+        }
+      },
+      "explanation": "来源：中国经济网，2026-12-16\n当日 A 股三大指数收盘涨跌不一，行业板块同样有涨有跌。",
+      "audio": "audio/2026-12-16-08-china-stocks-mixed/001.mp3"
+    },
+    {
+      "en": "The Shanghai Composite Index fell 0.15% to 3622.14 points.",
+      "zh": "上证指数下跌 0.15%，报 3622.14 点。",
+      "words": {
+        "composite": {
+          "zh": "综合的",
+          "pos": "adj."
+        },
+        "fell": {
+          "zh": "下跌",
+          "pos": "v."
+        }
+      },
+      "explanation": "Shanghai Composite Index 即上证指数，反映上海证券交易所上市股票的整体表现。",
+      "audio": "audio/2026-12-16-08-china-stocks-mixed/002.mp3"
+    },
+    {
+      "en": "The Shenzhen Component Index rose 0.32% to 10806.19 points.",
+      "zh": "深证成指上涨 0.32%，报 10806.19 点。",
+      "words": {
+        "component": {
+          "zh": "成分，组成的",
+          "pos": "adj."
+        },
+        "rose": {
+          "zh": "上涨",
+          "pos": "v."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-16-08-china-stocks-mixed/003.mp3"
+    },
+    {
+      "en": "The ChiNext Index gained 1.29% to 2359.21 points.",
+      "zh": "创业板指上涨 1.29%，报 2359.21 点。",
+      "words": {
+        "gained": {
+          "zh": "上涨，增加",
+          "pos": "v."
+        }
+      },
+      "explanation": "ChiNext 即创业板，是深圳证券交易所为成长型创新创业企业设立的板块。",
+      "audio": "audio/2026-12-16-08-china-stocks-mixed/004.mp3"
+    },
+    {
+      "en": "The Shanghai Composite Index tracks stocks listed in Shanghai.",
+      "zh": "上证指数追踪在上海证券交易所上市的股票。",
+      "words": {
+        "tracks": {
+          "zh": "追踪，反映",
+          "pos": "v."
+        },
+        "listed": {
+          "zh": "上市的",
+          "pos": "adj."
+        }
+      },
+      "explanation": "listed 是过去分词作形容词，指公司股票已经挂牌上市。",
+      "audio": "audio/2026-12-16-08-china-stocks-mixed/005.mp3"
+    },
+    {
+      "en": "The ChiNext Index tracks growth companies listed in Shenzhen.",
+      "zh": "创业板指追踪在深圳上市的成长型企业。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2026-12-16-08-china-stocks-mixed/006.mp3"
+    },
+    {
+      "en": "Shanghai market turnover reached 662.028 billion yuan.",
+      "zh": "上海市场成交额为 6620.28 亿元。",
+      "words": {
+        "turnover": {
+          "zh": "成交额",
+          "pos": "n."
+        },
+        "billion": {
+          "zh": "十亿",
+          "pos": "num."
+        }
+      },
+      "explanation": "原文写 6620.28 亿元。汉语的「亿」等于 1 亿，即 0.1 billion，这里按原值换算单位。",
+      "audio": "audio/2026-12-16-08-china-stocks-mixed/007.mp3"
+    },
+    {
+      "en": "Shenzhen market turnover reached 739.711 billion yuan.",
+      "zh": "深圳市场成交额为 7397.11 亿元。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2026-12-16-08-china-stocks-mixed/008.mp3"
+    },
+    {
+      "en": "ChiNext turnover reached 343.385 billion yuan.",
+      "zh": "创业板成交额为 3433.85 亿元。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2026-12-16-08-china-stocks-mixed/009.mp3"
+    },
+    {
+      "en": "Turnover is the total value of shares traded that day.",
+      "zh": "成交额是当天股票交易的总金额。",
+      "words": {
+        "shares": {
+          "zh": "股票，股份",
+          "pos": "n."
+        }
+      },
+      "explanation": "shares traded 是「被交易的股票」，过去分词作后置定语。",
+      "audio": "audio/2026-12-16-08-china-stocks-mixed/010.mp3"
+    },
+    {
+      "en": "Energy metals, automation equipment, and components rose the most.",
+      "zh": "能源金属、自动化设备、元件等板块涨幅居前。",
+      "words": {},
+      "explanation": "原文写「能源金属、自动化设备、元件等板块涨幅居前」。",
+      "shot": "shots/2026-12-16-08-china-stocks-mixed/011.jpg",
+      "audio": "audio/2026-12-16-08-china-stocks-mixed/011.mp3"
+    },
+    {
+      "en": "Tourism and hotels, film cinemas, and retail fell the most.",
+      "zh": "旅游及酒店、影视院线、零售等板块跌幅居前。",
+      "words": {
+        "retail": {
+          "zh": "零售业",
+          "pos": "n."
+        }
+      },
+      "explanation": "原文写「旅游及酒店、影视院线、零售等板块跌幅居前」。",
+      "shot": "shots/2026-12-16-08-china-stocks-mixed/012.jpg",
+      "audio": "audio/2026-12-16-08-china-stocks-mixed/012.mp3"
+    }
+  ]
+}

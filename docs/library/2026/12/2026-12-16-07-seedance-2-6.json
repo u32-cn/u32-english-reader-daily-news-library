@@ -1,0 +1,155 @@
+{
+  "title": "20261216 ByteDance Launches Seedance 2.6 Video Model",
+  "pronunciation": {
+    "seedance": "see-dance",
+    "dai": "dye"
+  },
+  "sentences": [
+    {
+      "en": "ByteDance's Volcano Engine launched the Seedance 2.6 video model on December 16.",
+      "zh": "字节跳动的火山引擎于 12 月 16 日发布视频生成模型 Seedance 2.6。",
+      "words": {
+        "launched": {
+          "zh": "发布（新产品）",
+          "pos": "v."
+        }
+      },
+      "explanation": "来源：IT之家（今日头条），2026-12-16\n发布会在 2026 火山引擎原动力大会上举行。Volcano Engine 是字节跳动旗下的云与算力服务品牌火山引擎。",
+      "shot": "shots/2026-12-16-07-seedance-2-6/001.jpg",
+      "audio": "audio/2026-12-16-07-seedance-2-6/001.mp3"
+    },
+    {
+      "en": "The AI, or artificial intelligence, model brings upgrades in four areas.",
+      "zh": "这款人工智能模型在四个方面带来升级。",
+      "words": {
+        "upgrades": {
+          "zh": "升级（内容）",
+          "pos": "n."
+        }
+      },
+      "explanation": "AI 第一次出现时写作 AI, or artificial intelligence。areas 在这里指模型升级的四个方向。",
+      "shot": "shots/2026-12-16-07-seedance-2-6/001.jpg",
+      "audio": "audio/2026-12-16-07-seedance-2-6/002.mp3"
+    },
+    {
+      "en": "These areas are multimodal tasks, basic stability, professional video quality, and creative output.",
+      "zh": "这四个方面是多模态任务、基础稳定性、专业视频质量和创意发挥。",
+      "words": {
+        "multimodal": {
+          "zh": "多模态的（可处理多种输入形式）",
+          "pos": "adj."
+        }
+      },
+      "explanation": "multimodal 指模型可以同时处理文字、图片、视频等多种形式的输入。creative output 指模型自主发挥想象产出的内容。",
+      "audio": "audio/2026-12-16-07-seedance-2-6/003.mp3"
+    },
+    {
+      "en": "The update strengthens reference, editing, and extension tasks.",
+      "zh": "此次更新强化了参考、编辑和延长任务的能力。",
+      "words": {
+        "strengthens": {
+          "zh": "加强",
+          "pos": "v."
+        }
+      },
+      "explanation": "reference task 指用户给出文字、图片或视频作为参考素材；extension 指在已有视频后面继续生成内容。",
+      "audio": "audio/2026-12-16-07-seedance-2-6/004.mp3"
+    },
+    {
+      "en": "It also improves motion stability, instruction following, and content consistency.",
+      "zh": "它还改善了运动稳定性、指令遵循度和内容一致性。",
+      "words": {
+        "consistency": {
+          "zh": "一致性",
+          "pos": "n."
+        }
+      },
+      "explanation": "instruction following 指模型按用户给出的提示词执行；consistency 指人物、场景在不同镜头之间保持统一。",
+      "audio": "audio/2026-12-16-07-seedance-2-6/005.mp3"
+    },
+    {
+      "en": "Volcano Engine will offer a flagship version and a Flash version.",
+      "zh": "火山引擎将提供旗舰版和 Flash 版两个版本。",
+      "words": {
+        "flagship": {
+          "zh": "旗舰级的",
+          "pos": "adj."
+        }
+      },
+      "explanation": "火山引擎总裁谭待介绍了这两个版本。",
+      "audio": "audio/2026-12-16-07-seedance-2-6/006.mp3"
+    },
+    {
+      "en": "Volcano Engine president Tan Dai said the API will launch soon.",
+      "zh": "火山引擎总裁谭待表示，应用程序接口（API）将于近期上线。",
+      "words": {
+        "president": {
+          "zh": "总裁",
+          "pos": "n."
+        }
+      },
+      "explanation": "API 是 application programming interface 的缩写，指供其他软件调用该模型的接口。原文写「将于近期上线」。",
+      "audio": "audio/2026-12-16-07-seedance-2-6/007.mp3"
+    },
+    {
+      "en": "Seedance is already used in advertising, manufacturing, and film and television.",
+      "zh": "Seedance 已被应用于广告、制造和影视行业。",
+      "words": {
+        "advertising": {
+          "zh": "广告业",
+          "pos": "n."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-16-07-seedance-2-6/008.mp3"
+    },
+    {
+      "en": "It has more than 40 million users, IT Home reported.",
+      "zh": "据 IT之家报道，其用户已突破 4000 万。",
+      "words": {
+        "reported": {
+          "zh": "报道",
+          "pos": "v."
+        }
+      },
+      "explanation": "IT Home 即 IT之家，是本文的来源媒体。",
+      "audio": "audio/2026-12-16-07-seedance-2-6/009.mp3"
+    },
+    {
+      "en": "Volcano Engine also works with Adobe, Canva, and other partners.",
+      "zh": "火山引擎还与 Adobe、Canva 等合作伙伴开展合作。",
+      "words": {
+        "partners": {
+          "zh": "合作伙伴",
+          "pos": "n."
+        }
+      },
+      "explanation": "Canva 是在线设计平台，Adobe 是软件公司。",
+      "audio": "audio/2026-12-16-07-seedance-2-6/010.mp3"
+    },
+    {
+      "en": "It has also worked with filmmakers Luc Besson and Jet Li.",
+      "zh": "它还曾与导演吕克·贝松、李连杰等参与 IP 创作。",
+      "words": {
+        "filmmakers": {
+          "zh": "电影人，电影制作者",
+          "pos": "n."
+        }
+      },
+      "explanation": "吕克·贝松（Luc Besson）是法国导演，李连杰是演员。原文说双方「牵手」参与 IP 创作。",
+      "audio": "audio/2026-12-16-07-seedance-2-6/011.mp3"
+    },
+    {
+      "en": "Volcano Engine said Seedance 3.0 is coming soon.",
+      "zh": "火山引擎表示，Seedance 3.0 即将上线。",
+      "words": {
+        "coming": {
+          "zh": "到来（coming soon 即将到来）",
+          "pos": "v."
+        }
+      },
+      "explanation": "大会最后以「Coming soon」提示下一代版本。",
+      "audio": "audio/2026-12-16-07-seedance-2-6/012.mp3"
+    }
+  ]
+}
