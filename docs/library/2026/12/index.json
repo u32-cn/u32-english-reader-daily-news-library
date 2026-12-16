@@ -395,7 +395,17 @@
       "title": "20261216 China Stocks End Mixed, ChiNext Rises",
       "level": "B1",
       "file": "2026-12-16-08-china-stocks-mixed.json"
+    },
+    {
+      "title": "20261217 Micron, Apple Sign $8.5 Billion Deal",
+      "level": "B1",
+      "file": "2026-12-17-01-micron-apple-memory.json"
+    },
+    {
+      "title": "20261217 Databricks Valued at $236 Billion",
+      "level": "B1",
+      "file": "2026-12-17-02-databricks-funding.json"
     }
   ],
-  "articleCount": 79
+  "articleCount": 81
 }

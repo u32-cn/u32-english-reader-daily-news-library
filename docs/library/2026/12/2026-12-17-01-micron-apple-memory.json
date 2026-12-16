@@ -1,0 +1,150 @@
+{
+  "title": "20261217 Micron, Apple Sign $8.5 Billion Deal",
+  "pronunciation": {
+    "manassas": "muh-NAS-us",
+    "ternus": "TUR-nus"
+  },
+  "sentences": [
+    {
+      "en": "Micron and Apple announced agreements on December 16 to expand their partnership.",
+      "zh": "美光与苹果 12 月 16 日宣布达成多项协议，扩大双方的合作关系。",
+      "words": {
+        "announced": {
+          "zh": "宣布",
+          "pos": "v."
+        },
+        "agreements": {
+          "zh": "协议",
+          "pos": "n."
+        }
+      },
+      "explanation": "来源：美光与苹果（Apple Newsroom），2026-12-16\n美光是美国存储芯片制造商，苹果自研的 5G 蜂窝调制解调器需要配套的内存芯片。",
+      "audio": "audio/2026-12-17-01-micron-apple-memory/001.mp3"
+    },
+    {
+      "en": "The partnership includes about $8.5 billion in direct financial commitments.",
+      "zh": "这一合作包含约 85 亿美元的直接资金承诺。",
+      "words": {
+        "partnership": {
+          "zh": "合作关系",
+          "pos": "n."
+        },
+        "commitments": {
+          "zh": "承诺",
+          "pos": "n."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-17-01-micron-apple-memory/002.mp3"
+    },
+    {
+      "en": "The money will pay for memory products from Micron's Manassas, Virginia, factory.",
+      "zh": "这笔资金将用于采购美光位于弗吉尼亚州马纳萨斯工厂生产的存储产品。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2026-12-17-01-micron-apple-memory/003.mp3"
+    },
+    {
+      "en": "The two companies will develop memory for Apple's in-house 5G cellular modems.",
+      "zh": "两家公司将共同开发用于苹果自研 5G 蜂窝调制解调器的内存方案。",
+      "words": {
+        "develop": {
+          "zh": "研发、开发",
+          "pos": "v."
+        }
+      },
+      "explanation": "in-house 指由苹果自己研发，而不是向外部供应商采购。",
+      "audio": "audio/2026-12-17-01-micron-apple-memory/004.mp3"
+    },
+    {
+      "en": "This memory is built on Micron's 1-alpha process technology.",
+      "zh": "这种内存基于美光的 1-alpha 制程技术制造。",
+      "words": {
+        "process": {
+          "zh": "制程、工艺",
+          "pos": "n."
+        }
+      },
+      "explanation": "1-alpha 指美光 1α 制程，是芯片制造的一道工艺节点。",
+      "audio": "audio/2026-12-17-01-micron-apple-memory/005.mp3"
+    },
+    {
+      "en": "It marks the first production of LPDDR5X in the United States.",
+      "zh": "这标志着 LPDDR5X 首次在美国生产。",
+      "words": {
+        "production": {
+          "zh": "生产",
+          "pos": "n."
+        }
+      },
+      "explanation": "LPDDR5X 是一种低功耗内存标准，常用于手机等移动设备。",
+      "audio": "audio/2026-12-17-01-micron-apple-memory/006.mp3"
+    },
+    {
+      "en": "Micron will invest more than $1 billion to expand the Virginia factory's capacity.",
+      "zh": "美光将投资超过 10 亿美元，扩大这家弗吉尼亚工厂的产能。",
+      "words": {
+        "expand": {
+          "zh": "扩大",
+          "pos": "v."
+        },
+        "capacity": {
+          "zh": "产能",
+          "pos": "n."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-17-01-micron-apple-memory/007.mp3"
+    },
+    {
+      "en": "Its total investment in Virginia will reach more than $3.5 billion over several years.",
+      "zh": "未来数年内，美光在弗吉尼亚州的总投资将超过 35 亿美元。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2026-12-17-01-micron-apple-memory/008.mp3"
+    },
+    {
+      "en": "The expansion will support more than 3,100 manufacturing and community jobs.",
+      "zh": "这次扩产将支持超过 3100 个制造业和社区就业岗位。",
+      "words": {
+        "support": {
+          "zh": "支持、提供支撑",
+          "pos": "v."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-17-01-micron-apple-memory/009.mp3"
+    },
+    {
+      "en": "Production of the modem memory is expected to begin in 2028.",
+      "zh": "这种调制解调器内存预计于 2028 年开始生产。",
+      "words": {
+        "expected": {
+          "zh": "预计",
+          "pos": "v."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-17-01-micron-apple-memory/010.mp3"
+    },
+    {
+      "en": "Apple CEO John Ternus said the deal supports an end-to-end silicon supply chain.",
+      "zh": "苹果首席执行官约翰·特努斯表示，这项协议有助于打造端到端的硅供应链。",
+      "words": {
+        "supply": {
+          "zh": "供应",
+          "pos": "n."
+        }
+      },
+      "explanation": "end-to-end 指从原材料到成品全部在国内完成。",
+      "audio": "audio/2026-12-17-01-micron-apple-memory/011.mp3"
+    },
+    {
+      "en": "That work is part of Apple's $600 billion commitment to the United States.",
+      "zh": "这项工作属于苹果对美国 6000 亿美元承诺的一部分。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2026-12-17-01-micron-apple-memory/012.mp3"
+    }
+  ]
+}

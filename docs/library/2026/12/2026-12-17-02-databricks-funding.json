@@ -1,0 +1,154 @@
+{
+  "title": "20261217 Databricks Valued at $236 Billion",
+  "pronunciation": {
+    "databricks": "DAY-tuh-briks"
+  },
+  "sentences": [
+    {
+      "en": "Databricks said on December 16 that it raised $4 billion in new funding.",
+      "zh": "Databricks 12 月 16 日表示，公司完成了 40 亿美元的新融资。",
+      "words": {
+        "raised": {
+          "zh": "筹集",
+          "pos": "v."
+        },
+        "funding": {
+          "zh": "融资、资金",
+          "pos": "n."
+        }
+      },
+      "explanation": "来源：Databricks（Databricks Newsroom），2026-12-16\nDatabricks 是美国的数据与人工智能公司，总部位于旧金山。",
+      "shot": "shots/2026-12-17-02-databricks-funding/001.jpg",
+      "audio": "audio/2026-12-17-02-databricks-funding/001.mp3"
+    },
+    {
+      "en": "The funding valued the data and AI, or artificial intelligence, company at $236 billion.",
+      "zh": "这轮融资对这家数据与人工智能公司的估值为 2360 亿美元。",
+      "words": {
+        "valued": {
+          "zh": "对……估值为",
+          "pos": "v."
+        }
+      },
+      "explanation": "",
+      "shot": "shots/2026-12-17-02-databricks-funding/001.jpg",
+      "audio": "audio/2026-12-17-02-databricks-funding/002.mp3"
+    },
+    {
+      "en": "The company also said its revenue run-rate crossed $8 billion in the third quarter.",
+      "zh": "公司还表示，第三季度其年化营收突破了 80 亿美元。",
+      "words": {
+        "revenue": {
+          "zh": "营收、收入",
+          "pos": "n."
+        }
+      },
+      "explanation": "run-rate 指年化营收，即按近期收入水平折算成一整年的数值。",
+      "shot": "shots/2026-12-17-02-databricks-funding/001.jpg",
+      "audio": "audio/2026-12-17-02-databricks-funding/003.mp3"
+    },
+    {
+      "en": "Revenue grew more than 70% from a year earlier, Databricks said.",
+      "zh": "Databricks 表示，营收同比增长超过 70%。",
+      "words": {
+        "earlier": {
+          "zh": "更早的时候",
+          "pos": "adv."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-17-02-databricks-funding/004.mp3"
+    },
+    {
+      "en": "TPG led the funding round, the company said.",
+      "zh": "公司表示，本轮融资由 TPG 领投。",
+      "words": {
+        "led": {
+          "zh": "领投、领导",
+          "pos": "v."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-17-02-databricks-funding/005.mp3"
+    },
+    {
+      "en": "Clearlake, J.P. Morgan Asset Management and T. Rowe Price co-led the round.",
+      "zh": "Clearlake、摩根大通资产管理和 T. Rowe Price 联合领投本轮融资。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2026-12-17-02-databricks-funding/006.mp3"
+    },
+    {
+      "en": "Databricks will spend the new money on two areas, it said.",
+      "zh": "公司表示，新资金将投入到两个方向。",
+      "words": {
+        "spend": {
+          "zh": "花费、投入",
+          "pos": "v."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-17-02-databricks-funding/007.mp3"
+    },
+    {
+      "en": "One is Genie, an always-on AI agent for enterprise work.",
+      "zh": "其一是 Genie，一个面向企业工作的全天候 AI 智能体。",
+      "words": {
+        "agent": {
+          "zh": "智能体",
+          "pos": "n."
+        }
+      },
+      "explanation": "agent 指能够自主执行任务的 AI 程序；always-on 指随时在线。",
+      "audio": "audio/2026-12-17-02-databricks-funding/008.mp3"
+    },
+    {
+      "en": "The other is Unity Ontology, which connects company data to AI tools.",
+      "zh": "其二是 Unity Ontology，它把企业数据连接到各种 AI 工具。",
+      "words": {
+        "connects": {
+          "zh": "连接",
+          "pos": "v."
+        }
+      },
+      "explanation": "ontology 意为“本体”，这里指描述企业数据含义与关系的知识层。",
+      "audio": "audio/2026-12-17-02-databricks-funding/009.mp3"
+    },
+    {
+      "en": "Databricks is also releasing Unity Ontology as open source software.",
+      "zh": "Databricks 还将 Unity Ontology 作为开源软件发布。",
+      "words": {
+        "releasing": {
+          "zh": "发布、开放",
+          "pos": "v."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-17-02-databricks-funding/010.mp3"
+    },
+    {
+      "en": "A revenue run-rate extends recent revenue to a full year.",
+      "zh": "年化营收是把近期收入水平折算成一整年的数值。",
+      "words": {
+        "extends": {
+          "zh": "延伸、折算",
+          "pos": "v."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-17-02-databricks-funding/011.mp3"
+    },
+    {
+      "en": "Databricks is based in San Francisco.",
+      "zh": "Databricks 总部位于旧金山。",
+      "words": {
+        "based": {
+          "zh": "总部设在",
+          "pos": "adj."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-17-02-databricks-funding/012.mp3"
+    }
+  ]
+}
