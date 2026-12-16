@@ -1,0 +1,130 @@
+{
+  "title": "20261216 Fed Official Signals More Rate Rises",
+  "sentences": [
+    {
+      "en": "John Williams, president of the New York Fed, said policy may tighten further in 2027.",
+      "zh": "纽约联储主席约翰·威廉姆斯表示，2027 年货币政策可能需要进一步收紧。",
+      "words": {
+        "policy": {
+          "zh": "政策",
+          "pos": "n."
+        },
+        "tighten": {
+          "zh": "收紧",
+          "pos": "v."
+        }
+      },
+      "explanation": "来源：新华财经（新浪财经），2026-12-16\n威廉姆斯在纽约出席全球相互依存中心举办的央行官员研讨会时发表讲稿。",
+      "audio": "audio/2026-12-16-06-williams-fed-tightening/001.mp3"
+    },
+    {
+      "en": "The Fed is the central bank of the United States.",
+      "zh": "美联储是美国的中央银行。",
+      "words": {
+        "central": {
+          "zh": "中央的",
+          "pos": "adj."
+        }
+      },
+      "explanation": "Fed 即美联储（Federal Reserve），美国的中央银行。",
+      "audio": "audio/2026-12-16-06-williams-fed-tightening/002.mp3"
+    },
+    {
+      "en": "Williams spoke on December 15 in New York.",
+      "zh": "威廉姆斯 12 月 15 日在纽约发表了讲话。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2026-12-16-06-williams-fed-tightening/003.mp3"
+    },
+    {
+      "en": "He said the Fed must bring inflation down to 2%.",
+      "zh": "他说，美联储必须把通胀降到 2%。",
+      "words": {
+        "inflation": {
+          "zh": "通货膨胀",
+          "pos": "n."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-16-06-williams-fed-tightening/004.mp3"
+    },
+    {
+      "en": "He expects inflation to reach 2% only in 2029.",
+      "zh": "他预计通胀要到 2029 年才能达到 2% 的目标。",
+      "words": {
+        "expects": {
+          "zh": "预计",
+          "pos": "v."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-16-06-williams-fed-tightening/005.mp3"
+    },
+    {
+      "en": "He expects inflation at 2.5% in 2027 and 2.25% in 2028.",
+      "zh": "他预计 2027 年通胀率为 2.5%，2028 年进一步降至 2.25%。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2026-12-16-06-williams-fed-tightening/006.mp3"
+    },
+    {
+      "en": "Recent data show inflation is not moving in the desired direction.",
+      "zh": "近期数据显示，通胀的潜在趋势尚未朝着理想方向发展。",
+      "words": {
+        "desired": {
+          "zh": "理想的；期望的",
+          "pos": "adj."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-16-06-williams-fed-tightening/007.mp3"
+    },
+    {
+      "en": "He said the AI, or artificial intelligence, boom is now driving inflation.",
+      "zh": "他说，AI（人工智能）热潮带来的价格压力如今显然已成为持续推高通胀的因素。",
+      "words": {
+        "boom": {
+          "zh": "热潮",
+          "pos": "n."
+        },
+        "driving": {
+          "zh": "推动",
+          "pos": "v."
+        }
+      },
+      "explanation": "他还说，AI 供应链的供需关系可能还需要相当长的时间才能重新恢复平衡。",
+      "audio": "audio/2026-12-16-06-williams-fed-tightening/008.mp3"
+    },
+    {
+      "en": "AI spending is strong, while housing investment is weak.",
+      "zh": "AI 相关支出强劲，而住宅投资表现疲软。",
+      "words": {
+        "housing": {
+          "zh": "住宅",
+          "pos": "n."
+        }
+      },
+      "explanation": "原文将当前美国经济描述为「双轨运行」格局。",
+      "audio": "audio/2026-12-16-06-williams-fed-tightening/009.mp3"
+    },
+    {
+      "en": "Williams did not say how many rate increases he expects.",
+      "zh": "威廉姆斯没有透露他认为需要加息多少次。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2026-12-16-06-williams-fed-tightening/010.mp3"
+    },
+    {
+      "en": "He said future decisions will depend on incoming data.",
+      "zh": "他说今后的加息节奏将取决于陆续公布的数据。",
+      "words": {
+        "incoming": {
+          "zh": "陆续传来的",
+          "pos": "adj."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-16-06-williams-fed-tightening/011.mp3"
+    }
+  ]
+}

@@ -375,7 +375,17 @@
       "title": "20261216 US Stocks Fall, Nvidia Hits Low",
       "level": "B1",
       "file": "2026-12-16-04-us-stocks-fall.json"
+    },
+    {
+      "title": "20261216 OpenAI Chip Shows 17x Nvidia Efficiency",
+      "level": "B1",
+      "file": "2026-12-16-05-openai-jalapeno-chip.json"
+    },
+    {
+      "title": "20261216 Fed Official Signals More Rate Rises",
+      "level": "B1",
+      "file": "2026-12-16-06-williams-fed-tightening.json"
     }
   ],
-  "articleCount": 75
+  "articleCount": 77
 }

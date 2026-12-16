@@ -1,0 +1,151 @@
+{
+  "title": "20261216 OpenAI Chip Shows 17x Nvidia Efficiency",
+  "pronunciation": {
+    "jalapeño": "hah-lah-peh-nyoh"
+  },
+  "sentences": [
+    {
+      "en": "SemiAnalysis has published results for OpenAI's first in-house chip, Jalapeño.",
+      "zh": "半导体研究机构 SemiAnalysis 公布了 OpenAI 首款自研芯片 Jalapeño 的测试成绩。",
+      "words": {
+        "published": {
+          "zh": "公布",
+          "pos": "v."
+        },
+        "in-house": {
+          "zh": "自研的；内部的",
+          "pos": "adj."
+        }
+      },
+      "explanation": "来源：凤凰网科技（凤凰网），2026-12-16\nSemiAnalysis 于当地时间 12 月 15 日在 X 平台披露，OpenAI 首次提交了该芯片在 AgentX 基准测试中的成绩。",
+      "audio": "audio/2026-12-16-05-openai-jalapeno-chip/001.mp3"
+    },
+    {
+      "en": "The chip is an AI, or artificial intelligence, inference processor.",
+      "zh": "这颗芯片是一款 AI（人工智能）推理处理器。",
+      "words": {
+        "inference": {
+          "zh": "推理",
+          "pos": "n."
+        },
+        "processor": {
+          "zh": "处理器",
+          "pos": "n."
+        }
+      },
+      "explanation": "inference processor：推理处理器，专门用来运行已经训练好的模型。",
+      "audio": "audio/2026-12-16-05-openai-jalapeno-chip/002.mp3"
+    },
+    {
+      "en": "Its throughput per watt was 17.1 times that of Nvidia's Vera Rubin NVL72.",
+      "zh": "它的每瓦吞吐量是英伟达 Vera Rubin NVL72 的 17.1 倍。",
+      "words": {
+        "throughput": {
+          "zh": "吞吐量",
+          "pos": "n."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-16-05-openai-jalapeno-chip/003.mp3"
+    },
+    {
+      "en": "The test used Meta's open model Muse Spark Open, which has 816 billion parameters.",
+      "zh": "测试使用的是 Meta 的开源模型 Muse Spark Open，拥有 8160 亿个参数。",
+      "words": {
+        "parameters": {
+          "zh": "参数",
+          "pos": "n."
+        }
+      },
+      "explanation": "原文为「8160 亿参数」，英文写作 816 billion parameters。",
+      "audio": "audio/2026-12-16-05-openai-jalapeno-chip/004.mp3"
+    },
+    {
+      "en": "Its P90 delay, covering 90% of requests, was 4.36 seconds.",
+      "zh": "它的 P90 端到端延迟为 4.36 秒，即 90% 的请求能在这个时间内完成。",
+      "words": {
+        "delay": {
+          "zh": "延迟",
+          "pos": "n."
+        }
+      },
+      "explanation": "P90 延迟：90% 的请求都能在该时间内完成的延迟水平。",
+      "audio": "audio/2026-12-16-05-openai-jalapeno-chip/005.mp3"
+    },
+    {
+      "en": "Vera Rubin NVL72's delay was 4.39 seconds.",
+      "zh": "Vera Rubin NVL72 的延迟为 4.39 秒。",
+      "words": {},
+      "explanation": "Vera Rubin NVL72 是英伟达的一套机架级系统，集成 72 颗 Rubin GPU 和 36 颗 Vera CPU。",
+      "audio": "audio/2026-12-16-05-openai-jalapeno-chip/006.mp3"
+    },
+    {
+      "en": "At this delay, Jalapeño handled 22.1 million tokens per second per megawatt.",
+      "zh": "在这一延迟水平下，Jalapeño 每兆瓦供电每秒可处理 2210 万个词元。",
+      "words": {},
+      "explanation": "原文写作 2,210 万 tok/s；词元（token）是模型处理文本的基本单位。",
+      "shot": "shots/2026-12-16-05-openai-jalapeno-chip/007.jpg",
+      "audio": "audio/2026-12-16-05-openai-jalapeno-chip/007.mp3"
+    },
+    {
+      "en": "Vera Rubin NVL72 handled 1.29 million tokens per second per megawatt.",
+      "zh": "Vera Rubin NVL72 每兆瓦每秒处理 129 万个词元。",
+      "words": {},
+      "explanation": "",
+      "shot": "shots/2026-12-16-05-openai-jalapeno-chip/007.jpg",
+      "audio": "audio/2026-12-16-05-openai-jalapeno-chip/008.mp3"
+    },
+    {
+      "en": "AgentX is a benchmark based on 393 real Claude Code sessions.",
+      "zh": "AgentX 是一个基准测试，基于 393 段真实的 Claude Code 会话记录。",
+      "words": {
+        "benchmark": {
+          "zh": "基准测试",
+          "pos": "n."
+        },
+        "sessions": {
+          "zh": "会话",
+          "pos": "n."
+        }
+      },
+      "explanation": "benchmark：基准测试，用统一的任务比较不同系统的表现。",
+      "audio": "audio/2026-12-16-05-openai-jalapeno-chip/009.mp3"
+    },
+    {
+      "en": "It simulates how AI agents work through many rounds of tasks.",
+      "zh": "它模拟 AI 智能体在多轮任务中连续工作的过程。",
+      "words": {
+        "simulates": {
+          "zh": "模拟",
+          "pos": "v."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-16-05-openai-jalapeno-chip/010.mp3"
+    },
+    {
+      "en": "The 17.1 times gap reflects system throughput, not single-chip speed.",
+      "zh": "17.1 倍的差距反映的是系统整体吞吐量，而不是单颗芯片的速度。",
+      "words": {
+        "reflects": {
+          "zh": "反映",
+          "pos": "v."
+        }
+      },
+      "explanation": "原文强调，这并不意味着单颗芯片的推理速度相差 17 倍。",
+      "audio": "audio/2026-12-16-05-openai-jalapeno-chip/011.mp3"
+    },
+    {
+      "en": "In August, OpenAI reported 1.5 to 1.9 times efficiency on three models.",
+      "zh": "今年 8 月，OpenAI 曾公布该芯片在三款模型上的每瓦性能为对照系统的 1.5 至 1.9 倍。",
+      "words": {
+        "efficiency": {
+          "zh": "效率；能效",
+          "pos": "n."
+        }
+      },
+      "explanation": "当时的测试采用芯片额定功耗，测试模型和功耗统计口径与此次不同。",
+      "audio": "audio/2026-12-16-05-openai-jalapeno-chip/012.mp3"
+    }
+  ]
+}
