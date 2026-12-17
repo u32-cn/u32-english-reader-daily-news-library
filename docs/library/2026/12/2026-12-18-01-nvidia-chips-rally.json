@@ -1,0 +1,128 @@
+{
+  "title": "20261218 Nvidia Jumps 9% as Chips Rally",
+  "pronunciation": {
+    "nasdaq": "NAZ-dak"
+  },
+  "sentences": [
+    {
+      "en": "US stocks opened higher on December 17, led by chip shares.",
+      "zh": "12月17日，在芯片股的带动下，美国股市高开。",
+      "words": {
+        "opened": {
+          "zh": "开盘",
+          "pos": "v."
+        },
+        "led": {
+          "zh": "由……领涨",
+          "pos": "v."
+        }
+      },
+      "explanation": "来源：中国证券报（新浪财经），2026-12-17\n报道当地时间12月17日美股开盘及盘中表现，行情数据来自万得。",
+      "audio": "audio/2026-12-18-01-nvidia-chips-rally/001.mp3"
+    },
+    {
+      "en": "The Dow Jones Industrial Average rose 1.05%, and the S&P 500 gained 2.02%.",
+      "zh": "道琼斯工业平均指数上涨 1.05%，标普500指数上涨 2.02%。",
+      "words": {
+        "gained": {
+          "zh": "上涨",
+          "pos": "v."
+        }
+      },
+      "explanation": "截至发稿时的盘中数据。",
+      "audio": "audio/2026-12-18-01-nvidia-chips-rally/002.mp3"
+    },
+    {
+      "en": "The Nasdaq Composite Index rose 2.81% during the session.",
+      "zh": "纳斯达克综合指数盘中上涨 2.81%。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2026-12-18-01-nvidia-chips-rally/003.mp3"
+    },
+    {
+      "en": "A Wind index of major US technology stocks rose more than 3%.",
+      "zh": "万得美国科技七巨头指数上涨超过 3%。",
+      "words": {
+        "index": {
+          "zh": "指数",
+          "pos": "n."
+        },
+        "technology": {
+          "zh": "科技",
+          "pos": "n."
+        }
+      },
+      "explanation": "该指数由万得编制，成分股包括英伟达、Meta 等七家大型科技公司。",
+      "audio": "audio/2026-12-18-01-nvidia-chips-rally/004.mp3"
+    },
+    {
+      "en": "Nvidia jumped more than 9%, and Meta gained more than 4%.",
+      "zh": "英伟达上涨超过 9%，Meta 上涨超过 4%。",
+      "words": {
+        "jumped": {
+          "zh": "大涨",
+          "pos": "v."
+        }
+      },
+      "explanation": "Nvidia 是人工智能芯片制造商，Meta 是社交媒体公司。",
+      "shot": "shots/2026-12-18-01-nvidia-chips-rally/004.jpg",
+      "audio": "audio/2026-12-18-01-nvidia-chips-rally/005.mp3"
+    },
+    {
+      "en": "The Philadelphia Semiconductor Index rose more than 5%.",
+      "zh": "费城半导体指数上涨超过 5%。",
+      "words": {
+        "semiconductor": {
+          "zh": "半导体",
+          "pos": "n."
+        }
+      },
+      "explanation": "费城半导体指数追踪主要半导体公司的股价表现。",
+      "audio": "audio/2026-12-18-01-nvidia-chips-rally/006.mp3"
+    },
+    {
+      "en": "ARM climbed more than 11%, and Micron Technology rose more than 9%.",
+      "zh": "ARM 涨超 11%，美光科技涨超 9%。",
+      "words": {
+        "climbed": {
+          "zh": "攀升",
+          "pos": "v."
+        }
+      },
+      "explanation": "ARM 是芯片设计公司，美光科技是存储芯片制造商。",
+      "audio": "audio/2026-12-18-01-nvidia-chips-rally/007.mp3"
+    },
+    {
+      "en": "Micron was due to report its fiscal 2027 first-quarter results after the close.",
+      "zh": "美光科技将在当天盘后公布 2027 财年第一财季业绩。",
+      "words": {
+        "fiscal": {
+          "zh": "财政的、财年的",
+          "pos": "adj."
+        },
+        "results": {
+          "zh": "业绩",
+          "pos": "n."
+        }
+      },
+      "explanation": "美股收盘后发布财报。",
+      "audio": "audio/2026-12-18-01-nvidia-chips-rally/008.mp3"
+    },
+    {
+      "en": "Moderna rose nearly 17% after early trial data for its cancer vaccine looked positive.",
+      "zh": "莫德纳上涨近 17%，因其癌症疫苗的早期试验数据显现积极前景。",
+      "words": {
+        "vaccine": {
+          "zh": "疫苗",
+          "pos": "n."
+        },
+        "positive": {
+          "zh": "积极的",
+          "pos": "adj."
+        }
+      },
+      "explanation": "该公司盘前一度上涨 40%，盘中涨幅收窄至近 17%。",
+      "audio": "audio/2026-12-18-01-nvidia-chips-rally/009.mp3"
+    }
+  ]
+}

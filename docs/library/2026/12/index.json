@@ -435,7 +435,17 @@
       "title": "20261217 China Stocks Close Mixed; ChiNext Gains",
       "level": "B1",
       "file": "2026-12-17-08-china-stocks-mixed.json"
+    },
+    {
+      "title": "20261218 Nvidia Jumps 9% as Chips Rally",
+      "level": "B1",
+      "file": "2026-12-18-01-nvidia-chips-rally.json"
+    },
+    {
+      "title": "20261218 Shanmei Unit Fined for Illegal Mining",
+      "level": "B1",
+      "file": "2026-12-18-02-shanmei-unit-fined.json"
     }
   ],
-  "articleCount": 87
+  "articleCount": 89
 }

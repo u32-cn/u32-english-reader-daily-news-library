@@ -1,0 +1,146 @@
+{
+  "title": "20261218 Shanmei Unit Fined for Illegal Mining",
+  "pronunciation": {
+    "daping": "DAH-ping",
+    "xiangyuan": "shyahng-ywen",
+    "shanmei": "SHAHN-may"
+  },
+  "sentences": [
+    {
+      "en": "A Shanmei International coal subsidiary was fined 267.7852 million yuan for illegal mining.",
+      "zh": "山煤国际一家煤炭子公司因违法采矿被罚没 2.677852 亿元。",
+      "words": {
+        "subsidiary": {
+          "zh": "子公司",
+          "pos": "n."
+        },
+        "fined": {
+          "zh": "被罚款",
+          "pos": "v."
+        }
+      },
+      "explanation": "来源：凤凰网财经（凤凰网），2026-12-17\n山煤国际 12 月 17 日公告披露，控股子公司山西大平煤业有限公司收到行政处罚决定书。",
+      "shot": "shots/2026-12-18-02-shanmei-unit-fined/001.jpg",
+      "audio": "audio/2026-12-18-02-shanmei-unit-fined/001.mp3"
+    },
+    {
+      "en": "Shanxi Daping Coal Industry received the penalty from the Xiangyuan County natural resources bureau.",
+      "zh": "山西大平煤业有限公司收到了襄垣县自然资源局的处罚。",
+      "words": {
+        "penalty": {
+          "zh": "处罚",
+          "pos": "n."
+        }
+      },
+      "explanation": "",
+      "shot": "shots/2026-12-18-02-shanmei-unit-fined/001.jpg",
+      "audio": "audio/2026-12-18-02-shanmei-unit-fined/002.mp3"
+    },
+    {
+      "en": "The company mined beyond the area listed in its mining permit without approval.",
+      "zh": "该公司未经批准，擅自超出采矿权登记范围进行采矿。",
+      "words": {
+        "permit": {
+          "zh": "许可证",
+          "pos": "n."
+        },
+        "approval": {
+          "zh": "批准",
+          "pos": "n."
+        }
+      },
+      "explanation": "采矿权登记范围即许可证上登记的采矿区域。",
+      "audio": "audio/2026-12-18-02-shanmei-unit-fined/003.mp3"
+    },
+    {
+      "en": "The bureau ordered Daping Coal to return to its registered mining area.",
+      "zh": "该局责令大平煤业退回本矿区范围内开采。",
+      "words": {
+        "ordered": {
+          "zh": "责令",
+          "pos": "v."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-18-02-shanmei-unit-fined/004.mp3"
+    },
+    {
+      "en": "Authorities also confiscated 205.9886 million yuan and imposed a 61.7966 million yuan fine.",
+      "zh": "有关部门还没收违法所得 2.059886 亿元，并处罚款 6179.66 万元。",
+      "words": {
+        "confiscated": {
+          "zh": "没收",
+          "pos": "v."
+        },
+        "imposed": {
+          "zh": "处以",
+          "pos": "v."
+        }
+      },
+      "explanation": "两项合计罚没款 26778.52 万元。",
+      "audio": "audio/2026-12-18-02-shanmei-unit-fined/005.mp3"
+    },
+    {
+      "en": "Shanmei International holds a 35% stake in the subsidiary.",
+      "zh": "山煤国际持有该子公司 35% 的股权。",
+      "words": {
+        "stake": {
+          "zh": "股份、股权",
+          "pos": "n."
+        }
+      },
+      "explanation": "山煤国际是一家在上海证券交易所上市的煤炭企业。",
+      "audio": "audio/2026-12-18-02-shanmei-unit-fined/006.mp3"
+    },
+    {
+      "en": "The penalty equals 3.53% of Shanmei's cash funds at the end of September 2026.",
+      "zh": "这笔罚没款占山煤国际 2026 年 9 月末货币资金的 3.53%。",
+      "words": {
+        "equals": {
+          "zh": "等于",
+          "pos": "v."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-18-02-shanmei-unit-fined/007.mp3"
+    },
+    {
+      "en": "Shanmei said paying it would not affect Daping Coal or its own cash flow.",
+      "zh": "山煤国际表示，缴纳该款项不会影响大平煤业及公司的资金周转。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2026-12-18-02-shanmei-unit-fined/008.mp3"
+    },
+    {
+      "en": "The fine is expected to cut 2026 attributable net profit by 93.7248 million yuan.",
+      "zh": "该处罚预计减少公司 2026 年度归属于上市公司股东的净利润 9372.48 万元。",
+      "words": {
+        "attributable": {
+          "zh": "归属于……的",
+          "pos": "adj."
+        }
+      },
+      "explanation": "最终金额以年度审计报告为准。",
+      "audio": "audio/2026-12-18-02-shanmei-unit-fined/009.mp3"
+    },
+    {
+      "en": "Daping Coal's 2025 net profit was 64.2151 million yuan, the announcement said.",
+      "zh": "公告显示，大平煤业 2025 年度净利润为 6421.51 万元。",
+      "words": {
+        "announcement": {
+          "zh": "公告",
+          "pos": "n."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-18-02-shanmei-unit-fined/010.mp3"
+    },
+    {
+      "en": "Shanmei said the penalty would not have a major impact on operations.",
+      "zh": "山煤国际称，本次处罚不会对生产经营造成重大影响。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2026-12-18-02-shanmei-unit-fined/011.mp3"
+    }
+  ]
+}
