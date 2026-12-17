@@ -415,7 +415,17 @@
       "title": "20261217 US Stocks Close Higher as Chips Rally",
       "level": "B1",
       "file": "2026-12-17-04-us-stocks-chip-rally.json"
+    },
+    {
+      "title": "20261217 EU Summit Postpones Ukraine Loan Decision",
+      "level": "B1",
+      "file": "2026-12-17-05-eu-summit-ukraine.json"
+    },
+    {
+      "title": "20261217 Musk Denies SpaceX's Broadcom Chip Report",
+      "level": "B1",
+      "file": "2026-12-17-06-musk-denies-chip-report.json"
     }
   ],
-  "articleCount": 83
+  "articleCount": 85
 }

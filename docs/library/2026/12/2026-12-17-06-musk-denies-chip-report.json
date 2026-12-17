@@ -1,0 +1,137 @@
+{
+  "title": "20261217 Musk Denies SpaceX's Broadcom Chip Report",
+  "pronunciation": {
+    "broadcom": "BRAWD-kum"
+  },
+  "sentences": [
+    {
+      "en": "Elon Musk denied a report that SpaceX is developing a custom chip with Broadcom.",
+      "zh": "埃隆·马斯克否认了有关 SpaceX 正与博通合作开发定制芯片的报道。",
+      "words": {
+        "denied": {
+          "zh": "否认",
+          "pos": "v."
+        },
+        "custom": {
+          "zh": "定制的",
+          "pos": "adj."
+        }
+      },
+      "explanation": "来源：SpaceX（澎湃新闻），2026-12-17\n当地时间12月16日，有外媒报道 SpaceX 与博通合作开发定制芯片，马斯克随后回应称“不是真的”。",
+      "shot": "shots/2026-12-17-06-musk-denies-chip-report/001.jpg",
+      "audio": "audio/2026-12-17-06-musk-denies-chip-report/001.mp3"
+    },
+    {
+      "en": "The report appeared in foreign media on December 16.",
+      "zh": "这一报道于12月16日出现在外媒上。",
+      "words": {
+        "report": {
+          "zh": "报道",
+          "pos": "n."
+        }
+      },
+      "shot": "shots/2026-12-17-06-musk-denies-chip-report/001.jpg",
+      "audio": "audio/2026-12-17-06-musk-denies-chip-report/002.mp3"
+    },
+    {
+      "en": "It said SpaceX wanted to make an AI, or artificial intelligence, chip.",
+      "zh": "报道称，SpaceX 希望制造一款人工智能芯片。",
+      "words": {},
+      "audio": "audio/2026-12-17-06-musk-denies-chip-report/003.mp3"
+    },
+    {
+      "en": "The chip was meant to reduce SpaceX's reliance on Nvidia chips.",
+      "zh": "这款芯片意在降低 SpaceX 对英伟达芯片的依赖。",
+      "words": {
+        "reliance": {
+          "zh": "依赖",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-17-06-musk-denies-chip-report/004.mp3"
+    },
+    {
+      "en": "Sources said SpaceX hoped to start production as early as mid-2028.",
+      "zh": "知情人士称，SpaceX 希望最早于2028年年中开始生产。",
+      "words": {
+        "production": {
+          "zh": "生产",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-17-06-musk-denies-chip-report/005.mp3"
+    },
+    {
+      "en": "But SpaceX and Broadcom may not finish a design for chip factories until 2029.",
+      "zh": "但 SpaceX 与博通可能要等到2029年才能完成可供晶圆厂生产的芯片设计。",
+      "words": {
+        "design": {
+          "zh": "设计",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-17-06-musk-denies-chip-report/006.mp3"
+    },
+    {
+      "en": "The project is still in an early stage, and plans may change.",
+      "zh": "该项目仍处于早期阶段，相关计划可能发生变化。",
+      "words": {
+        "stage": {
+          "zh": "阶段",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-17-06-musk-denies-chip-report/007.mp3"
+    },
+    {
+      "en": "Musk replied \"Not true\" on his social media platform.",
+      "zh": "马斯克在其社交媒体平台上回应称“不是真的”。",
+      "words": {
+        "replied": {
+          "zh": "回应；回答",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-17-06-musk-denies-chip-report/008.mp3"
+    },
+    {
+      "en": "SpaceX is still expanding its investment in Nvidia's high-end chips.",
+      "zh": "SpaceX 仍在扩大对英伟达高端芯片的投入。",
+      "words": {},
+      "audio": "audio/2026-12-17-06-musk-denies-chip-report/009.mp3"
+    },
+    {
+      "en": "A December 4 filing showed a lease deal signed on December 1.",
+      "zh": "12月4日提交的一份文件显示，公司于12月1日签署了一份租赁协议。",
+      "words": {
+        "lease": {
+          "zh": "租赁",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-17-06-musk-denies-chip-report/010.mp3"
+    },
+    {
+      "en": "The deal with an Apollo Global Management affiliate covers Nvidia equipment.",
+      "zh": "与阿波罗全球管理公司旗下关联实体签订的协议涵盖英伟达设备。",
+      "words": {
+        "equipment": {
+          "zh": "设备",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-17-06-musk-denies-chip-report/011.mp3"
+    },
+    {
+      "en": "The equipment's total purchase price could reach about $51.3 billion.",
+      "zh": "设备采购总价最高约513亿美元。",
+      "words": {
+        "purchase": {
+          "zh": "采购",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-17-06-musk-denies-chip-report/012.mp3"
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "title": "20261217 EU Summit Postpones Ukraine Loan Decision",
+  "sentences": [
+    {
+      "en": "European Union leaders ended their last summit of 2026 on December 16.",
+      "zh": "欧盟领导人于12月16日结束了2026年最后一次峰会。",
+      "words": {
+        "summit": {
+          "zh": "峰会",
+          "pos": "n."
+        }
+      },
+      "explanation": "来源：欧盟（央视新闻），2026-12-17\n欧盟今年最后一次峰会16日在布鲁塞尔举行，会期缩短为一天。",
+      "shot": "shots/2026-12-17-05-eu-summit-ukraine/001.jpg",
+      "audio": "audio/2026-12-17-05-eu-summit-ukraine/001.mp3"
+    },
+    {
+      "en": "The meeting in Brussels was shortened to one day.",
+      "zh": "这场在布鲁塞尔举行的会议被缩短为一天。",
+      "words": {
+        "shortened": {
+          "zh": "被缩短",
+          "pos": "v."
+        }
+      },
+      "explanation": "峰会原定两天，因西班牙表示无法就预算协议作出承诺而缩短。",
+      "shot": "shots/2026-12-17-05-eu-summit-ukraine/001.jpg",
+      "audio": "audio/2026-12-17-05-eu-summit-ukraine/002.mp3"
+    },
+    {
+      "en": "Spain's acting prime minister said he could not commit to a budget agreement.",
+      "zh": "西班牙代理首相表示，他还不能对预算协议作出承诺。",
+      "words": {
+        "commit": {
+          "zh": "承诺；保证",
+          "pos": "v."
+        }
+      },
+      "explanation": "西班牙的政治局势使其无法就欧盟长期预算作出承诺。",
+      "audio": "audio/2026-12-17-05-eu-summit-ukraine/003.mp3"
+    },
+    {
+      "en": "Leaders focused on support for Ukraine and Europe's economic competitiveness.",
+      "zh": "领导人重点讨论了对乌克兰的支持以及欧洲的经济竞争力。",
+      "words": {
+        "competitiveness": {
+          "zh": "竞争力",
+          "pos": "n."
+        }
+      },
+      "explanation": "峰会主要议题是对乌克兰的支持和提升欧洲经济竞争力。",
+      "audio": "audio/2026-12-17-05-eu-summit-ukraine/004.mp3"
+    },
+    {
+      "en": "European Commission President Ursula von der Leyen proposed an extra loan for Ukraine.",
+      "zh": "欧盟委员会主席冯德莱恩提议向乌克兰提供一笔额外贷款。",
+      "words": {
+        "proposed": {
+          "zh": "提议",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-17-05-eu-summit-ukraine/005.mp3"
+    },
+    {
+      "en": "The loan is worth 45 billion euros and would come in 2027.",
+      "zh": "这笔贷款总额450亿欧元，将于2027年提供。",
+      "words": {
+        "loan": {
+          "zh": "贷款",
+          "pos": "n."
+        },
+        "euros": {
+          "zh": "欧元",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-17-05-eu-summit-ukraine/006.mp3"
+    },
+    {
+      "en": "It would come on top of a 90 billion-euro loan.",
+      "zh": "它将在已经安排的900亿欧元贷款之外另行提供。",
+      "words": {},
+      "audio": "audio/2026-12-17-05-eu-summit-ukraine/007.mp3"
+    },
+    {
+      "en": "EU leaders will discuss the proposal at their next summit in January.",
+      "zh": "欧盟领导人将在明年1月的下次峰会上讨论这一提议。",
+      "words": {},
+      "audio": "audio/2026-12-17-05-eu-summit-ukraine/008.mp3"
+    },
+    {
+      "en": "Both leaders welcomed the latest prisoner exchange between Russia and Ukraine.",
+      "zh": "两位领导人都对俄乌最新一次交换被俘人员表示欢迎。",
+      "words": {
+        "prisoner": {
+          "zh": "被俘人员；囚犯",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-17-05-eu-summit-ukraine/009.mp3"
+    },
+    {
+      "en": "They also welcomed a ceasefire over Christmas and New Year.",
+      "zh": "他们还对圣诞节和新年期间的停火表示欢迎。",
+      "words": {
+        "welcomed": {
+          "zh": "对……表示欢迎",
+          "pos": "v."
+        },
+        "ceasefire": {
+          "zh": "停火",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-17-05-eu-summit-ukraine/010.mp3"
+    }
+  ]
+}
