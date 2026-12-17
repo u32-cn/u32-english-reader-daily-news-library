@@ -445,7 +445,17 @@
       "title": "20261218 Shanmei Unit Fined for Illegal Mining",
       "level": "B1",
       "file": "2026-12-18-02-shanmei-unit-fined.json"
+    },
+    {
+      "title": "20261218 Micron Earnings Beat Estimates",
+      "level": "B1",
+      "file": "2026-12-18-03-micron-earnings.json"
+    },
+    {
+      "title": "20261218 Science Names AI Breakthrough of Year",
+      "level": "B1",
+      "file": "2026-12-18-04-science-ai-breakthrough.json"
     }
   ],
-  "articleCount": 89
+  "articleCount": 91
 }

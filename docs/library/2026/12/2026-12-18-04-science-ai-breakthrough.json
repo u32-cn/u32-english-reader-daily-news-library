@@ -1,0 +1,129 @@
+{
+  "title": "20261218 Science Names AI Breakthrough of Year",
+  "pronunciation": {
+    "riemann": "REE-mahn",
+    "alpoge": "AHL-puh-guh",
+    "anthropic": "an-THROP-ik"
+  },
+  "sentences": [
+    {
+      "en": "Science magazine named AI, or artificial intelligence, its 2026 Breakthrough of the Year.",
+      "zh": "《科学》杂志将人工智能（AI）评为 2026 年度头号科学突破。",
+      "words": {
+        "named": {
+          "zh": "命名，评选为",
+          "pos": "v."
+        }
+      },
+      "explanation": "来源：新华社（中国日报），2026-12-18\n《科学》杂志于当地时间 12 月 17 日公布 2026 年度十大科学突破评选结果。Breakthrough of the Year 意为“年度科学突破”，是该杂志每年评选的最高科学进展。",
+      "audio": "audio/2026-12-18-04-science-ai-breakthrough/001.mp3"
+    },
+    {
+      "en": "The honor is for AI's transformational impact on mathematics.",
+      "zh": "这一荣誉表彰 AI 对数学研究带来的变革性影响。",
+      "words": {
+        "impact": {
+          "zh": "影响",
+          "pos": "n."
+        }
+      },
+      "explanation": "transformational 意为“变革性的”，指带来了根本性变化。",
+      "audio": "audio/2026-12-18-04-science-ai-breakthrough/002.mp3"
+    },
+    {
+      "en": "It said AI has arrived at the frontier of mathematical research.",
+      "zh": "该杂志称，AI 已经进入数学研究的前沿。",
+      "words": {
+        "frontier": {
+          "zh": "前沿",
+          "pos": "n."
+        }
+      },
+      "explanation": "frontier 原指“边界”，在这里指某一领域最前沿的研究位置。",
+      "audio": "audio/2026-12-18-04-science-ai-breakthrough/003.mp3"
+    },
+    {
+      "en": "September marked the start of a burst of landmark proofs, the magazine said.",
+      "zh": "该杂志称，从 9 月开始，标志性的数学证明成果接连涌现。",
+      "words": {
+        "landmark": {
+          "zh": "里程碑式的，标志性的",
+          "pos": "adj."
+        }
+      },
+      "explanation": "landmark proof 指具有里程碑意义的证明。proof 是数学里的“证明”。",
+      "audio": "audio/2026-12-18-04-science-ai-breakthrough/004.mp3"
+    },
+    {
+      "en": "On November 20, AI solved the Riemann hypothesis, widely considered math's greatest mystery.",
+      "zh": "11 月 20 日，AI 解决了黎曼猜想，这一猜想被广泛视为数学界最大的谜题。",
+      "words": {
+        "hypothesis": {
+          "zh": "猜想，假设",
+          "pos": "n."
+        }
+      },
+      "explanation": "黎曼猜想（Riemann hypothesis）是关于素数分布规律的著名数学难题。",
+      "audio": "audio/2026-12-18-04-science-ai-breakthrough/005.mp3"
+    },
+    {
+      "en": "The problem had stood unproved for 167 years.",
+      "zh": "这个问题 167 年来一直未被证明。",
+      "words": {
+        "unproved": {
+          "zh": "未被证明的",
+          "pos": "adj."
+        }
+      },
+      "explanation": "stand 在此表示“保持某种状态”，stood unproved 即“一直未被证明”。",
+      "audio": "audio/2026-12-18-04-science-ai-breakthrough/006.mp3"
+    },
+    {
+      "en": "Anthropic mathematician Levent Alpöge announced the solution on his personal website.",
+      "zh": "Anthropic 公司的数学家莱文特·阿尔珀格在他的个人网站上公布了这一解答。",
+      "words": {
+        "announced": {
+          "zh": "宣布，公布",
+          "pos": "v."
+        }
+      },
+      "explanation": "Anthropic 是一家人工智能公司。Alpöge 是该公司的内部数学家。",
+      "audio": "audio/2026-12-18-04-science-ai-breakthrough/007.mp3"
+    },
+    {
+      "en": "He published it in a four-page post, the magazine reported.",
+      "zh": "据该杂志报道，他在一篇四页长的帖文中公布了这一证明。",
+      "words": {},
+      "explanation": "post 在网络语境中指发布在网上的文章或帖文。",
+      "audio": "audio/2026-12-18-04-science-ai-breakthrough/008.mp3"
+    },
+    {
+      "en": "The magazine noted mathematicians still face challenges understanding AI-generated proofs.",
+      "zh": "该杂志指出，数学家们在理解 AI 生成的证明时仍面临挑战。",
+      "words": {
+        "understanding": {
+          "zh": "理解",
+          "pos": "v."
+        }
+      },
+      "explanation": "AI-generated 意为“由人工智能生成的”。这些证明非常长，也缺少同行评审。",
+      "audio": "audio/2026-12-18-04-science-ai-breakthrough/009.mp3"
+    },
+    {
+      "en": "AI seems poised to change the future of science, the magazine said.",
+      "zh": "该杂志称，AI 似乎即将改变科学的未来。",
+      "words": {
+        "poised": {
+          "zh": "准备就绪的，蓄势待发的",
+          "pos": "adj."
+        },
+        "future": {
+          "zh": "未来",
+          "pos": "n."
+        }
+      },
+      "explanation": "be poised to do 表示“准备好做某事，即将做某事”。",
+      "audio": "audio/2026-12-18-04-science-ai-breakthrough/010.mp3"
+    }
+  ]
+}

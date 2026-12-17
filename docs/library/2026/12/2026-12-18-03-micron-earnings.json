@@ -1,0 +1,140 @@
+{
+  "title": "20261218 Micron Earnings Beat Estimates",
+  "pronunciation": {
+    "micron": "MY-kron",
+    "sanjay": "SAHN-jay",
+    "mehrotra": "meh-ROH-truh"
+  },
+  "sentences": [
+    {
+      "en": "Micron reported fiscal first-quarter earnings on December 17 that topped analyst estimates.",
+      "zh": "美光科技 12 月 17 日公布 2027 财年第一季度业绩，超出分析师预期。",
+      "words": {
+        "fiscal": {
+          "zh": "财年的",
+          "pos": "adj."
+        },
+        "topped": {
+          "zh": "超过",
+          "pos": "v."
+        },
+        "estimates": {
+          "zh": "预期，估计",
+          "pos": "n."
+        }
+      },
+      "explanation": "来源：CNBC（CNBC），2026-12-17\n美光科技（Micron Technology）在美股盘后公布 2027 财年第一季度财报，营收和每股收益均高于分析师预期。",
+      "shot": "shots/2026-12-18-03-micron-earnings/001.jpg",
+      "audio": "audio/2026-12-18-03-micron-earnings/001.mp3"
+    },
+    {
+      "en": "Its adjusted earnings per share were $39.93, above the expected $38.34.",
+      "zh": "其调整后每股收益为 39.93 美元，高于预期的 38.34 美元。",
+      "words": {},
+      "explanation": "adjusted earnings per share 指调整后每股收益，是衡量公司盈利能力的重要指标。",
+      "audio": "audio/2026-12-18-03-micron-earnings/002.mp3"
+    },
+    {
+      "en": "Revenue reached $63.61 billion, compared with $62.12 billion expected by analysts.",
+      "zh": "营收达 636.1 亿美元，高于分析师预期的 621.2 亿美元。",
+      "words": {},
+      "explanation": "revenue 指营业收入。市场此前由 LSEG 汇总的分析师预期为 621.2 亿美元。",
+      "audio": "audio/2026-12-18-03-micron-earnings/003.mp3"
+    },
+    {
+      "en": "Revenue more than quadrupled from $13.64 billion a year earlier.",
+      "zh": "营收较上年同期的 136.4 亿美元增长了三倍多。",
+      "words": {
+        "quadrupled": {
+          "zh": "增长到原来的四倍",
+          "pos": "v."
+        }
+      },
+      "explanation": "quadruple 表示“变成四倍”，more than quadrupled 即“增长了三倍多”。",
+      "audio": "audio/2026-12-18-03-micron-earnings/004.mp3"
+    },
+    {
+      "en": "Gross margin, the share of sales left after production costs, rose to 86.7%.",
+      "zh": "毛利率（扣除生产成本后剩余销售收入所占比例）升至 86.7%。",
+      "words": {
+        "margin": {
+          "zh": "利润率；毛利率",
+          "pos": "n."
+        }
+      },
+      "explanation": "gross margin 即毛利率，上年同期为 56%。",
+      "audio": "audio/2026-12-18-03-micron-earnings/005.mp3"
+    },
+    {
+      "en": "Net income reached $47.2 billion, or $41.19 per share.",
+      "zh": "净利润达 472 亿美元，合每股 41.19 美元。",
+      "words": {},
+      "explanation": "net income 指净利润。上年同期净利润为 52.4 亿美元，合每股 4.60 美元。",
+      "audio": "audio/2026-12-18-03-micron-earnings/006.mp3"
+    },
+    {
+      "en": "The board also authorized a $36 billion increase to its share buyback program.",
+      "zh": "董事会还批准将股票回购计划规模增加 360 亿美元。",
+      "words": {
+        "authorized": {
+          "zh": "批准，授权",
+          "pos": "v."
+        },
+        "buyback": {
+          "zh": "回购",
+          "pos": "n."
+        }
+      },
+      "explanation": "share buyback 指公司回购自己的股票，回购后的股票会被注销或留存。",
+      "audio": "audio/2026-12-18-03-micron-earnings/007.mp3"
+    },
+    {
+      "en": "For the second quarter, Micron forecast revenue of about $68 billion.",
+      "zh": "对于第二财季，美光预计营收约为 680 亿美元。",
+      "words": {
+        "forecast": {
+          "zh": "预测",
+          "pos": "v."
+        }
+      },
+      "explanation": "美光同时预计第二财季调整后每股收益为 43.15 美元，高于分析师预期的 42.33 美元。",
+      "audio": "audio/2026-12-18-03-micron-earnings/008.mp3"
+    },
+    {
+      "en": "Chief Executive Sanjay Mehrotra said memory supply remains constrained.",
+      "zh": "首席执行官桑杰·梅赫罗特拉表示，存储芯片供应仍然紧张。",
+      "words": {
+        "constrained": {
+          "zh": "受限的，紧张的",
+          "pos": "adj."
+        }
+      },
+      "explanation": "Mehrotra 称，尽管需求前景受到一些因素影响，行业基本面依然强劲。",
+      "shot": "shots/2026-12-18-03-micron-earnings/001.jpg",
+      "audio": "audio/2026-12-18-03-micron-earnings/009.mp3"
+    },
+    {
+      "en": "Micron shares slid more than 5% in extended trading.",
+      "zh": "美光股价在盘后交易中下跌超过 5%。",
+      "words": {
+        "extended": {
+          "zh": "延长的；盘后的",
+          "pos": "adj."
+        },
+        "trading": {
+          "zh": "交易",
+          "pos": "n."
+        }
+      },
+      "explanation": "extended trading 指常规交易时段结束后的盘后交易。财报发布前，美光股价今年以来上涨约 200%。",
+      "audio": "audio/2026-12-18-03-micron-earnings/010.mp3"
+    },
+    {
+      "en": "The stock has risen about 200% this year.",
+      "zh": "该股今年已上涨约 200%。",
+      "words": {},
+      "explanation": "美光是全球仅有的三家大规模生产动态随机存取存储器（DRAM）的公司之一。",
+      "audio": "audio/2026-12-18-03-micron-earnings/011.mp3"
+    }
+  ]
+}
