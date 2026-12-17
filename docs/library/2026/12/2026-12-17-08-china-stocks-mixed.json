@@ -1,0 +1,142 @@
+{
+  "title": "20261217 China Stocks Close Mixed; ChiNext Gains",
+  "sentences": [
+    {
+      "en": "Chinese stocks closed mixed on Thursday.",
+      "zh": "中国股市周四收盘涨跌互现。",
+      "words": {},
+      "explanation": "来源：新华社（新华网），2026-12-17\n新华社北京 12 月 17 日电，报道当日 A 股收盘情况。",
+      "shot": "shots/2026-12-17-08-china-stocks-mixed/001.jpg",
+      "audio": "audio/2026-12-17-08-china-stocks-mixed/001.mp3"
+    },
+    {
+      "en": "The Shanghai Composite Index fell 0.17 percent to 3,616.04 points.",
+      "zh": "上证综合指数下跌 0.17%，收于 3,616.04 点。",
+      "words": {
+        "composite": {
+          "zh": "综合的",
+          "pos": "adj."
+        }
+      },
+      "explanation": "上证综合指数反映上海证券交易所上市股票的整体表现。",
+      "shot": "shots/2026-12-17-08-china-stocks-mixed/001.jpg",
+      "audio": "audio/2026-12-17-08-china-stocks-mixed/002.mp3"
+    },
+    {
+      "en": "The Shenzhen Component Index rose 0.07 percent to 10,813.23 points.",
+      "zh": "深证成指上涨 0.07%，收于 10,813.23 点。",
+      "words": {},
+      "explanation": "深证成指追踪深圳证券交易所的代表性上市公司。",
+      "audio": "audio/2026-12-17-08-china-stocks-mixed/003.mp3"
+    },
+    {
+      "en": "Combined turnover on the two markets was about 1.35 trillion yuan.",
+      "zh": "两市成交额合计约 1.35 万亿元人民币。",
+      "words": {
+        "turnover": {
+          "zh": "成交额",
+          "pos": "n."
+        },
+        "yuan": {
+          "zh": "元（人民币）",
+          "pos": "n."
+        }
+      },
+      "explanation": "沪深两市当日合计成交约 1.35 万亿元，约合 2012.3 亿美元。",
+      "audio": "audio/2026-12-17-08-china-stocks-mixed/004.mp3"
+    },
+    {
+      "en": "That was down from 1.4 trillion yuan the day before.",
+      "zh": "这一数字低于前一个交易日的 1.4 万亿元。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2026-12-17-08-china-stocks-mixed/005.mp3"
+    },
+    {
+      "en": "Medical device, electronic information and automobile manufacturing shares gained.",
+      "zh": "医疗器械、电子信息和汽车制造板块上涨。",
+      "words": {
+        "manufacturing": {
+          "zh": "制造",
+          "pos": "n."
+        }
+      },
+      "explanation": "Shares 在此指板块内的股票。",
+      "audio": "audio/2026-12-17-08-china-stocks-mixed/006.mp3"
+    },
+    {
+      "en": "Ceramics, furniture and textile machinery sectors declined.",
+      "zh": "陶瓷、家具和纺织机械板块下跌。",
+      "words": {
+        "ceramics": {
+          "zh": "陶瓷",
+          "pos": "n."
+        },
+        "declined": {
+          "zh": "下跌",
+          "pos": "v."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-17-08-china-stocks-mixed/007.mp3"
+    },
+    {
+      "en": "The ChiNext Index gained 0.31 percent to 2,366.47 points.",
+      "zh": "创业板指上涨 0.31%，收于 2,366.47 点。",
+      "words": {},
+      "explanation": "创业板指追踪创业板的股票走势。",
+      "audio": "audio/2026-12-17-08-china-stocks-mixed/008.mp3"
+    },
+    {
+      "en": "It tracks China's Nasdaq-style board of growth enterprises.",
+      "zh": "它追踪中国版纳斯达克——创业板，即面向成长型企业的板块。",
+      "words": {
+        "tracks": {
+          "zh": "追踪",
+          "pos": "v."
+        },
+        "enterprises": {
+          "zh": "企业",
+          "pos": "n."
+        }
+      },
+      "explanation": "创业板以成长型企业为主，常被称为中国的纳斯达克。",
+      "audio": "audio/2026-12-17-08-china-stocks-mixed/009.mp3"
+    },
+    {
+      "en": "The STAR Composite Index closed 0.02 percent higher at 1,536.58 points.",
+      "zh": "科创综指上涨 0.02%，收于 1,536.58 点。",
+      "words": {},
+      "explanation": "科创综指（STAR Composite Index）反映科创板股票的整体表现。",
+      "audio": "audio/2026-12-17-08-china-stocks-mixed/010.mp3"
+    },
+    {
+      "en": "It reflects stocks on China's sci-tech innovation board.",
+      "zh": "它反映科创板股票的表现。",
+      "words": {
+        "reflects": {
+          "zh": "反映",
+          "pos": "v."
+        },
+        "innovation": {
+          "zh": "创新",
+          "pos": "n."
+        }
+      },
+      "explanation": "科创板聚焦科技创新型企业。",
+      "audio": "audio/2026-12-17-08-china-stocks-mixed/011.mp3"
+    },
+    {
+      "en": "The Shanghai and Shenzhen exchanges are China's two main stock markets.",
+      "zh": "上海证券交易所和深圳证券交易所是中国两个主要的股票市场。",
+      "words": {
+        "exchanges": {
+          "zh": "交易所",
+          "pos": "n."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-17-08-china-stocks-mixed/012.mp3"
+    }
+  ]
+}

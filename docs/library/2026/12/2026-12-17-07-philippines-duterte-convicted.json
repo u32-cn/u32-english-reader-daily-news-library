@@ -1,0 +1,144 @@
+{
+  "title": "20261217 Philippine Senate Convicts Vice President Duterte",
+  "pronunciation": {
+    "duterte": "doo-TER-teh"
+  },
+  "sentences": [
+    {
+      "en": "The Philippine Senate convicted Vice President Sara Duterte on Thursday.",
+      "zh": "菲律宾参议院周四裁定副总统莎拉·杜特尔特在弹劾案中有罪。",
+      "words": {
+        "convicted": {
+          "zh": "判定有罪",
+          "pos": "v."
+        }
+      },
+      "explanation": "来源：ABS-CBN News（ABS-CBN News），2026-12-17\n菲律宾副总统莎拉·杜特尔特是前总统杜特尔特的长女。",
+      "shot": "shots/2026-12-17-07-philippines-duterte-convicted/001.jpg",
+      "audio": "audio/2026-12-17-07-philippines-duterte-convicted/001.mp3"
+    },
+    {
+      "en": "The vote removed her from office and permanently disqualified her from public posts.",
+      "zh": "这次表决将她免职，并终身取消她担任公职的资格。",
+      "words": {
+        "permanently": {
+          "zh": "永久地",
+          "pos": "adv."
+        },
+        "disqualified": {
+          "zh": "取消资格",
+          "pos": "v."
+        }
+      },
+      "explanation": "弹劾定罪生效后，她不再担任副总统，并被终身禁止担任公职。",
+      "shot": "shots/2026-12-17-07-philippines-duterte-convicted/001.jpg",
+      "audio": "audio/2026-12-17-07-philippines-duterte-convicted/002.mp3"
+    },
+    {
+      "en": "Impeachment is a legal process for removing a senior government official.",
+      "zh": "弹劾是罢免高级政府官员的法律程序。",
+      "words": {
+        "impeachment": {
+          "zh": "弹劾",
+          "pos": "n."
+        }
+      },
+      "explanation": "impeachment（弹劾）指立法机关对高级官员提出指控并进行审判的程序。",
+      "audio": "audio/2026-12-17-07-philippines-duterte-convicted/003.mp3"
+    },
+    {
+      "en": "Fifteen senators voted guilty, four voted not guilty, and one abstained.",
+      "zh": "15 名参议员投有罪票，4 名投无罪票，1 名弃权。",
+      "words": {
+        "senators": {
+          "zh": "参议员",
+          "pos": "n."
+        },
+        "abstained": {
+          "zh": "弃权",
+          "pos": "v."
+        }
+      },
+      "explanation": "参议员逐一就是否弹劾莎拉表态投票。",
+      "audio": "audio/2026-12-17-07-philippines-duterte-convicted/004.mp3"
+    },
+    {
+      "en": "Fourteen votes were needed for conviction.",
+      "zh": "定罪需要 14 票。",
+      "words": {
+        "conviction": {
+          "zh": "定罪",
+          "pos": "n."
+        }
+      },
+      "explanation": "菲律宾宪法规定，弹劾定罪需获得全体参议员三分之二的同意。",
+      "audio": "audio/2026-12-17-07-philippines-duterte-convicted/005.mp3"
+    },
+    {
+      "en": "The court set that threshold because only 20 senators could vote.",
+      "zh": "由于只有 20 名参议员能够投票，弹劾法庭据此设定了这一门槛。",
+      "words": {
+        "threshold": {
+          "zh": "门槛；所需最低票数",
+          "pos": "n."
+        }
+      },
+      "explanation": "24 名参议员中有 4 人被认定无法参与裁决，法庭因此以 20 人为基数计算三分之二。",
+      "audio": "audio/2026-12-17-07-philippines-duterte-convicted/006.mp3"
+    },
+    {
+      "en": "The trial centered on her unexplained wealth and incomplete asset disclosures.",
+      "zh": "审判的核心指控是她拥有来源不明的财富，且未完整申报资产。",
+      "words": {
+        "wealth": {
+          "zh": "财富",
+          "pos": "n."
+        },
+        "disclosures": {
+          "zh": "申报；披露",
+          "pos": "n."
+        }
+      },
+      "explanation": "检方还指她未完全放弃可能产生利益冲突的商业利益。",
+      "audio": "audio/2026-12-17-07-philippines-duterte-convicted/007.mp3"
+    },
+    {
+      "en": "It ended a five-month trial that began in July.",
+      "zh": "这为一场从 7 月开始、持续五个月的审判画上句号。",
+      "words": {},
+      "explanation": "众议院此前于 5 月通过了对她的弹劾，参议院 7 月正式开始审判。",
+      "audio": "audio/2026-12-17-07-philippines-duterte-convicted/008.mp3"
+    },
+    {
+      "en": "Duterte is the first elected Philippine official ousted through impeachment.",
+      "zh": "杜特尔特是菲律宾首位经弹劾被罢免的民选官员。",
+      "words": {
+        "ousted": {
+          "zh": "罢免；赶下台",
+          "pos": "v."
+        }
+      },
+      "explanation": "此前被参议院弹劾法庭定罪的菲律宾官员是 2012 年的前首席大法官科罗纳。",
+      "audio": "audio/2026-12-17-07-philippines-duterte-convicted/009.mp3"
+    },
+    {
+      "en": "She had planned to run for president in 2028.",
+      "zh": "她原本计划参加 2028 年总统选举。",
+      "words": {},
+      "explanation": "终身不得担任公职意味着她无法再参选。",
+      "audio": "audio/2026-12-17-07-philippines-duterte-convicted/010.mp3"
+    },
+    {
+      "en": "Her spokesperson said she would accept the outcome.",
+      "zh": "她的发言人表示，她会接受这一裁决结果。",
+      "words": {
+        "spokesperson": {
+          "zh": "发言人",
+          "pos": "n."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-17-07-philippines-duterte-convicted/011.mp3"
+    }
+  ]
+}

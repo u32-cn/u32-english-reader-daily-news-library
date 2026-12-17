@@ -425,7 +425,17 @@
       "title": "20261217 Musk Denies SpaceX's Broadcom Chip Report",
       "level": "B1",
       "file": "2026-12-17-06-musk-denies-chip-report.json"
+    },
+    {
+      "title": "20261217 Philippine Senate Convicts Vice President Duterte",
+      "level": "B1",
+      "file": "2026-12-17-07-philippines-duterte-convicted.json"
+    },
+    {
+      "title": "20261217 China Stocks Close Mixed; ChiNext Gains",
+      "level": "B1",
+      "file": "2026-12-17-08-china-stocks-mixed.json"
     }
   ],
-  "articleCount": 85
+  "articleCount": 87
 }
