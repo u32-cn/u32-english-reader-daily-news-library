@@ -1,0 +1,141 @@
+{
+  "title": "20261219 China Penalizes Tianpu and Its Acquirer",
+  "pronunciation": {
+    "tianpu": "tien-poo",
+    "zhonghao": "jong-how",
+    "xinying": "shin-ying"
+  },
+  "sentences": [
+    {
+      "en": "China's securities regulator plans to penalize Tianpu and its acquirer.",
+      "zh": "中国证券监管机构计划处罚天普股份及其收购方。",
+      "words": {
+        "penalize": {
+          "zh": "处罚，惩处",
+          "pos": "v."
+        }
+      },
+      "explanation": "来源：中国证监会（证券时报），2026-12-18\n12 月 18 日，天普股份公告称，公司及收购方中昊芯英收到证监会下发的《行政处罚事先告知书》。",
+      "audio": "audio/2026-12-19-02-tianpu-regulator-penalty/001.mp3"
+    },
+    {
+      "en": "The regulator plans to fine and confiscate 390 million yuan from them.",
+      "zh": "证监会拟对相关主体罚没共计 3.9 亿元。",
+      "words": {
+        "confiscate": {
+          "zh": "没收",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-19-02-tianpu-regulator-penalty/002.mp3"
+    },
+    {
+      "en": "The acquirer is Zhonghao Xinying, a company that says it designs TPU chips.",
+      "zh": "收购方中昊芯英是一家自称从事 TPU 芯片设计的公司。",
+      "words": {
+        "acquirer": {
+          "zh": "收购方",
+          "pos": "n."
+        },
+        "tpu": {
+          "zh": "张量处理单元，用于人工智能计算的芯片",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-19-02-tianpu-regulator-penalty/003.mp3"
+    },
+    {
+      "en": "Tianpu announced the case on December 18.",
+      "zh": "天普股份于 12 月 18 日公告了此事。",
+      "words": {},
+      "audio": "audio/2026-12-19-02-tianpu-regulator-penalty/004.mp3"
+    },
+    {
+      "en": "Regulators said Zhonghao Xinying inflated its revenue for two years.",
+      "zh": "监管部门称，中昊芯英在两年间虚增了营业收入。",
+      "words": {
+        "inflated": {
+          "zh": "虚增，虚报",
+          "pos": "v."
+        },
+        "revenue": {
+          "zh": "营业收入",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-19-02-tianpu-regulator-penalty/005.mp3"
+    },
+    {
+      "en": "It overstated revenue by 466 million yuan in 2023 and 384 million yuan in 2024.",
+      "zh": "该公司 2023 年虚增营业收入 4.66 亿元，2024 年虚增 3.84 亿元。",
+      "words": {
+        "overstated": {
+          "zh": "虚报，多报",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-19-02-tianpu-regulator-penalty/006.mp3"
+    },
+    {
+      "en": "It inflated profit by more than 400 million yuan, the regulator said.",
+      "zh": "监管机构称，其虚增利润总额超过 4 亿元。",
+      "words": {},
+      "audio": "audio/2026-12-19-02-tianpu-regulator-penalty/007.mp3"
+    },
+    {
+      "en": "It also failed to disclose plans for Tianpu's assets, business and staff.",
+      "zh": "相关方还未如实披露对天普股份原有资产、业务和人员的重要安排。",
+      "words": {
+        "disclose": {
+          "zh": "披露，公开",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-19-02-tianpu-regulator-penalty/008.mp3"
+    },
+    {
+      "en": "Regulators said related parties made large gains from insider trading.",
+      "zh": "监管机构称，利益相关方通过内幕交易获利巨大。",
+      "words": {
+        "insider": {
+          "zh": "内幕（insider trading 内幕交易）",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-19-02-tianpu-regulator-penalty/009.mp3"
+    },
+    {
+      "en": "Regulators ordered the acquirer to correct the illegal takeover.",
+      "zh": "监管部门责令收购方改正违法收购行为。",
+      "words": {
+        "illegal": {
+          "zh": "违法的",
+          "pos": "adj."
+        }
+      },
+      "audio": "audio/2026-12-19-02-tianpu-regulator-penalty/010.mp3"
+    },
+    {
+      "en": "Until it corrects the deal, Zhonghao Xinying cannot exercise voting rights.",
+      "zh": "在改正违法收购行为前，中昊芯英不得行使表决权。",
+      "words": {
+        "voting": {
+          "zh": "投票，表决（voting rights 表决权）",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-19-02-tianpu-regulator-penalty/011.mp3"
+    },
+    {
+      "en": "Suspected securities crimes will be referred to police, the regulator said.",
+      "zh": "证监会表示，涉嫌证券犯罪的线索将依法移送公安机关。",
+      "words": {
+        "referred": {
+          "zh": "移送，移交",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-19-02-tianpu-regulator-penalty/012.mp3"
+    }
+  ]
+}

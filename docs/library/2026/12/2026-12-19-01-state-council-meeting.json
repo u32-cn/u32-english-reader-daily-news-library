@@ -1,0 +1,138 @@
+{
+  "title": "20261219 China Reviews Hospital and Budget Reform",
+  "pronunciation": {
+    "li qiang": "lee chyahng"
+  },
+  "sentences": [
+    {
+      "en": "Chinese Premier Li Qiang chaired a State Council executive meeting on Friday.",
+      "zh": "中国国务院总理李强周五主持召开国务院常务会议。",
+      "words": {
+        "chaired": {
+          "zh": "主持",
+          "pos": "v."
+        },
+        "executive": {
+          "zh": "（executive meeting）常务会议",
+          "pos": "adj."
+        }
+      },
+      "explanation": "来源：新华社（新华网），2026-12-18\n国务院常务会议由国务院总理召集主持。原文中的 Friday 指 12 月 18 日。",
+      "audio": "audio/2026-12-19-01-state-council-meeting/001.mp3"
+    },
+    {
+      "en": "The State Council is China's cabinet.",
+      "zh": "国务院是中国的内阁。",
+      "words": {
+        "cabinet": {
+          "zh": "内阁",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-19-01-state-council-meeting/002.mp3"
+    },
+    {
+      "en": "The meeting heard a report on public hospital reform.",
+      "zh": "会议听取了公立医院改革工作进展情况汇报。",
+      "words": {
+        "reform": {
+          "zh": "改革",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-19-01-state-council-meeting/003.mp3"
+    },
+    {
+      "en": "It also reviewed budget management system reform and work safety.",
+      "zh": "会议还研究了预算管理制度改革有关工作，并部署了安全生产工作。",
+      "words": {
+        "reviewed": {
+          "zh": "研究，审议",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-19-01-state-council-meeting/004.mp3"
+    },
+    {
+      "en": "Public hospital reform has achieved positive results, the meeting said.",
+      "zh": "会议指出，公立医院改革取得了积极成效。",
+      "words": {
+        "positive": {
+          "zh": "积极的，正面的",
+          "pos": "adj."
+        }
+      },
+      "audio": "audio/2026-12-19-01-state-council-meeting/005.mp3"
+    },
+    {
+      "en": "It urged deeper reform for more stable, inclusive and accessible healthcare.",
+      "zh": "会议要求进一步深化改革，提高医疗卫生服务的稳定性、普惠性和可及性。",
+      "words": {
+        "inclusive": {
+          "zh": "普惠的，包容的",
+          "pos": "adj."
+        },
+        "accessible": {
+          "zh": "可及的，容易获得的",
+          "pos": "adj."
+        }
+      },
+      "audio": "audio/2026-12-19-01-state-council-meeting/006.mp3"
+    },
+    {
+      "en": "It called for better policies on medicine procurement and medical insurance payments.",
+      "zh": "会议提出要优化药品耗材集中采购、医保支付等政策。",
+      "words": {
+        "procurement": {
+          "zh": "采购",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-19-01-state-council-meeting/007.mp3"
+    },
+    {
+      "en": "Fiscal investment should also be optimized to support public hospitals.",
+      "zh": "还应优化财政投入结构，支持公立医院良性发展。",
+      "words": {
+        "fiscal": {
+          "zh": "财政的",
+          "pos": "adj."
+        }
+      },
+      "audio": "audio/2026-12-19-01-state-council-meeting/008.mp3"
+    },
+    {
+      "en": "Improving the budget system is an important part of fiscal and tax reform.",
+      "zh": "健全预算制度是深化财税体制改革的重要内容。",
+      "words": {},
+      "audio": "audio/2026-12-19-01-state-council-meeting/009.mp3"
+    },
+    {
+      "en": "The meeting urged tighter budget constraints and stronger oversight.",
+      "zh": "会议要求硬化预算约束，强化预算公开和监督。",
+      "words": {
+        "constraints": {
+          "zh": "约束，限制",
+          "pos": "n."
+        },
+        "oversight": {
+          "zh": "监督，监管",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-19-01-state-council-meeting/010.mp3"
+    },
+    {
+      "en": "Heavy snow and freezing conditions are affecting many Chinese regions, it noted.",
+      "zh": "会议指出，大范围雨雪和冰冻天气正影响中国多个地区。",
+      "words": {},
+      "audio": "audio/2026-12-19-01-state-council-meeting/011.mp3"
+    },
+    {
+      "en": "It called for better weather warnings and stable electricity supplies.",
+      "zh": "会议要求加强气象监测预警，保障电力等重要物资稳定供应。",
+      "words": {},
+      "audio": "audio/2026-12-19-01-state-council-meeting/012.mp3"
+    }
+  ]
+}
