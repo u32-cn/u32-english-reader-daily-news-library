@@ -477,6 +477,16 @@
       "file": "2026-12-18-08-hainan-free-trade-port.json"
     },
     {
+      "title": "20261219 China Reviews Hospital and Budget Reform",
+      "level": "B1",
+      "file": "2026-12-19-01-state-council-meeting.json"
+    },
+    {
+      "title": "20261219 China Penalizes Tianpu and Its Acquirer",
+      "level": "B1",
+      "file": "2026-12-19-02-tianpu-regulator-penalty.json"
+    },
+    {
       "title": "20261219 OpenAI Adds Live Video to GPT-Live-1.2",
       "level": "B1",
       "file": "2026-12-19-03-openai-gpt-live-1-2.json"
@@ -487,5 +497,5 @@
       "file": "2026-12-19-04-us-stocks-anthropic-2-trillion.json"
     }
   ],
-  "articleCount": 97
+  "articleCount": 99
 }
