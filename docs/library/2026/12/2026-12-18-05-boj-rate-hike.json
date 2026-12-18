@@ -1,0 +1,154 @@
+{
+  "title": "20261218 BOJ Raises Rates to 1.5%",
+  "pronunciation": {
+    "ueda": "oo-EH-dah",
+    "toichiro": "toh-ee-chee-roh",
+    "asada": "ah-SAH-dah",
+    "sato": "SAH-toh"
+  },
+  "sentences": [
+    {
+      "en": "The Bank of Japan raised its policy rate by 25 basis points.",
+      "zh": "日本央行将政策利率上调 25 个基点。",
+      "words": {
+        "basis": {
+          "zh": "基点（basis point，利率单位，1 个基点等于 0.01 个百分点）",
+          "pos": "n."
+        }
+      },
+      "explanation": "来源：路透社（The Star），2026-12-18\n日本央行（BOJ）在为期两天的货币政策会议后宣布加息，将短期政策利率从 1.25% 左右上调至 1.5% 左右。",
+      "shot": "shots/2026-12-18-05-boj-rate-hike/001.jpg",
+      "audio": "audio/2026-12-18-05-boj-rate-hike/001.mp3"
+    },
+    {
+      "en": "On December 18, it lifted the rate to 1.5%, the highest since 1995.",
+      "zh": "12 月 18 日，该行将利率上调至 1.5%，为 1995 年以来最高水平。",
+      "words": {
+        "lifted": {
+          "zh": "上调，提高",
+          "pos": "v."
+        }
+      },
+      "explanation": "此次加息使日本政策利率达到 1995 年以来的最高水平。",
+      "shot": "shots/2026-12-18-05-boj-rate-hike/001.jpg",
+      "audio": "audio/2026-12-18-05-boj-rate-hike/002.mp3"
+    },
+    {
+      "en": "The decision passed in a 7-2 vote.",
+      "zh": "该决定以 7 票赞成、2 票反对获得通过。",
+      "words": {},
+      "explanation": "日本央行政策委员会共 9 名成员，其中 7 人支持加息。",
+      "audio": "audio/2026-12-18-05-boj-rate-hike/003.mp3"
+    },
+    {
+      "en": "Board members Toichiro Asada and Ayano Sato dissented.",
+      "zh": "政策委员浅田统一郎和佐藤绫野投了反对票。",
+      "words": {
+        "dissented": {
+          "zh": "持异议，投反对票",
+          "pos": "v."
+        }
+      },
+      "explanation": "两位委员主张维持 1.25% 左右的利率不变。",
+      "audio": "audio/2026-12-18-05-boj-rate-hike/004.mp3"
+    },
+    {
+      "en": "It was the bank's third rate hike this year, after June and September.",
+      "zh": "这是该行继今年 6 月和 9 月之后第三次加息。",
+      "words": {},
+      "explanation": "路透社报道称，此次加息紧随 6 月和 9 月的加息，间隔短于前两年大约每半年一次的节奏。",
+      "audio": "audio/2026-12-18-05-boj-rate-hike/005.mp3"
+    },
+    {
+      "en": "Japan's core consumer inflation hit 2.6% in November.",
+      "zh": "日本 11 月核心消费者通胀率达到 2.6%。",
+      "words": {
+        "core": {
+          "zh": "核心的（剔除生鲜食品）",
+          "pos": "adj."
+        }
+      },
+      "explanation": "核心消费者通胀率（core consumer inflation）指剔除生鲜食品后的通胀率。该数据于 12 月 18 日公布。",
+      "audio": "audio/2026-12-18-05-boj-rate-hike/006.mp3"
+    },
+    {
+      "en": "That was the fastest pace in a year and above its 2% target.",
+      "zh": "这是一年来最快的增速，也高于央行 2% 的目标。",
+      "words": {},
+      "explanation": "日本 11 月核心通胀率高于日本央行 2% 的目标。",
+      "audio": "audio/2026-12-18-05-boj-rate-hike/007.mp3"
+    },
+    {
+      "en": "The BOJ said underlying inflation was generally consistent with its 2% target.",
+      "zh": "日本央行表示，基础通胀水平总体符合其 2% 的目标。",
+      "words": {
+        "underlying": {
+          "zh": "潜在的，基础的",
+          "pos": "adj."
+        },
+        "consistent": {
+          "zh": "一致的，相符的",
+          "pos": "adj."
+        }
+      },
+      "explanation": "日本央行声明称，基础通胀一直处于与 2% 目标大体一致的水平。",
+      "audio": "audio/2026-12-18-05-boj-rate-hike/008.mp3"
+    },
+    {
+      "en": "It said financial conditions remain loose, signalling scope for more hikes next year.",
+      "zh": "该行表示金融环境仍然宽松，暗示明年还有进一步加息的空间。",
+      "words": {
+        "loose": {
+          "zh": "宽松的",
+          "pos": "adj."
+        },
+        "signalling": {
+          "zh": "表明，暗示",
+          "pos": "v."
+        },
+        "scope": {
+          "zh": "空间，余地",
+          "pos": "n."
+        }
+      },
+      "explanation": "日本央行维持其看法，认为金融条件依然宽松。",
+      "audio": "audio/2026-12-18-05-boj-rate-hike/009.mp3"
+    },
+    {
+      "en": "Governor Kazuo Ueda was expected to hold a news briefing at 3:30 p.m.",
+      "zh": "行长植田和男预计于下午 3 时 30 分举行新闻发布会。",
+      "words": {
+        "briefing": {
+          "zh": "新闻发布会，简报会",
+          "pos": "n."
+        }
+      },
+      "explanation": "市场关注植田和男的发布会，以寻找 2027 年加息节奏的线索。",
+      "audio": "audio/2026-12-18-05-boj-rate-hike/010.mp3"
+    },
+    {
+      "en": "The BOJ's rate remains below the Federal Reserve's 4.00% to 4.25% range.",
+      "zh": "日本央行的利率仍低于美联储 4.00% 至 4.25% 的区间。",
+      "words": {
+        "range": {
+          "zh": "区间，范围",
+          "pos": "n."
+        }
+      },
+      "explanation": "美国联邦储备委员会（Federal Reserve）目前的联邦基金利率目标区间为 4.00% 至 4.25%。",
+      "audio": "audio/2026-12-18-05-boj-rate-hike/011.mp3"
+    },
+    {
+      "en": "The yen has weakened below 160 per dollar.",
+      "zh": "日元已走弱至 1 美元兑 160 日元以下。",
+      "words": {
+        "weakened": {
+          "zh": "走弱，贬值",
+          "pos": "v."
+        }
+      },
+      "explanation": "路透社称，美元走强已将日元推低至 160 这一关口以下。",
+      "audio": "audio/2026-12-18-05-boj-rate-hike/012.mp3"
+    }
+  ]
+}

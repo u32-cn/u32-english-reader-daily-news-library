@@ -1,0 +1,125 @@
+{
+  "title": "20261218 China Sets Standards for Humanoid Robots",
+  "pronunciation": {},
+  "sentences": [
+    {
+      "en": "Nine Chinese government departments issued a guideline for humanoid robot standards on December 18.",
+      "zh": "中国九个政府部门 12 月 18 日印发人形机器人标准体系建设指南。",
+      "words": {
+        "departments": {
+          "zh": "部门",
+          "pos": "n."
+        },
+        "guideline": {
+          "zh": "指南，指导文件",
+          "pos": "n."
+        },
+        "humanoid": {
+          "zh": "人形的",
+          "pos": "adj."
+        }
+      },
+      "explanation": "来源：北京青年报（北青网），2026-12-18\n九部门联合印发《国家人形机器人产业标准体系建设指南（2026 版）》。",
+      "audio": "audio/2026-12-18-06-humanoid-robot-standards/001.mp3"
+    },
+    {
+      "en": "The Ministry of Industry and Information Technology was one of the nine departments.",
+      "zh": "工业和信息化部是这九个部门之一。",
+      "words": {},
+      "explanation": "其余部门包括中央网信办、国家发展改革委、民政部、交通运输部、文化和旅游部、国家卫生健康委、市场监管总局和国家数据局。",
+      "audio": "audio/2026-12-18-06-humanoid-robot-standards/002.mp3"
+    },
+    {
+      "en": "The guideline aims to build a humanoid robot standards system by 2028.",
+      "zh": "该指南提出到 2028 年建成人形机器人产业标准体系。",
+      "words": {
+        "standards": {
+          "zh": "标准",
+          "pos": "n."
+        },
+        "aims": {
+          "zh": "旨在，目标为",
+          "pos": "v."
+        }
+      },
+      "explanation": "指南提出建成系统科学、协调配套的人形机器人产业标准体系。",
+      "audio": "audio/2026-12-18-06-humanoid-robot-standards/003.mp3"
+    },
+    {
+      "en": "It calls for at least 100 key standards by then.",
+      "zh": "指南要求届时完成至少 100 项关键标准制定。",
+      "words": {},
+      "explanation": "这些标准覆盖基础共性、类脑与智算、肢体与部组件、整机与系统、应用和安全伦理等领域。",
+      "audio": "audio/2026-12-18-06-humanoid-robot-standards/004.mp3"
+    },
+    {
+      "en": "It also aims for over 200 organizations to promote and implement the standards.",
+      "zh": "指南还提出，开展标准宣贯和实施推广的企事业单位要超过 200 家。",
+      "words": {
+        "organizations": {
+          "zh": "组织，单位",
+          "pos": "n."
+        }
+      },
+      "explanation": "原文表述为“开展标准宣贯和实施推广的企事业单位超过 200 家”。",
+      "audio": "audio/2026-12-18-06-humanoid-robot-standards/005.mp3"
+    },
+    {
+      "en": "Humanoid robots are machines driven by AI, or artificial intelligence.",
+      "zh": "人形机器人是由人工智能驱动的机器。",
+      "words": {
+        "driven": {
+          "zh": "驱动的",
+          "pos": "adj."
+        }
+      },
+      "explanation": "指南将人形机器人定义为由人工智能驱动、具有类人形态与能力的新一代智能终端。",
+      "shot": "shots/2026-12-18-06-humanoid-robot-standards/006.jpg",
+      "audio": "audio/2026-12-18-06-humanoid-robot-standards/006.mp3"
+    },
+    {
+      "en": "They have human-like forms and can perform complex tasks autonomously.",
+      "zh": "它们具有类人形态，能够自主执行复杂任务。",
+      "words": {
+        "autonomously": {
+          "zh": "自主地",
+          "pos": "adv."
+        }
+      },
+      "explanation": "原文还列举了人形机器人涵盖的细分领域，包括“大脑”与“小脑”、关节与灵巧手、传感器、智算系统和数据等。",
+      "shot": "shots/2026-12-18-06-humanoid-robot-standards/006.jpg",
+      "audio": "audio/2026-12-18-06-humanoid-robot-standards/007.mp3"
+    },
+    {
+      "en": "The standard system has six parts, covering areas like safety and applications.",
+      "zh": "该标准体系由六个部分组成，涵盖安全、应用等领域。",
+      "words": {},
+      "explanation": "六个部分分别是基础共性、类脑与智算、肢体与部组件、整机与系统、应用、安全伦理。",
+      "audio": "audio/2026-12-18-06-humanoid-robot-standards/008.mp3"
+    },
+    {
+      "en": "The parts include basic rules, computing, body parts, machines, applications and ethics.",
+      "zh": "这六个部分包括基础共性、类脑与智算、肢体与部组件、整机与系统、应用和安全伦理。",
+      "words": {
+        "ethics": {
+          "zh": "伦理",
+          "pos": "n."
+        }
+      },
+      "explanation": "安全伦理标准贯穿人形机器人全生命周期。",
+      "audio": "audio/2026-12-18-06-humanoid-robot-standards/009.mp3"
+    },
+    {
+      "en": "Currently, more than 100 robot standards are under research or early planning.",
+      "zh": "目前，在研及预研的人形机器人标准已超过 100 项。",
+      "words": {
+        "research": {
+          "zh": "研究",
+          "pos": "n."
+        }
+      },
+      "explanation": "原文称，国际标准组织及国内标准化机构加快人形机器人领域标准研究，在研及预研标准超过百项。",
+      "audio": "audio/2026-12-18-06-humanoid-robot-standards/010.mp3"
+    }
+  ]
+}

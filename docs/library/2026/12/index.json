@@ -455,7 +455,17 @@
       "title": "20261218 Science Names AI Breakthrough of Year",
       "level": "B1",
       "file": "2026-12-18-04-science-ai-breakthrough.json"
+    },
+    {
+      "title": "20261218 BOJ Raises Rates to 1.5%",
+      "level": "B1",
+      "file": "2026-12-18-05-boj-rate-hike.json"
+    },
+    {
+      "title": "20261218 China Sets Standards for Humanoid Robots",
+      "level": "B1",
+      "file": "2026-12-18-06-humanoid-robot-standards.json"
     }
   ],
-  "articleCount": 91
+  "articleCount": 93
 }
