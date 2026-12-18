@@ -1,0 +1,148 @@
+{
+  "title": "20261219 OpenAI Adds Live Video to GPT-Live-1.2",
+  "pronunciation": {
+    "chatgpt": "chat-jee-pee-tee",
+    "gpt-live-1.2": "jee-pee-tee live one point two"
+  },
+  "sentences": [
+    {
+      "en": "OpenAI released a new voice model, GPT-Live-1.2, on December 18.",
+      "zh": "OpenAI 于 12 月 18 日发布了新的语音模型 GPT-Live-1.2。",
+      "words": {
+        "released": {
+          "zh": "发布",
+          "pos": "v."
+        },
+        "voice": {
+          "zh": "语音",
+          "pos": "n."
+        }
+      },
+      "explanation": "来源：OpenAI（财联社），2026-12-19\nOpenAI 推出 GPT-Live 系列最新语音模型，主打语音交互中同时“听、说、看”。",
+      "audio": "audio/2026-12-19-03-openai-gpt-live-1-2/001.mp3"
+    },
+    {
+      "en": "The model can listen, speak and see at the same time.",
+      "zh": "该模型可以同时听、说、看。",
+      "words": {},
+      "explanation": "“听、说、看”指模型在对话中同时处理音频输入、语音输出和实时视频画面。",
+      "shot": "shots/2026-12-19-03-openai-gpt-live-1-2/002.jpg",
+      "audio": "audio/2026-12-19-03-openai-gpt-live-1-2/002.mp3"
+    },
+    {
+      "en": "ChatGPT can watch live video and adjust its answers during a conversation.",
+      "zh": "ChatGPT 可以在对话中观看实时视频，并据此调整回答。",
+      "words": {
+        "adjust": {
+          "zh": "调整",
+          "pos": "v."
+        },
+        "conversation": {
+          "zh": "对话",
+          "pos": "n."
+        }
+      },
+      "explanation": "即使模型正在说话，它也能持续观察画面、听取用户反馈，并实时调整回答。",
+      "shot": "shots/2026-12-19-03-openai-gpt-live-1-2/002.jpg",
+      "audio": "audio/2026-12-19-03-openai-gpt-live-1-2/003.mp3"
+    },
+    {
+      "en": "OpenAI said it can also decide when to give suggestions to users.",
+      "zh": "OpenAI 表示，它还能自行判断何时向用户提供建议。",
+      "words": {
+        "suggestions": {
+          "zh": "建议",
+          "pos": "n."
+        }
+      },
+      "explanation": "模型能判断何时应主动给出建议，何时应把更复杂的推理交给其他模型。",
+      "audio": "audio/2026-12-19-03-openai-gpt-live-1-2/004.mp3"
+    },
+    {
+      "en": "For example, it can guide users while they assemble furniture.",
+      "zh": "例如，它可以在用户组装家具时进行指导。",
+      "words": {
+        "assemble": {
+          "zh": "组装",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-19-03-openai-gpt-live-1-2/005.mp3"
+    },
+    {
+      "en": "Travelers can also ask it to translate menus and street signs.",
+      "zh": "旅行者还可以让它翻译菜单和路牌。",
+      "words": {
+        "translate": {
+          "zh": "翻译",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-19-03-openai-gpt-live-1-2/006.mp3"
+    },
+    {
+      "en": "The camera is active only when users turn on live video.",
+      "zh": "只有在用户开启实时视频时，摄像头才会启用。",
+      "words": {
+        "active": {
+          "zh": "启用的；工作的",
+          "pos": "adj."
+        }
+      },
+      "explanation": "OpenAI 强调，只有用户主动开启实时视频功能时，ChatGPT 才会启用摄像头。",
+      "audio": "audio/2026-12-19-03-openai-gpt-live-1-2/007.mp3"
+    },
+    {
+      "en": "ChatGPT also added 15 new voices, including Mandarin Chinese.",
+      "zh": "ChatGPT 还新增了 15 种语音，其中包括中文普通话。",
+      "words": {},
+      "audio": "audio/2026-12-19-03-openai-gpt-live-1-2/008.mp3"
+    },
+    {
+      "en": "It now offers 41 voices across 11 languages in total.",
+      "zh": "目前它共提供覆盖 11 种语言的 41 种语音。",
+      "words": {
+        "offers": {
+          "zh": "提供",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-19-03-openai-gpt-live-1-2/009.mp3"
+    },
+    {
+      "en": "OpenAI said it ranked first or tied for first in 4 of 5 video benchmarks.",
+      "zh": "OpenAI 称，在 5 项视频基准测试中，它有 4 项排名第一或并列第一。",
+      "words": {
+        "tied": {
+          "zh": "并列",
+          "pos": "v."
+        },
+        "benchmarks": {
+          "zh": "基准测试",
+          "pos": "n."
+        }
+      },
+      "explanation": "OpenAI 公布的评测结果显示，该模型在 5 项视频基准测试中的 4 项排名第一或并列第一。",
+      "shot": "shots/2026-12-19-03-openai-gpt-live-1-2/010.jpg",
+      "audio": "audio/2026-12-19-03-openai-gpt-live-1-2/010.mp3"
+    },
+    {
+      "en": "OpenAI said the model also follows instructions more reliably.",
+      "zh": "OpenAI 表示，该模型在遵循指令方面也更加可靠。",
+      "words": {
+        "instructions": {
+          "zh": "指令",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-19-03-openai-gpt-live-1-2/011.mp3"
+    },
+    {
+      "en": "Two days earlier, Google released Gemini Live Duplex 1.",
+      "zh": "两天前，谷歌刚刚发布了 Gemini Live Duplex 1。",
+      "words": {},
+      "explanation": "谷歌的 Gemini Live Duplex 1 同样能在交谈中持续观察画面，并作出实时回应。",
+      "audio": "audio/2026-12-19-03-openai-gpt-live-1-2/012.mp3"
+    }
+  ]
+}

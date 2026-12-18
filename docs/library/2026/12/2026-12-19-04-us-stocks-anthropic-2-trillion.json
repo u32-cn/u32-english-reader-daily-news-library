@@ -1,0 +1,145 @@
+{
+  "title": "20261219 Stocks Rise, Anthropic Tops $2 Trillion",
+  "pronunciation": {
+    "anthropic": "an-THROP-ik",
+    "nasdaq": "NAZ-dak"
+  },
+  "sentences": [
+    {
+      "en": "US stocks closed higher on December 18, led by technology shares.",
+      "zh": "12 月 18 日，在科技股的带动下，美国股市收高。",
+      "words": {
+        "closed": {
+          "zh": "收盘",
+          "pos": "v."
+        },
+        "led": {
+          "zh": "由……领涨",
+          "pos": "v."
+        }
+      },
+      "explanation": "来源：环球市场播报（新浪财经），2026-12-19\n报道美国股市当地时间 12 月 18 日（周五）收盘情况，三大股指连续三个交易日上涨，并实现全周上涨。",
+      "shot": "shots/2026-12-19-04-us-stocks-anthropic-2-trillion/001.jpg",
+      "audio": "audio/2026-12-19-04-us-stocks-anthropic-2-trillion/001.mp3"
+    },
+    {
+      "en": "The Dow Jones Industrial Average rose 600.84 points, or 1.23%.",
+      "zh": "道琼斯工业平均指数上涨 600.84 点，涨幅 1.23%。",
+      "words": {},
+      "shot": "shots/2026-12-19-04-us-stocks-anthropic-2-trillion/001.jpg",
+      "audio": "audio/2026-12-19-04-us-stocks-anthropic-2-trillion/002.mp3"
+    },
+    {
+      "en": "The S&P 500 gained 104.73 points, or 1.46%.",
+      "zh": "标普 500 指数上涨 104.73 点，涨幅 1.46%。",
+      "words": {
+        "gained": {
+          "zh": "上涨",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-19-04-us-stocks-anthropic-2-trillion/003.mp3"
+    },
+    {
+      "en": "The Nasdaq Composite added 468.00 points, or 1.92%.",
+      "zh": "纳斯达克综合指数上涨 468.00 点，涨幅 1.92%。",
+      "words": {
+        "composite": {
+          "zh": "综合指数",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-19-04-us-stocks-anthropic-2-trillion/004.mp3"
+    },
+    {
+      "en": "All three indexes ended the week with gains.",
+      "zh": "三大股指本周均实现上涨。",
+      "words": {
+        "indexes": {
+          "zh": "指数",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-19-04-us-stocks-anthropic-2-trillion/005.mp3"
+    },
+    {
+      "en": "The Dow rose 1.2% for the week, and the Nasdaq gained 5.5%.",
+      "zh": "道指本周累计上涨 1.2%，纳斯达克指数上涨 5.5%。",
+      "words": {},
+      "audio": "audio/2026-12-19-04-us-stocks-anthropic-2-trillion/006.mp3"
+    },
+    {
+      "en": "Anthropic jumped more than 12% and reached a record high.",
+      "zh": "Anthropic 大涨超过 12%，再创历史新高。",
+      "words": {
+        "record": {
+          "zh": "历史新高",
+          "pos": "n."
+        }
+      },
+      "explanation": "Anthropic 是一家前沿人工智能公司，其股票连续第六个交易日上涨。",
+      "audio": "audio/2026-12-19-04-us-stocks-anthropic-2-trillion/007.mp3"
+    },
+    {
+      "en": "Its market value topped $2 trillion, ranking seventh globally.",
+      "zh": "其市值突破 2 万亿美元，位居全球第七。",
+      "words": {
+        "topped": {
+          "zh": "突破",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-19-04-us-stocks-anthropic-2-trillion/008.mp3"
+    },
+    {
+      "en": "Anthropic is expected to join the Nasdaq 100 index after Friday's close.",
+      "zh": "Anthropic 预计将在周五收盘后纳入纳斯达克 100 指数。",
+      "words": {
+        "expected": {
+          "zh": "预计",
+          "pos": "v."
+        },
+        "join": {
+          "zh": "加入",
+          "pos": "v."
+        }
+      },
+      "explanation": "报道称，Anthropic 预计在周五盘后通过“快速通道”机制正式纳入纳斯达克 100 指数。",
+      "audio": "audio/2026-12-19-04-us-stocks-anthropic-2-trillion/009.mp3"
+    },
+    {
+      "en": "Micron fell 6.22%, and chip and storage shares also declined.",
+      "zh": "美光科技下跌 6.22%，芯片与存储类股也一同走低。",
+      "words": {
+        "declined": {
+          "zh": "下跌",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-19-04-us-stocks-anthropic-2-trillion/010.mp3"
+    },
+    {
+      "en": "Energy and consumer discretionary sectors gained more than 1.5% each.",
+      "zh": "能源和非必需消费品板块各自上涨超过 1.5%。",
+      "words": {
+        "discretionary": {
+          "zh": "非必需的",
+          "pos": "adj."
+        },
+        "sectors": {
+          "zh": "板块",
+          "pos": "n."
+        }
+      },
+      "explanation": "consumer discretionary 指非必需消费品板块。",
+      "audio": "audio/2026-12-19-04-us-stocks-anthropic-2-trillion/011.mp3"
+    },
+    {
+      "en": "The three indexes are still below their record highs, the report noted.",
+      "zh": "报道指出，三大股指目前仍低于历史高点。",
+      "words": {},
+      "explanation": "报道称，纳指仍处于回调区间，较历史最高纪录低逾 11%。",
+      "audio": "audio/2026-12-19-04-us-stocks-anthropic-2-trillion/012.mp3"
+    }
+  ]
+}
