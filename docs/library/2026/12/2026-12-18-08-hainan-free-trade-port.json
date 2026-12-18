@@ -1,0 +1,140 @@
+{
+  "title": "20261218 Hainan Free Trade Port Turns One",
+  "pronunciation": {
+    "hainan": "hai-nahn",
+    "kangzhi": "kang-juh",
+    "haiqi": "hai-chee",
+    "shuangcheng": "shwahng-chung"
+  },
+  "sentences": [
+    {
+      "en": "Hainan's free trade port marked one year of island-wide customs operations on December 18.",
+      "zh": "12月18日，海南自由贸易港迎来全岛封关运作一周年。",
+      "words": {
+        "marked": {
+          "zh": "标志着，迎来",
+          "pos": "v."
+        }
+      },
+      "explanation": "来源：证券日报（东方财富），2026-12-18\n12月18日是海南自由贸易港全岛封关运作一周年，海南省17日召开专场新闻发布会通报政策成效。",
+      "audio": "audio/2026-12-18-08-hainan-free-trade-port/001.mp3"
+    },
+    {
+      "en": "Hainan-related stocks rose, with several companies hitting their daily trading limits.",
+      "zh": "海南相关股票上涨，多家公司触及每日涨停板。",
+      "words": {
+        "stocks": {
+          "zh": "股票",
+          "pos": "n."
+        },
+        "limits": {
+          "zh": "（涨停）限制，上限",
+          "pos": "n."
+        }
+      },
+      "shot": "shots/2026-12-18-08-hainan-free-trade-port/002.jpg",
+      "audio": "audio/2026-12-18-08-hainan-free-trade-port/002.mp3"
+    },
+    {
+      "en": "Kangzhi Pharmaceutical, Haiqi Group and Shuangcheng Pharmaceutical hit their limits.",
+      "zh": "康芝药业、海汽集团、双成药业等个股涨停。",
+      "words": {},
+      "shot": "shots/2026-12-18-08-hainan-free-trade-port/003.jpg",
+      "audio": "audio/2026-12-18-08-hainan-free-trade-port/003.mp3"
+    },
+    {
+      "en": "The province presented a policy report at a press conference on December 17.",
+      "zh": "12月17日，海南省召开新闻发布会，通报了政策成效。",
+      "words": {
+        "presented": {
+          "zh": "公布，通报",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-18-08-hainan-free-trade-port/004.mp3"
+    },
+    {
+      "en": "Zero-tariff goods are goods that enter without import taxes.",
+      "zh": "“零关税”商品是指进入海南时无需缴纳进口关税的商品。",
+      "words": {
+        "zero-tariff": {
+          "zh": "零关税的",
+          "pos": "adj."
+        }
+      },
+      "audio": "audio/2026-12-18-08-hainan-free-trade-port/005.mp3"
+    },
+    {
+      "en": "Their combined value reached 38.64 billion yuan.",
+      "zh": "这些商品的合计货值达到386.4亿元。",
+      "words": {
+        "combined": {
+          "zh": "合计的，总计的",
+          "pos": "adj."
+        }
+      },
+      "audio": "audio/2026-12-18-08-hainan-free-trade-port/006.mp3"
+    },
+    {
+      "en": "That was up 34.2% from a year earlier.",
+      "zh": "这一数字同比增长34.2%。",
+      "words": {},
+      "audio": "audio/2026-12-18-08-hainan-free-trade-port/007.mp3"
+    },
+    {
+      "en": "The share of goods covered by the policy reached 78.9%.",
+      "zh": "享受该政策便利的商品覆盖面达到78.9%。",
+      "words": {
+        "share": {
+          "zh": "比例，份额",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-18-08-hainan-free-trade-port/008.mp3"
+    },
+    {
+      "en": "Domestic sales of goods with value added on the island reached 1.03 billion yuan.",
+      "zh": "在海南进行加工增值的商品内销货值达到10.3亿元。",
+      "words": {
+        "domestic": {
+          "zh": "国内的，内销的",
+          "pos": "adj."
+        }
+      },
+      "audio": "audio/2026-12-18-08-hainan-free-trade-port/009.mp3"
+    },
+    {
+      "en": "The policy waived 61.364 million yuan in tariffs.",
+      "zh": "该政策减免关税6136.4万元。",
+      "words": {
+        "waived": {
+          "zh": "免除，减免",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-18-08-hainan-free-trade-port/010.mp3"
+    },
+    {
+      "en": "Hainan recorded 2.722 million inbound and outbound passengers, up 19.8%.",
+      "zh": "海南进出境旅客达272.2万人次，同比增长19.8%。",
+      "words": {
+        "passengers": {
+          "zh": "旅客",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-18-08-hainan-free-trade-port/011.mp3"
+    },
+    {
+      "en": "New companies rose 46.4%, and new foreign-funded companies rose 22.3%.",
+      "zh": "新增企业增长46.4%，新增外资企业增长22.3%。",
+      "words": {
+        "foreign-funded": {
+          "zh": "外资的",
+          "pos": "adj."
+        }
+      },
+      "audio": "audio/2026-12-18-08-hainan-free-trade-port/012.mp3"
+    }
+  ]
+}

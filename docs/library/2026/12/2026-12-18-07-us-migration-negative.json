@@ -1,0 +1,129 @@
+{
+  "title": "20261218 US Migration Turns Negative",
+  "pronunciation": {
+    "brookings": "BROOK-ingz"
+  },
+  "sentences": [
+    {
+      "en": "Net international migration to the United States turned negative, the Census Bureau said.",
+      "zh": "美国人口普查局表示，流入美国的国际净移民人数转为负值。",
+      "words": {
+        "migration": {
+          "zh": "移民，迁移",
+          "pos": "n."
+        },
+        "negative": {
+          "zh": "负的，负值的",
+          "pos": "adj."
+        }
+      },
+      "explanation": "来源：新华社（新华网），2026-12-18\n美国普查局12月17日发布的报告显示，截至2026年7月1日的一年里，美国迁出人口多于迁入人口，为1954年以来首次。",
+      "audio": "audio/2026-12-18-07-us-migration-negative/001.mp3"
+    },
+    {
+      "en": "More people left the country than entered it for the first time since 1954.",
+      "zh": "这是自1954年以来，离开美国的人数首次超过入境人数。",
+      "words": {
+        "entered": {
+          "zh": "进入",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-18-07-us-migration-negative/002.mp3"
+    },
+    {
+      "en": "The Census Bureau released the report on Thursday, December 17.",
+      "zh": "美国人口普查局于12月17日（周四）发布了这份报告。",
+      "words": {
+        "released": {
+          "zh": "发布，公布",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-18-07-us-migration-negative/003.mp3"
+    },
+    {
+      "en": "It recorded a net loss of 28,344 people through international migration.",
+      "zh": "报告记录的通过国际移民造成的人口净流失为28,344人。",
+      "words": {
+        "recorded": {
+          "zh": "记录，显示",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-18-07-us-migration-negative/004.mp3"
+    },
+    {
+      "en": "That figure covers July 1, 2025 to July 1, 2026.",
+      "zh": "该数字涵盖2025年7月1日至2026年7月1日。",
+      "words": {},
+      "audio": "audio/2026-12-18-07-us-migration-negative/005.mp3"
+    },
+    {
+      "en": "The country had gained 1.3 million people in 2025 and 2.7 million in 2024.",
+      "zh": "美国在2025年净增130万移民，2024年净增270万。",
+      "words": {
+        "gained": {
+          "zh": "获得，净增",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-18-07-us-migration-negative/006.mp3"
+    },
+    {
+      "en": "The report also found negative net international migration in 26 states.",
+      "zh": "报告还发现，有26个州的国际移民出现净流失。",
+      "words": {},
+      "audio": "audio/2026-12-18-07-us-migration-negative/007.mp3"
+    },
+    {
+      "en": "The New York Times linked the decline to tighter border controls and deportations.",
+      "zh": "《纽约时报》将这一下降与更严格的边境管控和驱逐出境人数增加联系起来。",
+      "words": {
+        "linked": {
+          "zh": "把……联系起来",
+          "pos": "v."
+        },
+        "deportations": {
+          "zh": "驱逐出境",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-18-07-us-migration-negative/008.mp3"
+    },
+    {
+      "en": "It also cited restrictions on legal immigration.",
+      "zh": "报道还提到对合法移民的限制。",
+      "words": {},
+      "audio": "audio/2026-12-18-07-us-migration-negative/009.mp3"
+    },
+    {
+      "en": "The Brookings Institution estimated the effect on economic growth.",
+      "zh": "布鲁金斯学会估算了这对经济增长的影响。",
+      "words": {
+        "estimated": {
+          "zh": "估算，估计",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-18-07-us-migration-negative/010.mp3"
+    },
+    {
+      "en": "It said lower immigration could cut GDP growth by 0.15 to 0.2 percentage points.",
+      "zh": "该机构称，移民减少可能使GDP增长率降低0.15至0.2个百分点。",
+      "words": {},
+      "audio": "audio/2026-12-18-07-us-migration-negative/011.mp3"
+    },
+    {
+      "en": "That comparison uses typical annual immigration of 1 million people.",
+      "zh": "这一比较基于每年100万移民的通常水平。",
+      "words": {
+        "comparison": {
+          "zh": "比较，对照",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-18-07-us-migration-negative/012.mp3"
+    }
+  ]
+}
