@@ -1,0 +1,156 @@
+{
+  "title": "20261219 Financial Times Names Amodei Siblings",
+  "pronunciation": {
+    "anthropic": "an-THROP-ik",
+    "dario": "DAH-ree-oh",
+    "daniela": "dan-YEL-ah",
+    "amodei": "ah-moh-DAY"
+  },
+  "sentences": [
+    {
+      "en": "The Financial Times named Dario and Daniela Amodei its People of the Year.",
+      "zh": "《金融时报》将达里奥·阿莫代伊和丹妮拉·阿莫代伊评为年度人物。",
+      "words": {
+        "named": {
+          "zh": "评选；命名",
+          "pos": "v."
+        }
+      },
+      "explanation": "来源：金融时报（凤凰网科技），2026-12-19\n英国《金融时报》12月19日公布2026年年度人物，授予 Anthropic 联合创始人阿莫代伊兄妹。",
+      "shot": "shots/2026-12-19-05-ft-amodei-people-of-year/001.jpg",
+      "audio": "audio/2026-12-19-05-ft-amodei-people-of-year/001.mp3"
+    },
+    {
+      "en": "The British newspaper announced the choice on December 19.",
+      "zh": "这家英国报纸于12月19日公布了这一选择。",
+      "words": {
+        "choice": {
+          "zh": "选择；人选",
+          "pos": "n."
+        }
+      },
+      "explanation": "《金融时报》是英国报纸，年度人物是其年度评选。",
+      "audio": "audio/2026-12-19-05-ft-amodei-people-of-year/002.mp3"
+    },
+    {
+      "en": "It cited their leadership in shaping AI, or artificial intelligence.",
+      "zh": "该报提到他们在塑造人工智能（AI）发展方面的领导作用。",
+      "words": {
+        "leadership": {
+          "zh": "领导作用",
+          "pos": "n."
+        }
+      },
+      "explanation": "AI 首次出现时写全称 artificial intelligence。",
+      "audio": "audio/2026-12-19-05-ft-amodei-people-of-year/003.mp3"
+    },
+    {
+      "en": "Dario Amodei is Anthropic's chief executive officer.",
+      "zh": "达里奥·阿莫代伊是 Anthropic 的首席执行官。",
+      "words": {
+        "executive": {
+          "zh": "执行官",
+          "pos": "n."
+        }
+      },
+      "explanation": "说明哥哥达里奥在公司的职位。",
+      "audio": "audio/2026-12-19-05-ft-amodei-people-of-year/004.mp3"
+    },
+    {
+      "en": "His sister Daniela Amodei is the company's president.",
+      "zh": "他的妹妹丹妮拉·阿莫代伊是该公司总裁。",
+      "words": {
+        "president": {
+          "zh": "总裁",
+          "pos": "n."
+        }
+      },
+      "explanation": "丹妮拉是 Anthropic 联合创始人兼总裁。",
+      "audio": "audio/2026-12-19-05-ft-amodei-people-of-year/005.mp3"
+    },
+    {
+      "en": "The siblings founded Anthropic almost six years ago.",
+      "zh": "这对兄妹在将近六年前创立了 Anthropic。",
+      "words": {
+        "founded": {
+          "zh": "创立",
+          "pos": "v."
+        }
+      },
+      "explanation": "siblings 指兄弟姐妹。",
+      "audio": "audio/2026-12-19-05-ft-amodei-people-of-year/006.mp3"
+    },
+    {
+      "en": "The newspaper said they had great influence on the technology.",
+      "zh": "该报称他们对这项技术产生了巨大影响。",
+      "words": {
+        "influence": {
+          "zh": "影响",
+          "pos": "n."
+        }
+      },
+      "explanation": "指人工智能技术的发展方向。",
+      "audio": "audio/2026-12-19-05-ft-amodei-people-of-year/007.mp3"
+    },
+    {
+      "en": "Anthropic completed the largest stock listing in history last month.",
+      "zh": "Anthropic 上个月完成了史上规模最大的股票上市。",
+      "words": {
+        "listing": {
+          "zh": "上市",
+          "pos": "n."
+        }
+      },
+      "explanation": "原文称其首次公开招股为史上规模最大。",
+      "audio": "audio/2026-12-19-05-ft-amodei-people-of-year/008.mp3"
+    },
+    {
+      "en": "The listing raised more than $80 billion.",
+      "zh": "这次上市募资超过800亿美元。",
+      "words": {
+        "raised": {
+          "zh": "募集",
+          "pos": "v."
+        }
+      },
+      "explanation": "金额保留原文的800亿美元，不换算。",
+      "audio": "audio/2026-12-19-05-ft-amodei-people-of-year/009.mp3"
+    },
+    {
+      "en": "Its shares have risen by 66 percent since it went public.",
+      "zh": "自上市以来，其股价已累计上涨66%。",
+      "words": {
+        "percent": {
+          "zh": "百分之",
+          "pos": "n."
+        }
+      },
+      "explanation": "went public 意为上市。",
+      "audio": "audio/2026-12-19-05-ft-amodei-people-of-year/010.mp3"
+    },
+    {
+      "en": "The siblings also pushed for laws to control AI.",
+      "zh": "这对兄妹还推动立法来监管人工智能。",
+      "words": {
+        "pushed": {
+          "zh": "推动；呼吁",
+          "pos": "v."
+        }
+      },
+      "explanation": "原文提到他们呼吁通过立法来控制 AI。",
+      "audio": "audio/2026-12-19-05-ft-amodei-people-of-year/011.mp3"
+    },
+    {
+      "en": "They say their main goal is to make AI safe for humanity.",
+      "zh": "他们表示主要目标是让人工智能对人类安全。",
+      "words": {
+        "goal": {
+          "zh": "目标",
+          "pos": "n."
+        }
+      },
+      "explanation": "说明 Anthropic 联合创始人反复强调的安全目标。",
+      "audio": "audio/2026-12-19-05-ft-amodei-people-of-year/012.mp3"
+    }
+  ]
+}

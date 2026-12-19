@@ -1,0 +1,138 @@
+{
+  "title": "20261219 China Postgraduate Exam Opens With 3.47M",
+  "pronunciation": {},
+  "sentences": [
+    {
+      "en": "China's 2027 national postgraduate entrance exam began on December 19.",
+      "zh": "中国2027年全国硕士研究生招生考试于12月19日开始。",
+      "words": {
+        "national": {
+          "zh": "全国的",
+          "pos": "adj."
+        },
+        "postgraduate": {
+          "zh": "研究生",
+          "pos": "adj./n."
+        }
+      },
+      "explanation": "来源：教育部（央视网），2026-12-19\n2027年全国硕士研究生招生考试初试于12月19日至20日举行。",
+      "audio": "audio/2026-12-19-06-china-postgraduate-exam/001.mp3"
+    },
+    {
+      "en": "A total of 3.47 million people registered for the exam.",
+      "zh": "共有347万人报名参加这场考试。",
+      "words": {
+        "registered": {
+          "zh": "报名",
+          "pos": "v."
+        }
+      },
+      "explanation": "报名人数为347万。",
+      "audio": "audio/2026-12-19-06-china-postgraduate-exam/002.mp3"
+    },
+    {
+      "en": "The exam has more than 2,400 test centers and 120,000 rooms.",
+      "zh": "考试共设2400多个考点和12万个考场。",
+      "words": {
+        "centers": {
+          "zh": "考点",
+          "pos": "n."
+        }
+      },
+      "explanation": "数字保留原文写法。",
+      "audio": "audio/2026-12-19-06-china-postgraduate-exam/003.mp3"
+    },
+    {
+      "en": "The first stage lasts two days, December 19 and 20.",
+      "zh": "初试持续两天，即12月19日和20日。",
+      "words": {
+        "stage": {
+          "zh": "阶段",
+          "pos": "n."
+        }
+      },
+      "explanation": "first stage 指初试阶段。",
+      "audio": "audio/2026-12-19-06-china-postgraduate-exam/004.mp3"
+    },
+    {
+      "en": "On December 19, students took politics or management tests.",
+      "zh": "12月19日，考生参加了思想政治理论或管理类综合能力考试。",
+      "words": {
+        "politics": {
+          "zh": "政治",
+          "pos": "n."
+        }
+      },
+      "explanation": "原文科目为思想政治理论或管理类综合能力。",
+      "audio": "audio/2026-12-19-06-china-postgraduate-exam/005.mp3"
+    },
+    {
+      "en": "They will take foreign language tests in the afternoon.",
+      "zh": "他们将在下午参加外国语考试。",
+      "words": {
+        "foreign": {
+          "zh": "外国的",
+          "pos": "adj."
+        }
+      },
+      "explanation": "12月19日下午考外国语。",
+      "audio": "audio/2026-12-19-06-china-postgraduate-exam/006.mp3"
+    },
+    {
+      "en": "The Ministry of Education said it would strengthen checks for cheating devices.",
+      "zh": "教育部表示将加强对作弊设备的检测。",
+      "words": {
+        "cheating": {
+          "zh": "作弊",
+          "pos": "n."
+        },
+        "devices": {
+          "zh": "设备",
+          "pos": "n."
+        }
+      },
+      "explanation": "教育部要求各地严厉打击考试舞弊行为。",
+      "shot": "shots/2026-12-19-06-china-postgraduate-exam/007.jpg",
+      "audio": "audio/2026-12-19-06-china-postgraduate-exam/007.mp3"
+    },
+    {
+      "en": "It will also stop students from using AI, or artificial intelligence, to cheat.",
+      "zh": "它还将防止考生利用人工智能（AI）作弊。",
+      "words": {
+        "cheat": {
+          "zh": "作弊",
+          "pos": "v."
+        }
+      },
+      "explanation": "原文提到严防利用 AI 大模型实施作弊。",
+      "shot": "shots/2026-12-19-06-china-postgraduate-exam/007.jpg",
+      "audio": "audio/2026-12-19-06-china-postgraduate-exam/008.mp3"
+    },
+    {
+      "en": "The written exam results will be released by the end of January 2027.",
+      "zh": "笔试成绩将在2027年1月底前公布。",
+      "words": {
+        "released": {
+          "zh": "公布",
+          "pos": "v."
+        }
+      },
+      "explanation": "原文称初试成绩预计2027年1月底前发布。",
+      "shot": "shots/2026-12-19-06-china-postgraduate-exam/009.jpg",
+      "audio": "audio/2026-12-19-06-china-postgraduate-exam/009.mp3"
+    },
+    {
+      "en": "Candidates can check their scores before the Spring Festival.",
+      "zh": "考生可在春节前查询成绩。",
+      "words": {
+        "candidates": {
+          "zh": "考生",
+          "pos": "n."
+        }
+      },
+      "explanation": "按目前政策安排，考生春节前可查分。",
+      "shot": "shots/2026-12-19-06-china-postgraduate-exam/009.jpg",
+      "audio": "audio/2026-12-19-06-china-postgraduate-exam/010.mp3"
+    }
+  ]
+}
