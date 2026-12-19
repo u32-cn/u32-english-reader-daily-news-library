@@ -525,7 +525,17 @@
       "title": "20261220 Xiamen University Opens AI School",
       "level": "B1",
       "file": "2026-12-20-02-xiamen-university-ai-school.json"
+    },
+    {
+      "title": "20261220 Bangladesh Clashes Kill Five",
+      "level": "B1",
+      "file": "2026-12-20-03-bangladesh-hasina-clashes.json"
+    },
+    {
+      "title": "20261220 Chile Halts Anglo American Copper Mine",
+      "level": "B1",
+      "file": "2026-12-20-04-chile-anglo-american-copper-mine.json"
     }
   ],
-  "articleCount": 105
+  "articleCount": 107
 }

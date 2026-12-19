@@ -1,0 +1,143 @@
+{
+  "title": "20261220 Bangladesh Clashes Kill Five",
+  "pronunciation": {
+    "sheikh hasina": "shaykh hah-see-nah",
+    "gopalganj": "goh-pahl-gunj",
+    "madaripur": "mah-dah-ree-poor",
+    "prothom alo": "proh-thom ah-loh",
+    "tarique rahman": "tah-reek rah-mahn"
+  },
+  "sentences": [
+    {
+      "en": "Bangladesh security forces clashed with supporters of former Prime Minister Sheikh Hasina on Saturday.",
+      "zh": "孟加拉国安全部队周六与前总理谢赫·哈西娜的支持者发生冲突。",
+      "words": {
+        "clashed": {
+          "zh": "发生冲突",
+          "pos": "v."
+        },
+        "supporters": {
+          "zh": "支持者",
+          "pos": "n."
+        }
+      },
+      "explanation": "来源：美联社（AP News），2026-12-20\n孟加拉国安全部队与流亡前总理哈西娜的支持者在周六爆发冲突，此时哈西娜可能在本月返回国内，局势紧张。",
+      "audio": "audio/2026-12-20-03-bangladesh-hasina-clashes/001.mp3"
+    },
+    {
+      "en": "The clashes left at least five people dead and more than 60 injured.",
+      "zh": "冲突造成至少 5 人死亡、60 多人受伤。",
+      "words": {
+        "injured": {
+          "zh": "受伤的",
+          "pos": "adj."
+        }
+      },
+      "audio": "audio/2026-12-20-03-bangladesh-hasina-clashes/002.mp3"
+    },
+    {
+      "en": "Many of the injured had gunshot wounds, according to reports.",
+      "zh": "据报道，许多伤者带有枪伤。",
+      "words": {
+        "gunshot": {
+          "zh": "枪击的",
+          "pos": "adj."
+        }
+      },
+      "audio": "audio/2026-12-20-03-bangladesh-hasina-clashes/003.mp3"
+    },
+    {
+      "en": "The fighting broke out in Gopalganj and nearby Madaripur.",
+      "zh": "冲突发生在戈帕尔甘杰和附近的马达里普尔。",
+      "words": {
+        "broke out": {
+          "zh": "爆发",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-20-03-bangladesh-hasina-clashes/004.mp3"
+    },
+    {
+      "en": "Protesters blocked highways to support her plan to return from India.",
+      "zh": "抗议者封锁公路，支持她从印度回国的计划。",
+      "words": {},
+      "audio": "audio/2026-12-20-03-bangladesh-hasina-clashes/005.mp3"
+    },
+    {
+      "en": "The daily Prothom Alo said security forces opened fire to disperse them.",
+      "zh": "《第一缕阳光》日报称，安全部队开火驱散抗议者。",
+      "words": {
+        "disperse": {
+          "zh": "驱散",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-20-03-bangladesh-hasina-clashes/006.mp3"
+    },
+    {
+      "en": "It reported five deaths and 61 injuries in two separate incidents.",
+      "zh": "该报报道，两起独立事件造成 5 人死亡、61 人受伤。",
+      "words": {
+        "incidents": {
+          "zh": "事件",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-20-03-bangladesh-hasina-clashes/007.mp3"
+    },
+    {
+      "en": "Violence since Hasina said in November she would return has killed at least 17 people.",
+      "zh": "自哈西娜 11 月表示将回国以来，暴力事件已造成至少 17 人死亡。",
+      "words": {
+        "violence": {
+          "zh": "暴力",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-20-03-bangladesh-hasina-clashes/008.mp3"
+    },
+    {
+      "en": "Hasina faces a death sentence over a crackdown on a 2024 uprising.",
+      "zh": "哈西娜因镇压 2024 年的一场大规模抗议而被判处死刑。",
+      "words": {
+        "sentence": {
+          "zh": "判决，刑罚",
+          "pos": "n."
+        },
+        "uprising": {
+          "zh": "起义，暴动",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-20-03-bangladesh-hasina-clashes/009.mp3"
+    },
+    {
+      "en": "That uprising ended her 15-year rule in August 2024.",
+      "zh": "那场抗议运动于 2024 年 8 月结束了她的 15 年执政。",
+      "words": {},
+      "audio": "audio/2026-12-20-03-bangladesh-hasina-clashes/010.mp3"
+    },
+    {
+      "en": "She fled to India, and the government now wants her extradited.",
+      "zh": "她逃往印度，政府现在希望将她引渡回国。",
+      "words": {
+        "extradited": {
+          "zh": "引渡",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-20-03-bangladesh-hasina-clashes/011.mp3"
+    },
+    {
+      "en": "Prime Minister Tarique Rahman's government has also refused to issue her a passport.",
+      "zh": "总理塔里克·拉赫曼的政府也拒绝为她签发护照。",
+      "words": {
+        "passport": {
+          "zh": "护照",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-20-03-bangladesh-hasina-clashes/012.mp3"
+    }
+  ]
+}

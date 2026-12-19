@@ -1,0 +1,138 @@
+{
+  "title": "20261220 Chile Halts Anglo American Copper Mine",
+  "pronunciation": {
+    "anglo american": "ang-gloh uh-mer-i-kun",
+    "los bronces": "lohs bron-ses",
+    "andina": "an-dee-nah",
+    "mapocho": "mah-poh-choh",
+    "santiago": "san-tee-ah-goh"
+  },
+  "sentences": [
+    {
+      "en": "Chile has ordered Anglo American to halt its Los Bronces copper mine for 10 days.",
+      "zh": "智利已下令英美资源集团将其洛斯布龙塞斯铜矿停产 10 天。",
+      "words": {
+        "halt": {
+          "zh": "停止",
+          "pos": "v."
+        }
+      },
+      "explanation": "来源：环球市场播报（新浪财经），2026-12-20\n智利环境监管机构因洛斯布龙塞斯铜矿接连发生泄漏事故，下令其停产 10 天。",
+      "audio": "audio/2026-12-20-04-chile-anglo-american-copper-mine/001.mp3"
+    },
+    {
+      "en": "The environmental regulator issued the order on Saturday, the report said.",
+      "zh": "报道称，这家环境监管机构于周六发布了该命令。",
+      "words": {
+        "regulator": {
+          "zh": "监管机构",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-20-04-chile-anglo-american-copper-mine/002.mp3"
+    },
+    {
+      "en": "The mine is in the mountains near the capital, Santiago.",
+      "zh": "该矿位于首都圣地亚哥附近的山中。",
+      "words": {},
+      "audio": "audio/2026-12-20-04-chile-anglo-american-copper-mine/003.mp3"
+    },
+    {
+      "en": "The order followed repeated leaks that polluted drinking water in the capital.",
+      "zh": "此前多次泄漏污染了首都的饮用水，停产令随后下达。",
+      "words": {
+        "leaks": {
+          "zh": "泄漏",
+          "pos": "n."
+        },
+        "polluted": {
+          "zh": "污染",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-20-04-chile-anglo-american-copper-mine/004.mp3"
+    },
+    {
+      "en": "The latest leak sent acidic liquid into a tributary of the Mapocho River.",
+      "zh": "最新一次泄漏使酸性液体流入马波乔河的一条支流。",
+      "words": {
+        "acidic": {
+          "zh": "酸性的",
+          "pos": "adj."
+        },
+        "tributary": {
+          "zh": "支流",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-20-04-chile-anglo-american-copper-mine/005.mp3"
+    },
+    {
+      "en": "The liquid carried large amounts of metals, the regulator said.",
+      "zh": "监管机构称，这种液体含有大量金属。",
+      "words": {
+        "metals": {
+          "zh": "金属",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-20-04-chile-anglo-american-copper-mine/006.mp3"
+    },
+    {
+      "en": "Anglo American blamed unusually fast melting snow in the Andes.",
+      "zh": "英美资源集团将事故归咎于安第斯山脉积雪异常快速融化。",
+      "words": {
+        "blamed": {
+          "zh": "归咎于",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-20-04-chile-anglo-american-copper-mine/007.mp3"
+    },
+    {
+      "en": "The company said the El Niño weather pattern caused the rapid snowmelt.",
+      "zh": "该公司称，厄尔尼诺天气现象导致了积雪快速融化。",
+      "words": {
+        "snowmelt": {
+          "zh": "融雪",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-20-04-chile-anglo-american-copper-mine/008.mp3"
+    },
+    {
+      "en": "It said the snowmelt put pressure on its systems for preventing leaks.",
+      "zh": "该公司表示，融雪给其防泄漏系统带来了压力。",
+      "words": {},
+      "audio": "audio/2026-12-20-04-chile-anglo-american-copper-mine/009.mp3"
+    },
+    {
+      "en": "Anglo American and Chile's state copper company plan to combine Los Bronces with Andina.",
+      "zh": "英美资源集团和智利国家铜业公司计划将洛斯布龙塞斯与安迪纳合并。",
+      "words": {
+        "combine": {
+          "zh": "合并",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-20-04-chile-anglo-american-copper-mine/010.mp3"
+    },
+    {
+      "en": "Los Bronces produced about 165,000 tonnes of copper last year.",
+      "zh": "洛斯布龙塞斯去年生产了约 16.5 万吨铜。",
+      "words": {},
+      "audio": "audio/2026-12-20-04-chile-anglo-american-copper-mine/011.mp3"
+    },
+    {
+      "en": "The report said the order added to concerns about global copper supply.",
+      "zh": "报道称，这一命令加剧了市场对全球铜供应的担忧。",
+      "words": {
+        "supply": {
+          "zh": "供应",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-20-04-chile-anglo-american-copper-mine/012.mp3"
+    }
+  ]
+}
