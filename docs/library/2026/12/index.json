@@ -505,7 +505,17 @@
       "title": "20261219 China Postgraduate Exam Opens With 3.47M",
       "level": "B1",
       "file": "2026-12-19-06-china-postgraduate-exam.json"
+    },
+    {
+      "title": "20261219 US Judge Orders Broader Tariff Refunds",
+      "level": "B1",
+      "file": "2026-12-19-07-us-tariff-refunds.json"
+    },
+    {
+      "title": "20261219 China Power Use Rises 4.3 Percent",
+      "level": "B1",
+      "file": "2026-12-19-08-china-november-power-use.json"
     }
   ],
-  "articleCount": 101
+  "articleCount": 103
 }

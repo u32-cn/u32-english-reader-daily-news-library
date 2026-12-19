@@ -1,0 +1,128 @@
+{
+  "title": "20261219 China Power Use Rises 4.3 Percent",
+  "pronunciation": {},
+  "sentences": [
+    {
+      "en": "China's November electricity use rose 4.3 percent from a year earlier.",
+      "zh": "11 月份，中国全社会用电量同比增长 4.3%。",
+      "words": {
+        "electricity": {
+          "zh": "电力，用电量",
+          "pos": "n."
+        }
+      },
+      "explanation": "来源：国家能源局（中国新闻网），2026-12-19\n国家能源局 12 月 19 日发布 11 月份全社会用电量数据，增速为下半年来最高。",
+      "audio": "audio/2026-12-19-08-china-november-power-use/001.mp3"
+    },
+    {
+      "en": "The National Energy Administration released the data on December 19.",
+      "zh": "国家能源局于 12 月 19 日发布了这些数据。",
+      "words": {
+        "released": {
+          "zh": "发布，公布",
+          "pos": "v."
+        },
+        "data": {
+          "zh": "数据",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-19-08-china-november-power-use/002.mp3"
+    },
+    {
+      "en": "Total electricity use reached 872 billion kilowatt-hours, it said.",
+      "zh": "数据显示，全社会用电量达到 8720 亿千瓦时。",
+      "words": {
+        "reached": {
+          "zh": "达到",
+          "pos": "v."
+        },
+        "kilowatt-hours": {
+          "zh": "千瓦时",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-19-08-china-november-power-use/003.mp3"
+    },
+    {
+      "en": "This was the highest growth in the second half of the year.",
+      "zh": "这是今年下半年以来的最高增速。",
+      "words": {
+        "growth": {
+          "zh": "增长，增速",
+          "pos": "n."
+        }
+      },
+      "explanation": "这一增速较 9 月、10 月分别提高 3.1 和 2.8 个百分点。",
+      "audio": "audio/2026-12-19-08-china-november-power-use/004.mp3"
+    },
+    {
+      "en": "Service industries used 11.7 percent more electricity, reaching 171.4 billion kilowatt-hours.",
+      "zh": "第三产业用电量同比增长 11.7%，达到 1714 亿千瓦时。",
+      "words": {
+        "industries": {
+          "zh": "行业，产业",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-19-08-china-november-power-use/005.mp3"
+    },
+    {
+      "en": "Charging and battery-swapping services used 67.2 percent more electricity.",
+      "zh": "充换电服务业用电量同比增长 67.2%。",
+      "words": {
+        "battery-swapping": {
+          "zh": "换电",
+          "pos": "n."
+        }
+      },
+      "shot": "shots/2026-12-19-08-china-november-power-use/006.jpg",
+      "audio": "audio/2026-12-19-08-china-november-power-use/006.mp3"
+    },
+    {
+      "en": "Internet data services used 36.3 percent more electricity.",
+      "zh": "互联网数据服务用电量同比增长 36.3%。",
+      "words": {},
+      "audio": "audio/2026-12-19-08-china-november-power-use/007.mp3"
+    },
+    {
+      "en": "Household electricity use rose 6.3 percent to 112.4 billion kilowatt-hours.",
+      "zh": "城乡居民生活用电量同比增长 6.3%，达到 1124 亿千瓦时。",
+      "words": {
+        "household": {
+          "zh": "家庭的，居民生活的",
+          "pos": "adj."
+        }
+      },
+      "audio": "audio/2026-12-19-08-china-november-power-use/008.mp3"
+    },
+    {
+      "en": "High-tech and equipment manufacturers used 7.3 percent more electricity.",
+      "zh": "高技术及装备制造业用电量同比增长 7.3%。",
+      "words": {
+        "manufacturers": {
+          "zh": "制造商，制造业企业",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-19-08-china-november-power-use/009.mp3"
+    },
+    {
+      "en": "In the first 11 months, total electricity use reached 9,816.2 billion kilowatt-hours.",
+      "zh": "1 至 11 月，全社会用电量累计达到 98162 亿千瓦时。",
+      "words": {},
+      "audio": "audio/2026-12-19-08-china-november-power-use/010.mp3"
+    },
+    {
+      "en": "It rose 3.7 percent from a year earlier, the administration said.",
+      "zh": "国家能源局表示，这一数字同比增长 3.7%。",
+      "words": {
+        "administration": {
+          "zh": "管理局，政府机构",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-19-08-china-november-power-use/011.mp3"
+    }
+  ]
+}

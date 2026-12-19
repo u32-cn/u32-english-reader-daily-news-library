@@ -1,0 +1,140 @@
+{
+  "title": "20261219 US Judge Orders Broader Tariff Refunds",
+  "pronunciation": {},
+  "sentences": [
+    {
+      "en": "A U.S. judge ruled on December 18 on tariff refunds.",
+      "zh": "美国一名法官于 12 月 18 日就关税退款作出裁决。",
+      "words": {
+        "ruled": {
+          "zh": "裁决，裁定",
+          "pos": "v."
+        }
+      },
+      "explanation": "来源：新华社（新华网），2026-12-19\n美国国际贸易法院一名法官就一项关税退款集体诉讼案作出裁决。",
+      "audio": "audio/2026-12-19-07-us-tariff-refunds/001.mp3"
+    },
+    {
+      "en": "The U.S. Court of International Trade handled the class-action case.",
+      "zh": "美国国际贸易法院审理了这起集体诉讼案。",
+      "words": {
+        "class-action": {
+          "zh": "集体诉讼的",
+          "pos": "adj."
+        }
+      },
+      "audio": "audio/2026-12-19-07-us-tariff-refunds/002.mp3"
+    },
+    {
+      "en": "It ordered U.S. Customs and Border Protection to refund affected importers.",
+      "zh": "法院命令美国海关与边境保护局向受影响的进口商退款。",
+      "words": {
+        "ordered": {
+          "zh": "命令，责令",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-19-07-us-tariff-refunds/003.mp3"
+    },
+    {
+      "en": "The lawsuit may involve refunds of more than $30 billion.",
+      "zh": "这起诉讼涉及的退款金额可能超过 300 亿美元。",
+      "words": {},
+      "audio": "audio/2026-12-19-07-us-tariff-refunds/004.mp3"
+    },
+    {
+      "en": "The government should update its electronic refund system within 60 days.",
+      "zh": "联邦政府应在 60 天内更新电子退款系统。",
+      "words": {
+        "electronic": {
+          "zh": "电子的",
+          "pos": "adj."
+        }
+      },
+      "audio": "audio/2026-12-19-07-us-tariff-refunds/005.mp3"
+    },
+    {
+      "en": "The court should then publish a refund-application notice within 30 days.",
+      "zh": "法院随后应在 30 天内发布接收退款申请的公告。",
+      "words": {
+        "notice": {
+          "zh": "公告，通知",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-19-07-us-tariff-refunds/006.mp3"
+    },
+    {
+      "en": "The class includes importers who paid tariffs under the International Emergency Economic Powers Act.",
+      "zh": "该集体诉讼包括已根据《国际紧急经济权力法》缴纳关税的进口商。",
+      "words": {
+        "importers": {
+          "zh": "进口商",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-19-07-us-tariff-refunds/007.mp3"
+    },
+    {
+      "en": "These importers did not file separate refund lawsuits.",
+      "zh": "这些进口商没有单独提起退款诉讼。",
+      "words": {
+        "separate": {
+          "zh": "单独的，另外的",
+          "pos": "adj."
+        }
+      },
+      "audio": "audio/2026-12-19-07-us-tariff-refunds/008.mp3"
+    },
+    {
+      "en": "The ruling does not cover small-parcel tax exemptions.",
+      "zh": "该裁决不涉及小额包裹免税待遇问题。",
+      "words": {
+        "exemptions": {
+          "zh": "豁免，免税",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-19-07-us-tariff-refunds/009.mp3"
+    },
+    {
+      "en": "The judge said the government may appeal and seek a pause.",
+      "zh": "法官表示，政府可能提起上诉并要求暂停执行。",
+      "words": {
+        "appeal": {
+          "zh": "上诉",
+          "pos": "v."
+        },
+        "pause": {
+          "zh": "暂停",
+          "pos": "n."
+        }
+      },
+      "explanation": "法官还表示，国际贸易法院倾向于不同意暂停执行裁决。",
+      "audio": "audio/2026-12-19-07-us-tariff-refunds/010.mp3"
+    },
+    {
+      "en": "In February, the Supreme Court ruled the law did not authorize these tariffs.",
+      "zh": "今年 2 月，美国最高法院裁定该法律未授权征收这些关税。",
+      "words": {
+        "authorize": {
+          "zh": "授权",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-19-07-us-tariff-refunds/011.mp3"
+    },
+    {
+      "en": "By November 24, it had refunded about $130 billion in tariffs and interest.",
+      "zh": "截至 11 月 24 日，联邦政府已完成约 1300 亿美元关税和利息的退还。",
+      "words": {
+        "interest": {
+          "zh": "利息",
+          "pos": "n."
+        }
+      },
+      "explanation": "美国海关与边境保护局于 4 月 20 日启动第一阶段退款工作。",
+      "audio": "audio/2026-12-19-07-us-tariff-refunds/012.mp3"
+    }
+  ]
+}
