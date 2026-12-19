@@ -1,0 +1,138 @@
+{
+  "title": "20261220 Xiamen University Opens AI School",
+  "pronunciation": {
+    "xiamen": "shyah-mun",
+    "ji rongrong": "jee rong-rong"
+  },
+  "sentences": [
+    {
+      "en": "Xiamen University established its new AI, or artificial intelligence, school on December 19.",
+      "zh": "厦门大学于 12 月 19 日正式成立新的人工智能学院。",
+      "words": {
+        "established": {
+          "zh": "成立，设立",
+          "pos": "v."
+        }
+      },
+      "explanation": "来源：厦门日报（澎湃新闻），2026-12-19\n厦门大学人工智能学院在原人工智能研究院和信息学院人工智能系基础上组建，旨在更好培养人工智能创新人才。",
+      "shot": "shots/2026-12-20-02-xiamen-university-ai-school/001.jpg",
+      "audio": "audio/2026-12-20-02-xiamen-university-ai-school/001.mp3"
+    },
+    {
+      "en": "It was formed from the university's AI research institute and AI department.",
+      "zh": "该学院由厦门大学人工智能研究院和人工智能系组建而成。",
+      "words": {
+        "formed": {
+          "zh": "组建，形成",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-20-02-xiamen-university-ai-school/002.mp3"
+    },
+    {
+      "en": "It aims to better train AI innovation talent, the university said.",
+      "zh": "校方表示，学院旨在更好地培养人工智能创新人才。",
+      "words": {
+        "aims": {
+          "zh": "旨在，目的是",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-20-02-xiamen-university-ai-school/003.mp3"
+    },
+    {
+      "en": "The school has three departments and one public teaching center.",
+      "zh": "学院下设三个系和一个公共教学中心。",
+      "words": {
+        "departments": {
+          "zh": "系，部门",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-20-02-xiamen-university-ai-school/004.mp3"
+    },
+    {
+      "en": "They cover AI, intelligent interdisciplinary science and intelligent engineering.",
+      "zh": "它们涵盖人工智能、智能交叉科学和智能工程。",
+      "words": {
+        "interdisciplinary": {
+          "zh": "交叉学科的",
+          "pos": "adj."
+        }
+      },
+      "audio": "audio/2026-12-20-02-xiamen-university-ai-school/005.mp3"
+    },
+    {
+      "en": "Ji Rongrong, assistant to the university president, is the new dean.",
+      "zh": "厦门大学校长助理纪荣嵘出任新学院院长。",
+      "words": {
+        "dean": {
+          "zh": "院长",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-20-02-xiamen-university-ai-school/006.mp3"
+    },
+    {
+      "en": "The school will use AI to support the university's strong disciplines.",
+      "zh": "学院将用人工智能底座赋能学校优势学科。",
+      "words": {
+        "disciplines": {
+          "zh": "学科",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-20-02-xiamen-university-ai-school/007.mp3"
+    },
+    {
+      "en": "It will also work with Fujian's strong industries to drive AI innovation.",
+      "zh": "学院还将面向福建优势产业，推动人工智能产业创新。",
+      "words": {
+        "industries": {
+          "zh": "产业，行业",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-20-02-xiamen-university-ai-school/008.mp3"
+    },
+    {
+      "en": "Xiamen University set up an AI and computer application institute in 1988.",
+      "zh": "厦门大学于 1988 年成立人工智能与计算机应用研究所。",
+      "words": {
+        "institute": {
+          "zh": "研究所",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-20-02-xiamen-university-ai-school/009.mp3"
+    },
+    {
+      "en": "It set up an AI research institute in 2020.",
+      "zh": "该校于 2020 年组建人工智能研究院。",
+      "words": {},
+      "audio": "audio/2026-12-20-02-xiamen-university-ai-school/010.mp3"
+    },
+    {
+      "en": "In the 2026 CSRankings AI list, the university ranked 31st globally.",
+      "zh": "在 2026 CSRankings 人工智能领域排名中，该校位列全球第 31 位。",
+      "words": {
+        "ranked": {
+          "zh": "排名",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-20-02-xiamen-university-ai-school/011.mp3"
+    },
+    {
+      "en": "That was the university's best result on the list.",
+      "zh": "这是该校在该榜单上的历史最佳成绩。",
+      "words": {
+        "result": {
+          "zh": "成绩，结果",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-20-02-xiamen-university-ai-school/012.mp3"
+    }
+  ]
+}

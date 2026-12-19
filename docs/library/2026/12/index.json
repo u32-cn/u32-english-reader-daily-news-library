@@ -515,7 +515,17 @@
       "title": "20261219 China Power Use Rises 4.3 Percent",
       "level": "B1",
       "file": "2026-12-19-08-china-november-power-use.json"
+    },
+    {
+      "title": "20261220 WAICO Council Holds First Meeting",
+      "level": "B1",
+      "file": "2026-12-20-01-waico-first-council.json"
+    },
+    {
+      "title": "20261220 Xiamen University Opens AI School",
+      "level": "B1",
+      "file": "2026-12-20-02-xiamen-university-ai-school.json"
     }
   ],
-  "articleCount": 103
+  "articleCount": 105
 }

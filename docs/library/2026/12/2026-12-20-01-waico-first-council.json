@@ -1,0 +1,135 @@
+{
+  "title": "20261220 WAICO Council Holds First Meeting",
+  "pronunciation": {
+    "waico": "way-koh",
+    "ma chaoxu": "ma chao-shu",
+    "chen jie": "chen jyeh"
+  },
+  "sentences": [
+    {
+      "en": "The World AI, or artificial intelligence, Cooperation Organization held its first council meeting.",
+      "zh": "世界人工智能合作组织举行了首次理事会会议。",
+      "words": {
+        "council": {
+          "zh": "理事会",
+          "pos": "n."
+        }
+      },
+      "explanation": "来源：外交部（外交部网站），2026-12-19\n世界人工智能合作组织理事会首次全体会议 12 月 19 日在上海举行，标志该组织正式投入实体化运行。",
+      "audio": "audio/2026-12-20-01-waico-first-council/001.mp3"
+    },
+    {
+      "en": "The meeting took place in Shanghai on December 19.",
+      "zh": "会议于 12 月 19 日在上海举行。",
+      "words": {},
+      "audio": "audio/2026-12-20-01-waico-first-council/002.mp3"
+    },
+    {
+      "en": "Vice Foreign Minister Ma Chaoxu is the council's chairperson.",
+      "zh": "外交部副部长马朝旭担任理事会主席。",
+      "words": {
+        "chairperson": {
+          "zh": "主席",
+          "pos": "n."
+        }
+      },
+      "shot": "shots/2026-12-20-01-waico-first-council/003.jpg",
+      "audio": "audio/2026-12-20-01-waico-first-council/003.mp3"
+    },
+    {
+      "en": "He chaired the meeting, the Ministry of Foreign Affairs said.",
+      "zh": "外交部表示，他主持了这次会议。",
+      "words": {
+        "chaired": {
+          "zh": "主持",
+          "pos": "v."
+        }
+      },
+      "shot": "shots/2026-12-20-01-waico-first-council/003.jpg",
+      "audio": "audio/2026-12-20-01-waico-first-council/004.mp3"
+    },
+    {
+      "en": "About 300 representatives from the founding member countries attended.",
+      "zh": "来自各创始成员国的约 300 名代表出席会议。",
+      "words": {
+        "representatives": {
+          "zh": "代表",
+          "pos": "n."
+        }
+      },
+      "shot": "shots/2026-12-20-01-waico-first-council/005.jpg",
+      "audio": "audio/2026-12-20-01-waico-first-council/005.mp3"
+    },
+    {
+      "en": "The meeting approved the council's rules of procedure and other documents.",
+      "zh": "会议审议通过了理事会议事规则等文件。",
+      "words": {
+        "approved": {
+          "zh": "批准，通过",
+          "pos": "v."
+        }
+      },
+      "shot": "shots/2026-12-20-01-waico-first-council/005.jpg",
+      "audio": "audio/2026-12-20-01-waico-first-council/006.mp3"
+    },
+    {
+      "en": "It also approved work and financial rules for the secretariat.",
+      "zh": "会议还通过了秘书处工作条例和财务条例。",
+      "words": {
+        "secretariat": {
+          "zh": "秘书处",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-20-01-waico-first-council/007.mp3"
+    },
+    {
+      "en": "Chen Jie was appointed as the organization's first secretary-general.",
+      "zh": "陈杰被任命为该组织首任秘书长。",
+      "words": {
+        "secretary-general": {
+          "zh": "秘书长",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-20-01-waico-first-council/008.mp3"
+    },
+    {
+      "en": "Representatives discussed AI development and governance and the group's 2027 work.",
+      "zh": "代表们围绕人工智能发展和治理形势及该组织 2027 年工作进行了交流。",
+      "words": {
+        "governance": {
+          "zh": "治理",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-20-01-waico-first-council/009.mp3"
+    },
+    {
+      "en": "They exchanged views on the organization's work for 2027.",
+      "zh": "他们就该组织 2027 年的工作交换了意见。",
+      "words": {
+        "exchanged": {
+          "zh": "交换",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-20-01-waico-first-council/010.mp3"
+    },
+    {
+      "en": "The meeting marked the organization's formal entry into substantive operation.",
+      "zh": "此次会议标志着该组织正式投入实体化运行。",
+      "words": {
+        "substantive": {
+          "zh": "实质性的",
+          "pos": "adj."
+        },
+        "operation": {
+          "zh": "运行，运作",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-20-01-waico-first-council/011.mp3"
+    }
+  ]
+}
