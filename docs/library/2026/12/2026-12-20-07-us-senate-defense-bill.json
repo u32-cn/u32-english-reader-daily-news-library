@@ -1,0 +1,106 @@
+{
+  "title": "20261220 US Senate Blocks Defense Bill",
+  "pronunciation": {},
+  "sentences": [
+    {
+      "en": "The U.S. Senate voted against advancing a major defense bill on December 20.",
+      "zh": "美国参议院 12 月 20 日投票，未能推进一项重要的国防法案。",
+      "words": {
+        "advancing": {
+          "zh": "推进",
+          "pos": "v."
+        },
+        "defense": {
+          "zh": "国防",
+          "pos": "n."
+        }
+      },
+      "explanation": "来源：新华社（新华网），2026-12-20\n美国参议院就 2027 财年国防授权法案进行程序性投票，法案未获通过。",
+      "audio": "audio/2026-12-20-07-us-senate-defense-bill/001.mp3"
+    },
+    {
+      "en": "The bill is the National Defense Authorization Act for fiscal year 2027.",
+      "zh": "这项法案是 2027 财年《国防授权法案》。",
+      "words": {
+        "fiscal": {
+          "zh": "财政的",
+          "pos": "adj."
+        }
+      },
+      "audio": "audio/2026-12-20-07-us-senate-defense-bill/002.mp3"
+    },
+    {
+      "en": "The bill is worth 1.15 trillion U.S. dollars.",
+      "zh": "该法案总额达 1.15 万亿美元。",
+      "words": {
+        "worth": {
+          "zh": "价值，总计",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-20-07-us-senate-defense-bill/003.mp3"
+    },
+    {
+      "en": "The December 20 vote was a procedural vote on the bill.",
+      "zh": "12 月 20 日的投票是针对该法案的程序性投票。",
+      "words": {
+        "procedural": {
+          "zh": "程序的",
+          "pos": "adj."
+        }
+      },
+      "audio": "audio/2026-12-20-07-us-senate-defense-bill/004.mp3"
+    },
+    {
+      "en": "The result was 56 votes in favor and 42 against.",
+      "zh": "投票结果为 56 票赞成、42 票反对。",
+      "words": {
+        "favor": {
+          "zh": "赞成",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-20-07-us-senate-defense-bill/005.mp3"
+    },
+    {
+      "en": "The bill needed 60 votes in the Senate to move forward.",
+      "zh": "该法案需要参议院 60 票支持才能继续推进。",
+      "words": {},
+      "audio": "audio/2026-12-20-07-us-senate-defense-bill/006.mp3"
+    },
+    {
+      "en": "The U.S. media outlet The Hill reported the result.",
+      "zh": "美国媒体《国会山》日报报道了这一结果。",
+      "words": {},
+      "audio": "audio/2026-12-20-07-us-senate-defense-bill/007.mp3"
+    },
+    {
+      "en": "Earlier this month, the House and Senate released a compromise version.",
+      "zh": "本月上旬，美国会参众两院公布了妥协版本。",
+      "words": {
+        "compromise": {
+          "zh": "妥协",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-20-07-us-senate-defense-bill/008.mp3"
+    },
+    {
+      "en": "The compromise version also totals 1.15 trillion U.S. dollars.",
+      "zh": "妥协版本的总额同样为 1.15 万亿美元。",
+      "words": {},
+      "audio": "audio/2026-12-20-07-us-senate-defense-bill/009.mp3"
+    },
+    {
+      "en": "The bill covers military pay and weapons purchases.",
+      "zh": "该法案涵盖军人薪水和武器采购等开支。",
+      "words": {
+        "purchases": {
+          "zh": "采购，购买",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-20-07-us-senate-defense-bill/010.mp3"
+    }
+  ]
+}

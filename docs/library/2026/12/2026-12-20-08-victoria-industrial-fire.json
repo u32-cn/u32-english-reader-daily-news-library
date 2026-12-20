@@ -1,0 +1,129 @@
+{
+  "title": "20261220 Toxic Smoke From Victoria Industrial Fire",
+  "pronunciation": {},
+  "sentences": [
+    {
+      "en": "A large fire broke out in an industrial area in Australia on December 20.",
+      "zh": "12 月 20 日，澳大利亚一处工业区发生大火。",
+      "words": {},
+      "explanation": "来源：ABC（环球网），2026-12-20\n澳大利亚维多利亚州西北部一处工业区突发大火，产生大量有毒烟雾，消防员正在现场扑救。",
+      "audio": "audio/2026-12-20-08-victoria-industrial-fire/001.mp3"
+    },
+    {
+      "en": "The area is in the north-west of Victoria state.",
+      "zh": "该地区位于维多利亚州西北部。",
+      "words": {
+        "victoria": {
+          "zh": "维多利亚州",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-20-08-victoria-industrial-fire/002.mp3"
+    },
+    {
+      "en": "The fire produced a large amount of toxic smoke.",
+      "zh": "大火产生大量有毒烟雾。",
+      "words": {
+        "toxic": {
+          "zh": "有毒的",
+          "pos": "adj."
+        }
+      },
+      "shot": "shots/2026-12-20-08-victoria-industrial-fire/003.jpg",
+      "audio": "audio/2026-12-20-08-victoria-industrial-fire/003.mp3"
+    },
+    {
+      "en": "About 22 fire trucks and 60 firefighters went to the scene.",
+      "zh": "约 22 辆消防车和 60 名消防员赶赴现场。",
+      "words": {
+        "scene": {
+          "zh": "现场",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-20-08-victoria-industrial-fire/004.mp3"
+    },
+    {
+      "en": "Emergency services received the report just before 13:00 local time.",
+      "zh": "紧急救援部门在当地时间将近 13 时接到报警。",
+      "words": {},
+      "audio": "audio/2026-12-20-08-victoria-industrial-fire/005.mp3"
+    },
+    {
+      "en": "Police asked residents in nearby areas to leave their homes.",
+      "zh": "警方疏散了周边住宅区的居民。",
+      "words": {
+        "residents": {
+          "zh": "居民",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-20-08-victoria-industrial-fire/006.mp3"
+    },
+    {
+      "en": "Officials later lowered the warning level at about 16:15.",
+      "zh": "相关部门随后在 16 时 15 分左右下调了预警级别。",
+      "words": {
+        "warning": {
+          "zh": "预警",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-20-08-victoria-industrial-fire/007.mp3"
+    },
+    {
+      "en": "They asked nearby residents to close windows and doors.",
+      "zh": "他们提醒附近居民关闭门窗。",
+      "words": {},
+      "audio": "audio/2026-12-20-08-victoria-industrial-fire/008.mp3"
+    },
+    {
+      "en": "They also warned people to avoid contact with the smoke.",
+      "zh": "他们还提醒人们避免接触烟雾。",
+      "words": {
+        "avoid": {
+          "zh": "避免",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-20-08-victoria-industrial-fire/009.mp3"
+    },
+    {
+      "en": "Officials worried that the fire may involve hazardous chemicals.",
+      "zh": "有关部门担心火灾可能涉及危险化学品。",
+      "words": {
+        "hazardous": {
+          "zh": "危险的",
+          "pos": "adj."
+        },
+        "chemicals": {
+          "zh": "化学品",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-20-08-victoria-industrial-fire/010.mp3"
+    },
+    {
+      "en": "Some of these chemicals could flow into nearby drains.",
+      "zh": "其中一些有毒化学物质可能流入附近排水沟。",
+      "words": {
+        "drains": {
+          "zh": "排水沟",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-20-08-victoria-industrial-fire/011.mp3"
+    },
+    {
+      "en": "As of 16:15, the fire was still not under control.",
+      "zh": "截至 16 时 15 分，火势仍未得到控制。",
+      "words": {
+        "control": {
+          "zh": "控制",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-20-08-victoria-industrial-fire/012.mp3"
+    }
+  ]
+}

@@ -545,7 +545,17 @@
       "title": "20261220 C919 Opens Shanghai-Macau Route",
       "level": "B1",
       "file": "2026-12-20-06-c919-shanghai-macau-route.json"
+    },
+    {
+      "title": "20261220 US Senate Blocks Defense Bill",
+      "level": "B1",
+      "file": "2026-12-20-07-us-senate-defense-bill.json"
+    },
+    {
+      "title": "20261220 Toxic Smoke From Victoria Industrial Fire",
+      "level": "B1",
+      "file": "2026-12-20-08-victoria-industrial-fire.json"
     }
   ],
-  "articleCount": 109
+  "articleCount": 111
 }
