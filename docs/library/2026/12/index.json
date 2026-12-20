@@ -535,7 +535,17 @@
       "title": "20261220 Chile Halts Anglo American Copper Mine",
       "level": "B1",
       "file": "2026-12-20-04-chile-anglo-american-copper-mine.json"
+    },
+    {
+      "title": "20261220 Man Dies in Australia Garage Blast",
+      "level": "B1",
+      "file": "2026-12-20-05-australia-garage-explosion.json"
+    },
+    {
+      "title": "20261220 C919 Opens Shanghai-Macau Route",
+      "level": "B1",
+      "file": "2026-12-20-06-c919-shanghai-macau-route.json"
     }
   ],
-  "articleCount": 107
+  "articleCount": 109
 }

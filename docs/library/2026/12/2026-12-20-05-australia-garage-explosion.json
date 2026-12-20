@@ -1,0 +1,131 @@
+{
+  "title": "20261220 Man Dies in Australia Garage Blast",
+  "pronunciation": {
+    "southport": "south-port",
+    "drury": "droo-ree"
+  },
+  "sentences": [
+    {
+      "en": "A man has died after a garage explosion in Southport, Australia.",
+      "zh": "澳大利亚绍斯波特一处车库发生爆炸，一名男子死亡。",
+      "words": {
+        "garage": {
+          "zh": "车库",
+          "pos": "n."
+        }
+      },
+      "explanation": "来源：NewsWire（PerthNow），2026-12-20\n澳大利亚昆士兰州黄金海岸绍斯波特一处民宅车库发生爆炸，造成一名男子死亡、其妻子重伤。",
+      "shot": "shots/2026-12-20-05-australia-garage-explosion/001.jpg",
+      "audio": "audio/2026-12-20-05-australia-garage-explosion/001.mp3"
+    },
+    {
+      "en": "The 49-year-old man died from his injuries on Sunday.",
+      "zh": "这名 49 岁的男子于周日因伤去世。",
+      "words": {
+        "injuries": {
+          "zh": "伤，损伤",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-20-05-australia-garage-explosion/002.mp3"
+    },
+    {
+      "en": "His 48-year-old wife is in a critical condition in hospital.",
+      "zh": "他 48 岁的妻子在医院处于危重状态。",
+      "words": {
+        "critical": {
+          "zh": "危重的",
+          "pos": "adj."
+        }
+      },
+      "audio": "audio/2026-12-20-05-australia-garage-explosion/003.mp3"
+    },
+    {
+      "en": "The explosion happened on Saturday at the couple's home on Drury Ave.",
+      "zh": "爆炸于周六发生在夫妇位于 Drury Ave 的家中。",
+      "words": {},
+      "audio": "audio/2026-12-20-05-australia-garage-explosion/004.mp3"
+    },
+    {
+      "en": "The couple were spray-painting a car in their garage.",
+      "zh": "这对夫妇当时正在车库里给一辆汽车喷漆。",
+      "words": {
+        "couple": {
+          "zh": "夫妇",
+          "pos": "n."
+        },
+        "spray-painting": {
+          "zh": "喷漆",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-20-05-australia-garage-explosion/005.mp3"
+    },
+    {
+      "en": "Vapour from the paint ignited and caused the explosion.",
+      "zh": "油漆散发的蒸气被点燃，引发了爆炸。",
+      "words": {
+        "vapour": {
+          "zh": "蒸气",
+          "pos": "n."
+        },
+        "ignited": {
+          "zh": "点燃，着火",
+          "pos": "v."
+        }
+      },
+      "shot": "shots/2026-12-20-05-australia-garage-explosion/006.jpg",
+      "audio": "audio/2026-12-20-05-australia-garage-explosion/006.mp3"
+    },
+    {
+      "en": "Their 16-year-old son was home and called emergency services.",
+      "zh": "他们 16 岁的儿子当时在家，并呼叫了紧急救援部门。",
+      "words": {
+        "emergency services": {
+          "zh": "紧急救援部门",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-20-05-australia-garage-explosion/007.mp3"
+    },
+    {
+      "en": "He was not injured in the blast.",
+      "zh": "他在爆炸中没有受伤。",
+      "words": {},
+      "audio": "audio/2026-12-20-05-australia-garage-explosion/008.mp3"
+    },
+    {
+      "en": "Both suffered significant full-body burns.",
+      "zh": "两人全身严重烧伤。",
+      "words": {
+        "burns": {
+          "zh": "烧伤",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-20-05-australia-garage-explosion/009.mp3"
+    },
+    {
+      "en": "Ambulances took the couple to Royal Brisbane and Women's Hospitals.",
+      "zh": "救护车将这对夫妇送往皇家布里斯班妇女医院。",
+      "words": {
+        "ambulances": {
+          "zh": "救护车",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-20-05-australia-garage-explosion/010.mp3"
+    },
+    {
+      "en": "The fire is not being treated as suspicious.",
+      "zh": "这场火灾目前不被视为可疑。",
+      "words": {
+        "suspicious": {
+          "zh": "可疑的",
+          "pos": "adj."
+        }
+      },
+      "audio": "audio/2026-12-20-05-australia-garage-explosion/011.mp3"
+    }
+  ]
+}

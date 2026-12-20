@@ -1,0 +1,125 @@
+{
+  "title": "20261220 C919 Opens Shanghai-Macau Route",
+  "pronunciation": {
+    "pudong": "poo-dong",
+    "macau": "muh-kow"
+  },
+  "sentences": [
+    {
+      "en": "China Eastern Airlines opened a new C919 route between Shanghai and Macau on December 19.",
+      "zh": "中国东方航空于 12 月 19 日新开上海至澳门的 C919 航线。",
+      "words": {
+        "route": {
+          "zh": "航线",
+          "pos": "n."
+        }
+      },
+      "explanation": "来源：人民日报（人民网），2026-12-20\n在澳门回归祖国 27 周年之际，东航新开国产大飞机 C919“上海浦东—澳门”定期航线，首航航班 MU2007 飞抵澳门国际机场。",
+      "audio": "audio/2026-12-20-06-c919-shanghai-macau-route/001.mp3"
+    },
+    {
+      "en": "The regular route connects Shanghai Pudong and Macau.",
+      "zh": "这条定期航线连接上海浦东与澳门。",
+      "words": {
+        "regular": {
+          "zh": "定期的",
+          "pos": "adj."
+        }
+      },
+      "audio": "audio/2026-12-20-06-c919-shanghai-macau-route/002.mp3"
+    },
+    {
+      "en": "The first flight, MU2007, landed in Macau on the afternoon of December 19.",
+      "zh": "首航航班 MU2007 于 12 月 19 日下午抵达澳门。",
+      "words": {
+        "landed": {
+          "zh": "降落，抵达",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-20-06-c919-shanghai-macau-route/003.mp3"
+    },
+    {
+      "en": "Macau airport welcomed the plane with a water salute.",
+      "zh": "澳门机场以水门仪式迎接这架客机。",
+      "words": {
+        "salute": {
+          "zh": "致敬，礼仪",
+          "pos": "n."
+        }
+      },
+      "shot": "shots/2026-12-20-06-c919-shanghai-macau-route/004.jpg",
+      "audio": "audio/2026-12-20-06-c919-shanghai-macau-route/004.mp3"
+    },
+    {
+      "en": "A water salute is the highest welcome ceremony in civil aviation.",
+      "zh": "水门仪式是民航界的最高迎接礼仪。",
+      "words": {
+        "civil aviation": {
+          "zh": "民航",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-20-06-c919-shanghai-macau-route/005.mp3"
+    },
+    {
+      "en": "The flight used the first C919 with air-ground connectivity.",
+      "zh": "此次首航由首架具备空地互联功能的 C919 执飞。",
+      "words": {
+        "connectivity": {
+          "zh": "连接性，互联",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-20-06-c919-shanghai-macau-route/006.mp3"
+    },
+    {
+      "en": "The plane carries a Chinese-made satellite communication system.",
+      "zh": "这架飞机搭载了国产机载卫星通信系统。",
+      "words": {
+        "satellite": {
+          "zh": "卫星",
+          "pos": "n."
+        },
+        "communication": {
+          "zh": "通信",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-20-06-c919-shanghai-macau-route/007.mp3"
+    },
+    {
+      "en": "Passengers can use WiFi to go online in the air.",
+      "zh": "旅客可以在空中使用 WiFi 上网。",
+      "words": {
+        "passengers": {
+          "zh": "旅客",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-20-06-c919-shanghai-macau-route/008.mp3"
+    },
+    {
+      "en": "The C919 is China's homegrown large passenger aircraft.",
+      "zh": "C919 是中国自主研制的大型客机。",
+      "words": {
+        "homegrown": {
+          "zh": "国产的，自主研制的",
+          "pos": "adj."
+        }
+      },
+      "audio": "audio/2026-12-20-06-c919-shanghai-macau-route/009.mp3"
+    },
+    {
+      "en": "It opened on the occasion of the 27th anniversary of Macau's return to China.",
+      "zh": "这条航线在澳门回归祖国 27 周年之际开通。",
+      "words": {
+        "occasion": {
+          "zh": "之际，场合",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-20-06-c919-shanghai-macau-route/010.mp3"
+    }
+  ]
+}
