@@ -1,0 +1,132 @@
+{
+  "title": "20261221 SpaceX Cancels Starship Flight 16",
+  "pronunciation": {
+    "starbase": "star-base"
+  },
+  "sentences": [
+    {
+      "en": "SpaceX cancelled the 16th test flight of its Starship rocket.",
+      "zh": "SpaceX 取消了星舰火箭的第 16 次试飞。",
+      "words": {
+        "cancelled": {
+          "zh": "取消",
+          "pos": "v."
+        }
+      },
+      "explanation": "来源：SpaceX（凤凰网科技），2026-12-21\nSpaceX 在试飞前约 20 分钟叫停发射，原因是地面推进剂系统出现严重泄漏，并计划当地时间 12 月 21 日再次尝试。",
+      "shot": "shots/2026-12-21-03-spacex-starship-flight-16/001.jpg",
+      "audio": "audio/2026-12-21-03-spacex-starship-flight-16/001.mp3"
+    },
+    {
+      "en": "The company announced the cancellation on December 21, Beijing time.",
+      "zh": "该公司于北京时间 12 月 21 日宣布了这一取消决定。",
+      "words": {
+        "announced": {
+          "zh": "宣布",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-21-03-spacex-starship-flight-16/002.mp3"
+    },
+    {
+      "en": "The launch was stopped about 20 minutes before the planned liftoff.",
+      "zh": "发射在计划升空时间约 20 分钟前被叫停。",
+      "words": {},
+      "audio": "audio/2026-12-21-03-spacex-starship-flight-16/003.mp3"
+    },
+    {
+      "en": "A serious leak appeared in the ground propellant system.",
+      "zh": "地面推进剂系统出现了一处严重泄漏。",
+      "words": {
+        "leak": {
+          "zh": "泄漏",
+          "pos": "n."
+        },
+        "propellant": {
+          "zh": "推进剂",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-21-03-spacex-starship-flight-16/004.mp3"
+    },
+    {
+      "en": "Flight controllers called off the operation during propellant loading.",
+      "zh": "在加注推进剂期间，飞行控制人员中止了操作。",
+      "words": {
+        "controllers": {
+          "zh": "控制人员",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-21-03-spacex-starship-flight-16/005.mp3"
+    },
+    {
+      "en": "SpaceX said it expects to finish the repairs quickly.",
+      "zh": "SpaceX 表示预计很快能完成维修。",
+      "words": {
+        "repairs": {
+          "zh": "维修",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-21-03-spacex-starship-flight-16/006.mp3"
+    },
+    {
+      "en": "It plans to try again on December 21, local time.",
+      "zh": "该公司计划当地时间 12 月 21 日再次尝试。",
+      "words": {},
+      "audio": "audio/2026-12-21-03-spacex-starship-flight-16/007.mp3"
+    },
+    {
+      "en": "The launch window was set to open at 3 p.m. Central Time.",
+      "zh": "发射窗口原定于美国中部时间下午 3 时开启。",
+      "words": {
+        "window": {
+          "zh": "窗口",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-21-03-spacex-starship-flight-16/008.mp3"
+    },
+    {
+      "en": "The window lasts 75 minutes at Starbase in Texas.",
+      "zh": "发射窗口持续 75 分钟，地点在得克萨斯州星舰基地。",
+      "words": {},
+      "shot": "shots/2026-12-21-03-spacex-starship-flight-16/001.jpg",
+      "audio": "audio/2026-12-21-03-spacex-starship-flight-16/009.mp3"
+    },
+    {
+      "en": "This flight aimed to catch both the booster and the ship.",
+      "zh": "这次试飞的目标是同时捕获助推器和飞船。",
+      "words": {
+        "booster": {
+          "zh": "助推器",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-21-03-spacex-starship-flight-16/010.mp3"
+    },
+    {
+      "en": "Mechanical arms on the launch tower would catch them.",
+      "zh": "发射塔上的机械臂将分别捕获它们。",
+      "words": {
+        "tower": {
+          "zh": "塔",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-21-03-spacex-starship-flight-16/011.mp3"
+    },
+    {
+      "en": "If the next attempts fail, the company will wait until January 4, 2027.",
+      "zh": "如果接下来的尝试都失败，该公司将等到 2027 年 1 月 4 日。",
+      "words": {
+        "attempts": {
+          "zh": "尝试",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-21-03-spacex-starship-flight-16/012.mp3"
+    }
+  ]
+}

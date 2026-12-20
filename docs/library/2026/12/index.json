@@ -565,7 +565,17 @@
       "title": "20261221 Two Killed in Iran Car Blasts",
       "level": "B1",
       "file": "2026-12-21-02-iran-tehran-car-explosion.json"
+    },
+    {
+      "title": "20261221 SpaceX Cancels Starship Flight 16",
+      "level": "B1",
+      "file": "2026-12-21-03-spacex-starship-flight-16.json"
+    },
+    {
+      "title": "20261221 Anthropic to Block Claude for Pretraining",
+      "level": "B1",
+      "file": "2026-12-21-04-anthropic-claude-pretraining.json"
     }
   ],
-  "articleCount": 113
+  "articleCount": 115
 }

@@ -1,0 +1,139 @@
+{
+  "title": "20261221 Anthropic to Block Claude for Pretraining",
+  "pronunciation": {
+    "anthropic": "an-throp-ik",
+    "opus": "oh-pus",
+    "mccandlish": "muh-kand-lish",
+    "delangue": "duh-lang"
+  },
+  "sentences": [
+    {
+      "en": "Anthropic will stop Claude from helping researchers pretrain new AI, or artificial intelligence, models.",
+      "zh": "Anthropic 将阻止 Claude 帮助研究人员预训练新的人工智能模型。",
+      "words": {
+        "researchers": {
+          "zh": "研究人员",
+          "pos": "n."
+        },
+        "pretrain": {
+          "zh": "预训练",
+          "pos": "v."
+        }
+      },
+      "explanation": "来源：Anthropic（CNBC），2026-12-20\nAnthropic 联合创始人 Sam McCandlish 在博客中宣布，下一代 Claude Opus 模型将拒绝协助大语言模型预训练相关的工作。",
+      "shot": "shots/2026-12-21-04-anthropic-claude-pretraining/001.jpg",
+      "audio": "audio/2026-12-21-04-anthropic-claude-pretraining/001.mp3"
+    },
+    {
+      "en": "Co-founder Sam McCandlish announced the change in a blog post.",
+      "zh": "联合创始人 Sam McCandlish 在一篇博客文章中宣布了这一变化。",
+      "words": {
+        "announced": {
+          "zh": "宣布",
+          "pos": "v."
+        }
+      },
+      "shot": "shots/2026-12-21-04-anthropic-claude-pretraining/001.jpg",
+      "audio": "audio/2026-12-21-04-anthropic-claude-pretraining/002.mp3"
+    },
+    {
+      "en": "The next Opus model will refuse requests about pretraining work.",
+      "zh": "下一代的 Opus 模型将拒绝有关预训练工作的请求。",
+      "words": {
+        "refuse": {
+          "zh": "拒绝",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-21-04-anthropic-claude-pretraining/003.mp3"
+    },
+    {
+      "en": "Pretraining is the first stage of building large language models.",
+      "zh": "预训练是构建大语言模型的第一阶段。",
+      "words": {
+        "stage": {
+          "zh": "阶段",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-21-04-anthropic-claude-pretraining/004.mp3"
+    },
+    {
+      "en": "The block covers training data, model architectures, optimizers and scaling.",
+      "zh": "这一限制涵盖训练数据、模型架构、优化器和扩展。",
+      "words": {
+        "architectures": {
+          "zh": "架构",
+          "pos": "n."
+        },
+        "scaling": {
+          "zh": "扩展",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-21-04-anthropic-claude-pretraining/005.mp3"
+    },
+    {
+      "en": "Anthropic said it would not block all AI research.",
+      "zh": "Anthropic 表示并不会阻止所有人工智能研究。",
+      "words": {},
+      "audio": "audio/2026-12-21-04-anthropic-claude-pretraining/006.mp3"
+    },
+    {
+      "en": "Work on financial models and recommendation systems will still be allowed.",
+      "zh": "金融模型和推荐系统方面的工作仍将被允许。",
+      "words": {
+        "allowed": {
+          "zh": "允许",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-21-04-anthropic-claude-pretraining/007.mp3"
+    },
+    {
+      "en": "McCandlish said he did not want Claude to build dangerous models.",
+      "zh": "McCandlish 说，他不想让 Claude 帮助构建危险模型。",
+      "words": {
+        "dangerous": {
+          "zh": "危险的",
+          "pos": "adj."
+        }
+      },
+      "audio": "audio/2026-12-21-04-anthropic-claude-pretraining/008.mp3"
+    },
+    {
+      "en": "Anthropic said it would keep using its own models for advanced AI research.",
+      "zh": "Anthropic 表示将继续使用自家模型进行前沿人工智能研究。",
+      "words": {},
+      "audio": "audio/2026-12-21-04-anthropic-claude-pretraining/009.mp3"
+    },
+    {
+      "en": "Some industry figures criticized the decision, including Elon Musk.",
+      "zh": "一些业内人士批评了这一决定，其中包括埃隆·马斯克。",
+      "words": {},
+      "audio": "audio/2026-12-21-04-anthropic-claude-pretraining/010.mp3"
+    },
+    {
+      "en": "Hugging Face CEO Clement Delangue said the move would hurt legitimate research.",
+      "zh": "Hugging Face 首席执行官 Clement Delangue 说，此举会伤害正当研究。",
+      "words": {
+        "legitimate": {
+          "zh": "正当的",
+          "pos": "adj."
+        }
+      },
+      "audio": "audio/2026-12-21-04-anthropic-claude-pretraining/011.mp3"
+    },
+    {
+      "en": "Anthropic said it expected the approach to be unpopular.",
+      "zh": "Anthropic 表示，预计这一做法不会受欢迎。",
+      "words": {
+        "unpopular": {
+          "zh": "不受欢迎的",
+          "pos": "adj."
+        }
+      },
+      "audio": "audio/2026-12-21-04-anthropic-claude-pretraining/012.mp3"
+    }
+  ]
+}
