@@ -1,0 +1,133 @@
+{
+  "title": "20261221 Two Killed in Iran Car Blasts",
+  "pronunciation": {
+    "tehran": "teh-ran",
+    "malard": "mah-lard",
+    "tasnim": "tas-neem",
+    "irna": "eye-ar-en-ay"
+  },
+  "sentences": [
+    {
+      "en": "Two cars exploded in Malard County, west of Tehran, on December 20.",
+      "zh": "12 月 20 日，德黑兰以西的马拉尔德县有两辆汽车发生爆炸。",
+      "words": {
+        "exploded": {
+          "zh": "爆炸",
+          "pos": "v."
+        }
+      },
+      "explanation": "来源：新华社（新华网），2026-12-20\n伊朗半官方法尔斯通讯社报道，德黑兰以西马拉尔德县两辆汽车爆炸，两人死亡，事件疑似“定点暗杀”。",
+      "audio": "audio/2026-12-21-02-iran-tehran-car-explosion/001.mp3"
+    },
+    {
+      "en": "Two people were killed in the explosion.",
+      "zh": "爆炸造成两人死亡。",
+      "words": {},
+      "audio": "audio/2026-12-21-02-iran-tehran-car-explosion/002.mp3"
+    },
+    {
+      "en": "Iran's semi-official Fars news agency reported the incident.",
+      "zh": "伊朗半官方法尔斯通讯社报道了这一事件。",
+      "words": {
+        "incident": {
+          "zh": "事件",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-21-02-iran-tehran-car-explosion/003.mp3"
+    },
+    {
+      "en": "Fars described it as a \"targeted assassination\".",
+      "zh": "法尔斯通讯社称这是一起“定点暗杀”。",
+      "words": {
+        "targeted": {
+          "zh": "有目标的，定点的",
+          "pos": "adj."
+        },
+        "assassination": {
+          "zh": "暗杀",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-21-02-iran-tehran-car-explosion/004.mp3"
+    },
+    {
+      "en": "The victims were a company director and his driver.",
+      "zh": "遇难者是一家公司的负责人和他的司机。",
+      "words": {
+        "victims": {
+          "zh": "遇难者",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-21-02-iran-tehran-car-explosion/005.mp3"
+    },
+    {
+      "en": "The director ran a private knowledge-based company near the site.",
+      "zh": "这名负责人经营着事发地点附近一家民营知识型企业。",
+      "words": {},
+      "audio": "audio/2026-12-21-02-iran-tehran-car-explosion/006.mp3"
+    },
+    {
+      "en": "Another news agency, Tasnim, said the explosion happened at 8:30 a.m. local time.",
+      "zh": "另一家通讯社塔斯尼姆称，爆炸发生在当地时间上午 8 时 30 分。",
+      "words": {},
+      "audio": "audio/2026-12-21-02-iran-tehran-car-explosion/007.mp3"
+    },
+    {
+      "en": "It said a pickup truck exploded along the other car's route.",
+      "zh": "该通讯社称，一辆皮卡在另一辆车行驶的路线旁爆炸。",
+      "words": {
+        "pickup truck": {
+          "zh": "皮卡",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-21-02-iran-tehran-car-explosion/008.mp3"
+    },
+    {
+      "en": "Tasnim said the two victims were \"assassinated\".",
+      "zh": "塔斯尼姆通讯社称两名遇难者是“被暗杀”的。",
+      "words": {
+        "assassinated": {
+          "zh": "被暗杀",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-21-02-iran-tehran-car-explosion/009.mp3"
+    },
+    {
+      "en": "The official IRNA news agency said their identities were not yet determined.",
+      "zh": "官方伊朗伊斯兰共和国通讯社称，遇难者身份尚未确定。",
+      "words": {
+        "identities": {
+          "zh": "身份",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-21-02-iran-tehran-car-explosion/010.mp3"
+    },
+    {
+      "en": "A judicial order has been issued to investigate the incident.",
+      "zh": "司法部门已下令对事件展开调查。",
+      "words": {
+        "judicial": {
+          "zh": "司法的",
+          "pos": "adj."
+        }
+      },
+      "audio": "audio/2026-12-21-02-iran-tehran-car-explosion/011.mp3"
+    },
+    {
+      "en": "No official authority has commented on the cause yet.",
+      "zh": "目前尚无官方机构就爆炸原因作出表态。",
+      "words": {
+        "authority": {
+          "zh": "当局，机构",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-21-02-iran-tehran-car-explosion/012.mp3"
+    }
+  ]
+}

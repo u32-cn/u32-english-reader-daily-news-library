@@ -555,7 +555,17 @@
       "title": "20261220 Toxic Smoke From Victoria Industrial Fire",
       "level": "B1",
       "file": "2026-12-20-08-victoria-industrial-fire.json"
+    },
+    {
+      "title": "20261221 China Sets 2027 Commerce Priorities",
+      "level": "B1",
+      "file": "2026-12-21-01-china-2027-commerce-priorities.json"
+    },
+    {
+      "title": "20261221 Two Killed in Iran Car Blasts",
+      "level": "B1",
+      "file": "2026-12-21-02-iran-tehran-car-explosion.json"
     }
   ],
-  "articleCount": 111
+  "articleCount": 113
 }
