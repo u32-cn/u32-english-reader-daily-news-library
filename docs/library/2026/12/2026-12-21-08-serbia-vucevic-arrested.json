@@ -1,0 +1,140 @@
+{
+  "title": "20261221 Serbia Arrests Former Prime Minister Vucevic",
+  "pronunciation": {},
+  "sentences": [
+    {
+      "en": "Serbian authorities arrested former prime minister Milos Vucevic on December 21.",
+      "zh": "12 月 21 日，塞尔维亚当局逮捕了前总理米洛什·武切维奇。",
+      "words": {
+        "arrested": {
+          "zh": "逮捕",
+          "pos": "v."
+        }
+      },
+      "explanation": "来源：塞尔维亚诺维萨德高级公共检察官办公室（央视新闻），2026-12-21\n塞尔维亚诺维萨德高级公共检察官办公室 21 日通报，前总理武切维奇等 9 人因涉嫌滥用职权、以权谋私、洗钱及逃税等被捕。",
+      "shot": "shots/2026-12-21-08-serbia-vucevic-arrested/001.jpg",
+      "audio": "audio/2026-12-21-08-serbia-vucevic-arrested/001.mp3"
+    },
+    {
+      "en": "Prosecutors in the city of Novi Sad announced the arrest that day.",
+      "zh": "诺维萨德市检方当天通报了这一逮捕。",
+      "words": {},
+      "explanation": "诺维萨德（Novi Sad）是塞尔维亚北部城市。",
+      "audio": "audio/2026-12-21-08-serbia-vucevic-arrested/002.mp3"
+    },
+    {
+      "en": "Eight other people were arrested with him.",
+      "zh": "另外还有 8 人与他一同被捕。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2026-12-21-08-serbia-vucevic-arrested/003.mp3"
+    },
+    {
+      "en": "They are suspected of abuse of office, money laundering and tax evasion.",
+      "zh": "他们涉嫌滥用职权、洗钱和逃税。",
+      "words": {
+        "suspected": {
+          "zh": "涉嫌",
+          "pos": "adj."
+        },
+        "laundering": {
+          "zh": "洗钱（money laundering）",
+          "pos": "n."
+        },
+        "evasion": {
+          "zh": "逃避（tax evasion 逃税）",
+          "pos": "n."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-21-08-serbia-vucevic-arrested/004.mp3"
+    },
+    {
+      "en": "Prosecutors said the crimes happened while Vucevic was mayor of Novi Sad.",
+      "zh": "检方称，这些犯罪行为发生在他担任诺维萨德市长期间。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2026-12-21-08-serbia-vucevic-arrested/005.mp3"
+    },
+    {
+      "en": "They said he took private land at inflated prices.",
+      "zh": "他们说，他以虚高价格征用了私人土地。",
+      "words": {
+        "inflated": {
+          "zh": "虚高的",
+          "pos": "adj."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-21-08-serbia-vucevic-arrested/006.mp3"
+    },
+    {
+      "en": "The land was for a highway, but the project was never finished.",
+      "zh": "这些土地用于修建高速公路，但工程最终没有完成。",
+      "words": {
+        "highway": {
+          "zh": "高速公路",
+          "pos": "n."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-21-08-serbia-vucevic-arrested/007.mp3"
+    },
+    {
+      "en": "The property involved was worth over 124 million dinars.",
+      "zh": "涉案财产总价值超过 1.24 亿第纳尔。",
+      "words": {
+        "dinars": {
+          "zh": "第纳尔（塞尔维亚货币）",
+          "pos": "n."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-21-08-serbia-vucevic-arrested/008.mp3"
+    },
+    {
+      "en": "That is about 7.54 million yuan.",
+      "zh": "约合 754 万元人民币。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2026-12-21-08-serbia-vucevic-arrested/009.mp3"
+    },
+    {
+      "en": "Prosecutors also said the suspects hid money through several companies.",
+      "zh": "检方称，嫌疑人还通过多家公司隐匿涉案资产。",
+      "words": {
+        "suspects": {
+          "zh": "嫌疑人",
+          "pos": "n."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-21-08-serbia-vucevic-arrested/010.mp3"
+    },
+    {
+      "en": "The anti-corruption department approved holding them for up to 48 hours.",
+      "zh": "反腐败特别部门已批准对他们采取最长 48 小时的拘留措施。",
+      "words": {
+        "department": {
+          "zh": "部门",
+          "pos": "n."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-21-08-serbia-vucevic-arrested/011.mp3"
+    },
+    {
+      "en": "Vucevic is deputy chairman of the Serbian Progressive Party.",
+      "zh": "武切维奇是塞尔维亚前进党副主席。",
+      "words": {
+        "chairman": {
+          "zh": "主席",
+          "pos": "n."
+        }
+      },
+      "explanation": "",
+      "shot": "shots/2026-12-21-08-serbia-vucevic-arrested/001.jpg",
+      "audio": "audio/2026-12-21-08-serbia-vucevic-arrested/012.mp3"
+    }
+  ]
+}

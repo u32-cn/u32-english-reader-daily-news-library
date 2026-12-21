@@ -1,0 +1,139 @@
+{
+  "title": "20261221 Malaysia Names New Deputy Prime Minister",
+  "pronunciation": {},
+  "sentences": [
+    {
+      "en": "Malaysia's Prime Minister Anwar Ibrahim announced a cabinet change on December 21.",
+      "zh": "12 月 21 日，马来西亚总理安瓦尔·易卜拉欣宣布进行内阁调整。",
+      "words": {
+        "announced": {
+          "zh": "宣布",
+          "pos": "v."
+        },
+        "cabinet": {
+          "zh": "内阁",
+          "pos": "n."
+        }
+      },
+      "explanation": "来源：马来西亚总理安瓦尔（央视新闻），2026-12-21\n马来西亚总理安瓦尔 12 月 21 日发表声明，宣布副总理扎希德辞职，并由防长穆罕默德·哈立德·诺丁接任副总理。",
+      "shot": "shots/2026-12-21-07-malaysia-new-deputy-pm/001.jpg",
+      "audio": "audio/2026-12-21-07-malaysia-new-deputy-pm/001.mp3"
+    },
+    {
+      "en": "He said the King approved Ahmad Zahid Hamidi's resignation as deputy prime minister.",
+      "zh": "他说，最高元首已批准阿末扎希·哈米迪辞去副总理职务。",
+      "words": {
+        "resignation": {
+          "zh": "辞职",
+          "pos": "n."
+        }
+      },
+      "explanation": "“最高元首”指马来西亚国王苏丹易卜拉欣。",
+      "audio": "audio/2026-12-21-07-malaysia-new-deputy-pm/002.mp3"
+    },
+    {
+      "en": "The King also approved Mohamed Khaled Nordin as the new deputy prime minister.",
+      "zh": "最高元首还批准穆罕默德·哈立德·诺丁出任新副总理。",
+      "words": {},
+      "explanation": "穆罕默德·哈立德·诺丁此前担任马来西亚国防部长。",
+      "audio": "audio/2026-12-21-07-malaysia-new-deputy-pm/003.mp3"
+    },
+    {
+      "en": "Khaled Nordin is Malaysia's defence minister.",
+      "zh": "哈立德·诺丁是马来西亚国防部长。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2026-12-21-07-malaysia-new-deputy-pm/004.mp3"
+    },
+    {
+      "en": "Zahid is chairman of the Barisan Nasional coalition.",
+      "zh": "扎希德是国民阵线（国阵）主席。",
+      "words": {
+        "coalition": {
+          "zh": "联盟",
+          "pos": "n."
+        }
+      },
+      "explanation": "国民阵线（Barisan Nasional，简称国阵）是马来西亚的一个政党联盟。",
+      "audio": "audio/2026-12-21-07-malaysia-new-deputy-pm/005.mp3"
+    },
+    {
+      "en": "Earlier that day, Barisan Nasional withdrew its support for the unity government.",
+      "zh": "当天早些时候，国民阵线宣布撤回对团结政府的支持。",
+      "words": {
+        "withdrew": {
+          "zh": "撤回（withdraw 的过去式）",
+          "pos": "v."
+        },
+        "unity": {
+          "zh": "团结（unity government 团结政府）",
+          "pos": "n."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-21-07-malaysia-new-deputy-pm/006.mp3"
+    },
+    {
+      "en": "But Anwar said the government still has a comfortable parliamentary majority.",
+      "zh": "但安瓦尔表示，政府仍拥有稳固的国会多数席位。",
+      "words": {
+        "majority": {
+          "zh": "多数",
+          "pos": "n."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-21-07-malaysia-new-deputy-pm/007.mp3"
+    },
+    {
+      "en": "He said this included lawmakers from the peninsula, Sabah and Sarawak.",
+      "zh": "他说，这包括来自马来半岛、沙巴州和砂拉越州的国会议员。",
+      "words": {
+        "lawmakers": {
+          "zh": "国会议员",
+          "pos": "n."
+        }
+      },
+      "explanation": "“the peninsula”指马来半岛，沙巴和砂拉越位于婆罗洲。",
+      "audio": "audio/2026-12-21-07-malaysia-new-deputy-pm/008.mp3"
+    },
+    {
+      "en": "The King also agreed to keep the existing team of ministers and deputy ministers.",
+      "zh": "最高元首还同意保留现有的部长和副部长团队。",
+      "words": {
+        "existing": {
+          "zh": "现有的",
+          "pos": "adj."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-21-07-malaysia-new-deputy-pm/009.mp3"
+    },
+    {
+      "en": "This includes ministers from Barisan Nasional.",
+      "zh": "其中包括来自国民阵线的部长。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2026-12-21-07-malaysia-new-deputy-pm/010.mp3"
+    },
+    {
+      "en": "Anwar thanked Zahid for his contributions during the past four years.",
+      "zh": "安瓦尔感谢扎希德过去四年作出的贡献。",
+      "words": {
+        "contributions": {
+          "zh": "贡献",
+          "pos": "n."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-21-07-malaysia-new-deputy-pm/011.mp3"
+    },
+    {
+      "en": "He said the government will keep working until the parliamentary term ends.",
+      "zh": "他说，政府将继续履行职责，直至本届国会任期结束。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2026-12-21-07-malaysia-new-deputy-pm/012.mp3"
+    }
+  ]
+}
