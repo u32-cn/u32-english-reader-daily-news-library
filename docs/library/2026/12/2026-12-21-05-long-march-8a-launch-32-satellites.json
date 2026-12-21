@@ -1,0 +1,134 @@
+{
+  "title": "20261221 Long March-8A Launches 32nd Satellite Group",
+  "pronunciation": {},
+  "sentences": [
+    {
+      "en": "A Long March-8A rocket lifted off at 8:46 a.m. on December 21.",
+      "zh": "12 月 21 日上午 8 时 46 分，一枚长征八号甲运载火箭点火升空。",
+      "words": {
+        "lifted": {
+          "zh": "升起（lift off 点火升空）",
+          "pos": "v."
+        }
+      },
+      "explanation": "来源：中国航天科技集团（官网），2026-12-21\n12 月 21 日，长征八号甲运载火箭在海南商业航天发射场升空，成功将卫星互联网低轨 32 组卫星送入预定轨道。",
+      "shot": "shots/2026-12-21-05-long-march-8a-launch-32-satellites/001.jpg",
+      "audio": "audio/2026-12-21-05-long-march-8a-launch-32-satellites/001.mp3"
+    },
+    {
+      "en": "The launch took place at the Hainan commercial spacecraft launch site.",
+      "zh": "此次发射在海南商业航天发射场进行。",
+      "words": {},
+      "shot": "shots/2026-12-21-05-long-march-8a-launch-32-satellites/001.jpg",
+      "audio": "audio/2026-12-21-05-long-march-8a-launch-32-satellites/002.mp3"
+    },
+    {
+      "en": "The rocket sent the 32nd group of low-orbit internet satellites into planned orbits.",
+      "zh": "火箭将卫星互联网低轨 32 组卫星送入预定轨道。",
+      "words": {
+        "satellites": {
+          "zh": "卫星",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-21-05-long-march-8a-launch-32-satellites/003.mp3"
+    },
+    {
+      "en": "The launch mission was a complete success.",
+      "zh": "发射任务取得圆满成功。",
+      "words": {
+        "mission": {
+          "zh": "任务",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-21-05-long-march-8a-launch-32-satellites/004.mp3"
+    },
+    {
+      "en": "A commercial rocket company under China Aerospace Science and Technology Corporation developed the rocket.",
+      "zh": "该火箭由中国航天科技集团有限公司所属商业火箭公司抓总研制。",
+      "words": {
+        "commercial": {
+          "zh": "商业的",
+          "pos": "adj."
+        },
+        "developed": {
+          "zh": "研制",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-21-05-long-march-8a-launch-32-satellites/005.mp3"
+    },
+    {
+      "en": "The corporation's First Academy also worked on the rocket.",
+      "zh": "该集团的一院也承担了研制工作。",
+      "words": {
+        "academy": {
+          "zh": "研究院",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-21-05-long-march-8a-launch-32-satellites/006.mp3"
+    },
+    {
+      "en": "The Long March-8A is a two-stage-and-a-half liquid carrier rocket.",
+      "zh": "长征八号甲是一型两级半状态的液体运载火箭。",
+      "words": {
+        "liquid": {
+          "zh": "液体的",
+          "pos": "adj."
+        }
+      },
+      "audio": "audio/2026-12-21-05-long-march-8a-launch-32-satellites/007.mp3"
+    },
+    {
+      "en": "Its first stage is a 3.35-metre liquid oxygen and kerosene module.",
+      "zh": "其芯一级是直径 3.35 米的液氧煤油模块。",
+      "words": {
+        "module": {
+          "zh": "模块",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-21-05-long-march-8a-launch-32-satellites/008.mp3"
+    },
+    {
+      "en": "Its second stage is a 3.35-metre liquid hydrogen and oxygen module.",
+      "zh": "其芯二级是直径 3.35 米的氢氧模块。",
+      "words": {},
+      "audio": "audio/2026-12-21-05-long-march-8a-launch-32-satellites/009.mp3"
+    },
+    {
+      "en": "The rocket has two liquid boosters and a 5.2-metre fairing.",
+      "zh": "火箭捆绑 2 个液体助推器，并采用 5.2 米直径的整流罩。",
+      "words": {
+        "boosters": {
+          "zh": "助推器",
+          "pos": "n."
+        },
+        "fairing": {
+          "zh": "整流罩",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-21-05-long-march-8a-launch-32-satellites/010.mp3"
+    },
+    {
+      "en": "It can meet launch needs for low and medium Earth orbit constellations.",
+      "zh": "它可满足地球中低轨道星座组网的发射需求。",
+      "words": {
+        "constellations": {
+          "zh": "星座（卫星组网）",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-21-05-long-march-8a-launch-32-satellites/011.mp3"
+    },
+    {
+      "en": "This was the 688th launch of the Long March rocket family.",
+      "zh": "这是长征系列运载火箭的第 688 次发射。",
+      "words": {},
+      "audio": "audio/2026-12-21-05-long-march-8a-launch-32-satellites/012.mp3"
+    }
+  ]
+}
