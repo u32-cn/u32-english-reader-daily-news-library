@@ -1,0 +1,142 @@
+{
+  "title": "20261222 US House Passes Export Control Package",
+  "pronunciation": {},
+  "sentences": [
+    {
+      "en": "The US House approved a package of export control bills on December 21.",
+      "zh": "12 月 21 日，美国众议院通过了一揽子出口管制法案。",
+      "words": {
+        "approved": {
+          "zh": "批准，通过",
+          "pos": "v."
+        },
+        "package": {
+          "zh": "一揽子（方案），整套",
+          "pos": "n."
+        }
+      },
+      "explanation": "来源：美国众议院（CNBC），2026-12-21\n美国众议院 12 月 21 日（周一）表决通过一揽子出口管制提案，并将其送交总统特朗普。",
+      "shot": "shots/2026-12-22-03-house-export-controls-act/005.jpg",
+      "audio": "audio/2026-12-22-03-house-export-controls-act/001.mp3"
+    },
+    {
+      "en": "The bills aim to limit China's access to advanced AI, or artificial intelligence, chips.",
+      "zh": "这些法案旨在限制中国获取先进的人工智能（AI）芯片。",
+      "words": {},
+      "explanation": "AI 即人工智能（artificial intelligence）。",
+      "audio": "audio/2026-12-22-03-house-export-controls-act/002.mp3"
+    },
+    {
+      "en": "The House passed the package by a vote of 331-0.",
+      "zh": "众议院以 331 票对 0 票通过了这一揽子法案。",
+      "words": {
+        "vote": {
+          "zh": "投票，表决",
+          "pos": "n."
+        }
+      },
+      "explanation": "331 票赞成、0 票反对，法案获得两党广泛支持。",
+      "audio": "audio/2026-12-22-03-house-export-controls-act/003.mp3"
+    },
+    {
+      "en": "The Senate passed the same package unanimously on Sunday.",
+      "zh": "参议院已于周日一致通过同一套法案。",
+      "words": {},
+      "explanation": "参议院在周末的罕见会议上一致通过该方案。",
+      "audio": "audio/2026-12-22-03-house-export-controls-act/004.mp3"
+    },
+    {
+      "en": "The legislation now goes to President Donald Trump for his signature.",
+      "zh": "这项立法现已被送交总统唐纳德·特朗普签署。",
+      "words": {
+        "signature": {
+          "zh": "签署，签名",
+          "pos": "n."
+        }
+      },
+      "explanation": "法案须经总统签署后才能成为法律。",
+      "shot": "shots/2026-12-22-03-house-export-controls-act/005.jpg",
+      "audio": "audio/2026-12-22-03-house-export-controls-act/005.mp3"
+    },
+    {
+      "en": "The package combines three separate bills.",
+      "zh": "这套方案由三项独立的法案合并而成。",
+      "words": {
+        "separate": {
+          "zh": "独立的，各自的",
+          "pos": "adj."
+        }
+      },
+      "explanation": "三项法案最初被纳入年度国防授权法案；国防授权法案谈判破裂后，参议院将其打包成独立法案。",
+      "audio": "audio/2026-12-22-03-house-export-controls-act/006.mp3"
+    },
+    {
+      "en": "They are the AI Overwatch Act, the MATCH Act and the Chip Security Act.",
+      "zh": "它们分别是《人工智能监督法案》《MATCH 法案》和《芯片安全法案》。",
+      "words": {},
+      "explanation": "三项法案分别侧重出口审批、芯片制造设备销售和防走私。",
+      "audio": "audio/2026-12-22-03-house-export-controls-act/007.mp3"
+    },
+    {
+      "en": "One bill would limit exports of the most powerful AI chips to adversaries.",
+      "zh": "其中一项法案将限制向对手国出口最强大的 AI 芯片。",
+      "words": {
+        "adversaries": {
+          "zh": "对手，敌对方",
+          "pos": "n."
+        }
+      },
+      "explanation": "《人工智能监督法案》将把特朗普政府禁止向中国、伊朗、古巴和朝鲜等对手出口最强 AI 芯片的规定写入法律。",
+      "audio": "audio/2026-12-22-03-house-export-controls-act/008.mp3"
+    },
+    {
+      "en": "It would also give Congress power to review specific export licenses.",
+      "zh": "该法案还将赋予国会审查特定出口许可证的权力。",
+      "words": {
+        "licenses": {
+          "zh": "许可证",
+          "pos": "n."
+        }
+      },
+      "explanation": "国会可以审查并阻止特定的出口许可。",
+      "audio": "audio/2026-12-22-03-house-export-controls-act/009.mp3"
+    },
+    {
+      "en": "Another bill would block chipmaking equipment sales to companies in adversary countries.",
+      "zh": "另一项法案将阻止向对手国家的公司出售芯片制造设备。",
+      "words": {
+        "chipmaking": {
+          "zh": "芯片制造",
+          "pos": "n."
+        }
+      },
+      "explanation": "《MATCH 法案》针对向“对手国家”企业出售芯片制造设备。",
+      "audio": "audio/2026-12-22-03-house-export-controls-act/010.mp3"
+    },
+    {
+      "en": "A third bill would require security tools to detect illegal chip diversion.",
+      "zh": "第三项法案将要求配备安全工具，以发现非法的芯片转运。",
+      "words": {
+        "diversion": {
+          "zh": "转移，转运（到禁止的目的地）",
+          "pos": "n."
+        }
+      },
+      "explanation": "《芯片安全法案》要求设置能发现芯片被非法转运的安全机制。",
+      "audio": "audio/2026-12-22-03-house-export-controls-act/011.mp3"
+    },
+    {
+      "en": "The effort followed a scandal involving Nvidia and its CEO.",
+      "zh": "这一推动发生在一起涉及英伟达及其首席执行官的丑闻之后。",
+      "words": {
+        "scandal": {
+          "zh": "丑闻",
+          "pos": "n."
+        }
+      },
+      "explanation": "法案在涉及英伟达及其首席执行官黄仁勋的丑闻曝光后获得更多推动力。",
+      "shot": "shots/2026-12-22-03-house-export-controls-act/005.jpg",
+      "audio": "audio/2026-12-22-03-house-export-controls-act/012.mp3"
+    }
+  ]
+}

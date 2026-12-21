@@ -1,0 +1,137 @@
+{
+  "title": "20261222 SpaceX Launches Starship Flight 16",
+  "pronunciation": {
+    "starbase": "STAR-bays"
+  },
+  "sentences": [
+    {
+      "en": "SpaceX launched Starship on its 16th test flight on December 21.",
+      "zh": "12 月 21 日，SpaceX 发射了“星舰”进行第 16 次试飞。",
+      "words": {
+        "launched": {
+          "zh": "发射",
+          "pos": "v."
+        }
+      },
+      "explanation": "来源：SpaceX（Space.com），2026-12-21\nSpaceX 在美国东部时间 12 月 21 日下午发射“星舰”进行第 16 次试飞。",
+      "shot": "shots/2026-12-22-04-spacex-starship-flight-16/001.jpg",
+      "audio": "audio/2026-12-22-04-spacex-starship-flight-16/001.mp3"
+    },
+    {
+      "en": "The rocket lifted off from Starbase in South Texas.",
+      "zh": "这枚火箭从得克萨斯州南部的“星基”发射场升空。",
+      "words": {},
+      "explanation": "星舰从 Space.com 所称的 Starbase 2 号发射台升空。",
+      "audio": "audio/2026-12-22-04-spacex-starship-flight-16/002.mp3"
+    },
+    {
+      "en": "About 6.5 minutes after liftoff, the launch tower caught the Super Heavy booster.",
+      "zh": "升空约 6.5 分钟后，发射塔捕获了“超重型”助推器。",
+      "words": {
+        "booster": {
+          "zh": "助推器",
+          "pos": "n."
+        },
+        "liftoff": {
+          "zh": "发射，升空",
+          "pos": "n."
+        }
+      },
+      "explanation": "发射塔的机械臂在半空中夹住了返回的助推器。",
+      "shot": "shots/2026-12-22-04-spacex-starship-flight-16/001.jpg",
+      "audio": "audio/2026-12-22-04-spacex-starship-flight-16/003.mp3"
+    },
+    {
+      "en": "The tower's giant robotic arms are often called \"chopsticks.\"",
+      "zh": "发射塔的巨型机械臂常被称作“筷子”。",
+      "words": {
+        "robotic": {
+          "zh": "机械的，自动的",
+          "pos": "adj."
+        }
+      },
+      "explanation": "这种“筷子”式机械臂用于在空中夹住火箭。",
+      "audio": "audio/2026-12-22-04-spacex-starship-flight-16/004.mp3"
+    },
+    {
+      "en": "This was SpaceX's first booster catch since March 2025.",
+      "zh": "这是 SpaceX 自 2025 年 3 月以来首次成功捕获助推器。",
+      "words": {
+        "catch": {
+          "zh": "捕获",
+          "pos": "n."
+        }
+      },
+      "explanation": "SpaceX 上一次捕获“超重型”助推器是在 2025 年 3 月的第 8 次试飞。",
+      "audio": "audio/2026-12-22-04-spacex-starship-flight-16/005.mp3"
+    },
+    {
+      "en": "It was also the first catch of a Version 3 booster.",
+      "zh": "这也是首个被捕获的 3.0 版（Version 3）助推器。",
+      "words": {},
+      "explanation": "此次被捕获的是升级后的 Version 3 助推器。",
+      "audio": "audio/2026-12-22-04-spacex-starship-flight-16/006.mp3"
+    },
+    {
+      "en": "The launch came one day later than planned because of a fuel leak.",
+      "zh": "由于燃料泄漏，这次发射比原计划晚了一天。",
+      "words": {
+        "leak": {
+          "zh": "泄漏",
+          "pos": "n."
+        }
+      },
+      "explanation": "SpaceX 原定 12 月 20 日发射，因发射场地面系统燃料泄漏而取消。",
+      "audio": "audio/2026-12-22-04-spacex-starship-flight-16/007.mp3"
+    },
+    {
+      "en": "The upper stage, called Ship 43, stayed in low Earth orbit.",
+      "zh": "名为 Ship 43 的上级飞船留在了近地轨道。",
+      "words": {
+        "orbit": {
+          "zh": "轨道",
+          "pos": "n."
+        }
+      },
+      "explanation": "上级飞船将在轨道上停留一段时间，等待返回时机。",
+      "shot": "shots/2026-12-22-04-spacex-starship-flight-16/001.jpg",
+      "audio": "audio/2026-12-22-04-spacex-starship-flight-16/008.mp3"
+    },
+    {
+      "en": "It is carrying 24 Starlink V3 satellites for SpaceX.",
+      "zh": "它为 SpaceX 搭载了 24 颗第三代“星链”卫星。",
+      "words": {
+        "satellites": {
+          "zh": "卫星",
+          "pos": "n."
+        }
+      },
+      "explanation": "这是第三批由“星舰”送入轨道的 Starlink V3 卫星。",
+      "audio": "audio/2026-12-22-04-spacex-starship-flight-16/009.mp3"
+    },
+    {
+      "en": "Ship 43 will try to return to Starbase and get caught on December 22.",
+      "zh": "Ship 43 将于 12 月 22 日尝试返回 Starbase 并被机械臂捕获。",
+      "words": {
+        "return": {
+          "zh": "返回",
+          "pos": "v."
+        }
+      },
+      "explanation": "飞船预计在飞行约 22.5 小时后返回，尝试由同一座发射塔捕获。",
+      "audio": "audio/2026-12-22-04-spacex-starship-flight-16/010.mp3"
+    },
+    {
+      "en": "That would be the first full recovery of an orbital launch system.",
+      "zh": "那将是轨道级发射系统的首次完整回收。",
+      "words": {
+        "recovery": {
+          "zh": "回收",
+          "pos": "n."
+        }
+      },
+      "explanation": "如果上级飞船也成功被捕获，这将是首次在单次任务中回收整套轨道火箭系统。",
+      "audio": "audio/2026-12-22-04-spacex-starship-flight-16/011.mp3"
+    }
+  ]
+}

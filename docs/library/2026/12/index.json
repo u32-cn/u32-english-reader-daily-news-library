@@ -605,7 +605,17 @@
       "title": "20261222 AIIB Expands 2027 Bond Funding",
       "level": "B1",
       "file": "2026-12-22-02-aiib-2027-bond-funding.json"
+    },
+    {
+      "title": "20261222 US House Passes Export Control Package",
+      "level": "B1",
+      "file": "2026-12-22-03-house-export-controls-act.json"
+    },
+    {
+      "title": "20261222 SpaceX Launches Starship Flight 16",
+      "level": "B1",
+      "file": "2026-12-22-04-spacex-starship-flight-16.json"
     }
   ],
-  "articleCount": 121
+  "articleCount": 123
 }
