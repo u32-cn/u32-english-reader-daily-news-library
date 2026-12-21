@@ -1,0 +1,139 @@
+{
+  "title": "20261222 AIIB Expands 2027 Bond Funding",
+  "pronunciation": {
+    "aiib": "AY-eye-eye-BEE"
+  },
+  "sentences": [
+    {
+      "en": "The Asian Infrastructure Investment Bank plans to raise its 2027 bond funding.",
+      "zh": "亚洲基础设施投资银行（亚投行）计划扩大其 2027 年的债券融资规模。",
+      "words": {
+        "infrastructure": {
+          "zh": "基础设施",
+          "pos": "n."
+        },
+        "bond": {
+          "zh": "债券",
+          "pos": "n."
+        },
+        "funding": {
+          "zh": "融资，资金",
+          "pos": "n."
+        }
+      },
+      "explanation": "来源：亚洲基础设施投资银行（新华社），2026-12-21\n亚洲基础设施投资银行（AIIB，简称亚投行）总部位于北京，2016 年开始运营。该行计划把 2027 年债券融资计划扩大到约 150 亿美元。",
+      "audio": "audio/2026-12-22-02-aiib-2027-bond-funding/001.mp3"
+    },
+    {
+      "en": "The bank aims to increase the program to about 15 billion U.S. dollars.",
+      "zh": "该行计划把这一项目规模提高到约 150 亿美元。",
+      "words": {
+        "increase": {
+          "zh": "增加，提高",
+          "pos": "v."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-22-02-aiib-2027-bond-funding/002.mp3"
+    },
+    {
+      "en": "That is up from 11 billion U.S. dollars in 2026.",
+      "zh": "这高于 2026 年的 110 亿美元。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2026-12-22-02-aiib-2027-bond-funding/003.mp3"
+    },
+    {
+      "en": "The increase reflects the bank's growing financing activities, it said.",
+      "zh": "该行表示，这一增长反映出其融资活动不断增加。",
+      "words": {
+        "reflects": {
+          "zh": "反映",
+          "pos": "v."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-22-02-aiib-2027-bond-funding/004.mp3"
+    },
+    {
+      "en": "About 7.7 billion dollars will refinance maturing debt.",
+      "zh": "其中约 77 亿美元将用于为到期债务再融资。",
+      "words": {
+        "refinance": {
+          "zh": "再融资",
+          "pos": "v."
+        },
+        "maturing": {
+          "zh": "即将到期的",
+          "pos": "adj."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-22-02-aiib-2027-bond-funding/005.mp3"
+    },
+    {
+      "en": "That will result in net new borrowing of up to 7.3 billion dollars.",
+      "zh": "这将带来最高 73 亿美元的净新增借款。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2026-12-22-02-aiib-2027-bond-funding/006.mp3"
+    },
+    {
+      "en": "The AIIB said it will keep a diversified funding strategy.",
+      "zh": "亚投行表示，将继续实行多元化的融资策略。",
+      "words": {
+        "diversified": {
+          "zh": "多元化的",
+          "pos": "adj."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-22-02-aiib-2027-bond-funding/007.mp3"
+    },
+    {
+      "en": "It will continue issuing private placements and benchmark bonds.",
+      "zh": "该行将继续发行私募债券和基准债券。",
+      "words": {
+        "benchmark": {
+          "zh": "基准的",
+          "pos": "adj."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-22-02-aiib-2027-bond-funding/008.mp3"
+    },
+    {
+      "en": "In 2026, the bank raised 11 billion dollars across seven benchmark currencies.",
+      "zh": "2026 年，该行通过七种基准货币筹集了 110 亿美元。",
+      "words": {},
+      "explanation": "七种基准货币为澳元、瑞士法郎、人民币、欧元、英镑、港元和美元。",
+      "audio": "audio/2026-12-22-02-aiib-2027-bond-funding/009.mp3"
+    },
+    {
+      "en": "Its 10-year U.S. dollar benchmark was 14 times oversubscribed.",
+      "zh": "其 10 年期美元基准债券获得了 14 倍的超额认购。",
+      "words": {
+        "oversubscribed": {
+          "zh": "超额认购的",
+          "pos": "adj."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-22-02-aiib-2027-bond-funding/010.mp3"
+    },
+    {
+      "en": "The bank also updated its Sustainable Development Bond Framework.",
+      "zh": "该行还更新了其可持续发展债券框架。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2026-12-22-02-aiib-2027-bond-funding/011.mp3"
+    },
+    {
+      "en": "The AIIB began operations in 2016 and has 111 approved members.",
+      "zh": "亚投行于 2016 年开始运营，目前拥有 111 个获批准的成员。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2026-12-22-02-aiib-2027-bond-funding/012.mp3"
+    }
+  ]
+}

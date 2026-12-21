@@ -595,7 +595,17 @@
       "title": "20261221 Serbia Arrests Former Prime Minister Vucevic",
       "level": "B1",
       "file": "2026-12-21-08-serbia-vucevic-arrested.json"
+    },
+    {
+      "title": "20261222 OpenAI Launches Voyager Program and GPT-Ada",
+      "level": "B1",
+      "file": "2026-12-22-01-openai-voyager-gpt-ada.json"
+    },
+    {
+      "title": "20261222 AIIB Expands 2027 Bond Funding",
+      "level": "B1",
+      "file": "2026-12-22-02-aiib-2027-bond-funding.json"
     }
   ],
-  "articleCount": 119
+  "articleCount": 121
 }

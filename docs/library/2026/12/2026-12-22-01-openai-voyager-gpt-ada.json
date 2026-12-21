@@ -1,0 +1,147 @@
+{
+  "title": "20261222 OpenAI Launches Voyager Program and GPT-Ada",
+  "pronunciation": {
+    "ada": "AY-duh"
+  },
+  "sentences": [
+    {
+      "en": "OpenAI launched a new program called Voyager on December 21.",
+      "zh": "12 月 21 日，OpenAI 推出了一项名为 Voyager（旅行者）的新计划。",
+      "words": {
+        "launched": {
+          "zh": "推出",
+          "pos": "v."
+        },
+        "program": {
+          "zh": "计划，项目",
+          "pos": "n."
+        }
+      },
+      "explanation": "来源：OpenAI（CNBC），2026-12-21\nOpenAI 12 月 21 日宣布推出 Voyager 计划，向部分企业和研究人员开放尚未广泛公开的前沿模型能力，首款提供的模型是 GPT-Ada。",
+      "shot": "shots/2026-12-22-01-openai-voyager-gpt-ada/001.jpg",
+      "audio": "audio/2026-12-22-01-openai-voyager-gpt-ada/001.mp3"
+    },
+    {
+      "en": "The program gives selected partners access to advanced AI, or artificial intelligence.",
+      "zh": "该计划让选定的合作伙伴能够使用先进的人工智能（AI）能力。",
+      "words": {
+        "partners": {
+          "zh": "合作伙伴",
+          "pos": "n."
+        }
+      },
+      "explanation": "AI 即人工智能（artificial intelligence）。",
+      "audio": "audio/2026-12-22-01-openai-voyager-gpt-ada/002.mp3"
+    },
+    {
+      "en": "These capabilities are not widely available to the public.",
+      "zh": "这些能力目前并未广泛面向公众开放。",
+      "words": {
+        "capabilities": {
+          "zh": "能力",
+          "pos": "n."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-22-01-openai-voyager-gpt-ada/003.mp3"
+    },
+    {
+      "en": "OpenAI said Voyager is designed to help organizations solve longstanding problems.",
+      "zh": "OpenAI 表示，Voyager 旨在帮助机构解决长期存在的问题。",
+      "words": {
+        "organizations": {
+          "zh": "机构，组织",
+          "pos": "n."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-22-01-openai-voyager-gpt-ada/004.mp3"
+    },
+    {
+      "en": "OpenAI is also offering a new model called GPT-Ada through the program.",
+      "zh": "OpenAI 还通过该计划提供一款名为 GPT-Ada 的新模型。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2026-12-22-01-openai-voyager-gpt-ada/005.mp3"
+    },
+    {
+      "en": "The company said GPT-Ada has already been transformative internally.",
+      "zh": "该公司称，GPT-Ada 在公司内部已经带来了变革性的作用。",
+      "words": {
+        "transformative": {
+          "zh": "带来变革的",
+          "pos": "adj."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-22-01-openai-voyager-gpt-ada/006.mp3"
+    },
+    {
+      "en": "CEO Sam Altman said the lessons will help OpenAI improve its public models.",
+      "zh": "首席执行官萨姆·奥尔特曼表示，这些经验将帮助 OpenAI 改进面向公众的模型。",
+      "words": {},
+      "explanation": "奥尔特曼在 X 平台上发文称，OpenAI 将利用从该计划中学到的东西，尽快、尽可能安全地推进面向所有人的模型。",
+      "shot": "shots/2026-12-22-01-openai-voyager-gpt-ada/001.jpg",
+      "audio": "audio/2026-12-22-01-openai-voyager-gpt-ada/007.mp3"
+    },
+    {
+      "en": "OpenAI said GPT-Ada went through extensive safety testing, including third-party tests.",
+      "zh": "OpenAI 表示，GPT-Ada 经过了广泛的安全测试，包括第三方测试。",
+      "words": {
+        "extensive": {
+          "zh": "广泛的，大量的",
+          "pos": "adj."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-22-01-openai-voyager-gpt-ada/008.mp3"
+    },
+    {
+      "en": "The company said the model's advanced capabilities warrant particular care.",
+      "zh": "该公司表示，该模型的先进能力需要特别谨慎对待。",
+      "words": {
+        "warrant": {
+          "zh": "需要，值得",
+          "pos": "v."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-22-01-openai-voyager-gpt-ada/009.mp3"
+    },
+    {
+      "en": "Early results include progress in chip design, robotics, software engineering and game design.",
+      "zh": "早期成果包括在芯片设计、机器人、软件工程和游戏设计方面的进展。",
+      "words": {
+        "robotics": {
+          "zh": "机器人技术",
+          "pos": "n."
+        },
+        "engineering": {
+          "zh": "工程",
+          "pos": "n."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-22-01-openai-voyager-gpt-ada/010.mp3"
+    },
+    {
+      "en": "Companies including AMD, Epic Games and Shopify tested GPT-Ada before the launch.",
+      "zh": "超威半导体（AMD）、Epic Games 和 Shopify 等公司在计划上线前测试了 GPT-Ada。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2026-12-22-01-openai-voyager-gpt-ada/011.mp3"
+    },
+    {
+      "en": "OpenAI said it plans to bring some capabilities to its public products.",
+      "zh": "OpenAI 表示，计划将其中部分能力引入面向公众的产品。",
+      "words": {
+        "public": {
+          "zh": "面向公众的",
+          "pos": "adj."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-22-01-openai-voyager-gpt-ada/012.mp3"
+    }
+  ]
+}
