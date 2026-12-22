@@ -1,0 +1,166 @@
+{
+  "title": "20261223 Peru Mudslide Kills at Least 23",
+  "pronunciation": {
+    "puno": "POO-noh",
+    "san gaban": "sahn gah-BAHN",
+    "vinelli": "vee-NEH-lee",
+    "tangherlini": "tan-ger-LEE-nee",
+    "huancavelica": "wahn-kah-veh-LEE-kah"
+  },
+  "sentences": [
+    {
+      "en": "At least 23 people died in a mudslide in Peru's Puno region.",
+      "zh": "秘鲁普诺省一场泥石流造成至少 23 人死亡。",
+      "words": {
+        "mudslide": {
+          "zh": "泥石流",
+          "pos": "n."
+        },
+        "region": {
+          "zh": "地区；省",
+          "pos": "n."
+        }
+      },
+      "explanation": "来源：秘鲁政府（法国24台），2026-12-22\n消息由法新社发自利马，法国24台于 12 月 22 日发布。",
+      "audio": "audio/2026-12-23-04-peru-puno-mudslide/001.mp3"
+    },
+    {
+      "en": "The government announced the death toll on Tuesday, December 22.",
+      "zh": "政府于 12 月 22 日周二公布了死亡人数。",
+      "words": {
+        "toll": {
+          "zh": "（事故的）死亡人数",
+          "pos": "n."
+        }
+      },
+      "explanation": "泥石流发生在周一夜晚的安第斯山区。",
+      "shot": "shots/2026-12-23-04-peru-puno-mudslide/002.jpg",
+      "audio": "audio/2026-12-23-04-peru-puno-mudslide/002.mp3"
+    },
+    {
+      "en": "The mudslide swept away several vehicles on a road through the Peruvian Andes.",
+      "zh": "泥石流冲走了穿过秘鲁安第斯山脉一条公路上的多辆汽车。",
+      "words": {
+        "swept": {
+          "zh": "冲走；卷走",
+          "pos": "v."
+        },
+        "vehicles": {
+          "zh": "车辆",
+          "pos": "n."
+        }
+      },
+      "explanation": "当地媒体播出的画面显示，被砸毁的车辆翻倒在布满泥石的河床里。",
+      "shot": "shots/2026-12-23-04-peru-puno-mudslide/002.jpg",
+      "audio": "audio/2026-12-23-04-peru-puno-mudslide/003.mp3"
+    },
+    {
+      "en": "It struck the town of San Gaban on Monday night.",
+      "zh": "泥石流于周一夜间袭击了圣加万镇。",
+      "words": {
+        "struck": {
+          "zh": "袭击；侵袭",
+          "pos": "v."
+        }
+      },
+      "explanation": "圣加万（San Gaban）位于普诺省的安第斯山麓。",
+      "audio": "audio/2026-12-23-04-peru-puno-mudslide/004.mp3"
+    },
+    {
+      "en": "It followed heavy rains that authorities linked to El Nino, an ocean warming phenomenon.",
+      "zh": "此前强降雨，当局将其与厄尔尼诺这一海洋变暖现象联系起来。",
+      "words": {
+        "phenomenon": {
+          "zh": "现象",
+          "pos": "n."
+        }
+      },
+      "explanation": "厄尔尼诺（El Nino）指太平洋海水异常变暖的现象。",
+      "audio": "audio/2026-12-23-04-peru-puno-mudslide/005.mp3"
+    },
+    {
+      "en": "Five of the dead are children, Transport Minister Angello Tangherlini said.",
+      "zh": "交通部长安杰洛·坦格尔利尼说，死者中有五名儿童。",
+      "words": {
+        "minister": {
+          "zh": "部长",
+          "pos": "n."
+        }
+      },
+      "explanation": "坦格尔利尼还告诉记者，泥石流“巨大”，降雨阻碍了救援。",
+      "audio": "audio/2026-12-23-04-peru-puno-mudslide/006.mp3"
+    },
+    {
+      "en": "He said 120 people were injured.",
+      "zh": "他说有 120 人受伤。",
+      "words": {
+        "injured": {
+          "zh": "受伤的",
+          "pos": "adj."
+        }
+      },
+      "explanation": "伤者在附近医疗中心接受救治。",
+      "shot": "shots/2026-12-23-04-peru-puno-mudslide/006.jpg",
+      "audio": "audio/2026-12-23-04-peru-puno-mudslide/007.mp3"
+    },
+    {
+      "en": "Rescuers kept searching for survivors, said Marco Vinelli.",
+      "zh": "马尔科·维内利说，救援人员仍在搜寻生还者。",
+      "words": {
+        "rescuers": {
+          "zh": "救援人员",
+          "pos": "n."
+        },
+        "survivors": {
+          "zh": "生还者；幸存者",
+          "pos": "n."
+        }
+      },
+      "explanation": "维内利负责厄尔尼诺风险管理工作。",
+      "audio": "audio/2026-12-23-04-peru-puno-mudslide/008.mp3"
+    },
+    {
+      "en": "He heads the National Commission for El Nino Risk Management.",
+      "zh": "他领导国家厄尔尼诺风险管理委员会。",
+      "words": {},
+      "explanation": "该委员会负责协调厄尔尼诺相关灾害的应对。",
+      "audio": "audio/2026-12-23-04-peru-puno-mudslide/009.mp3"
+    },
+    {
+      "en": "A landslide in Huancavelica killed 25 people five days earlier.",
+      "zh": "五天前，万卡韦利卡一场山体滑坡造成 25 人死亡。",
+      "words": {},
+      "explanation": "这是秘鲁五天内发生的第二起此类灾害。",
+      "audio": "audio/2026-12-23-04-peru-puno-mudslide/010.mp3"
+    },
+    {
+      "en": "More than 200 metres of the highway connecting Peru and Brazil collapsed.",
+      "zh": "这条连接秘鲁与巴西的公路有 200 多米坍塌。",
+      "words": {
+        "highway": {
+          "zh": "公路",
+          "pos": "n."
+        },
+        "collapsed": {
+          "zh": "坍塌",
+          "pos": "v."
+        }
+      },
+      "explanation": "交通部确认该路段交通已暂停。",
+      "audio": "audio/2026-12-23-04-peru-puno-mudslide/011.mp3"
+    },
+    {
+      "en": "Two buses carrying dozens of passengers were among the vehicles hit.",
+      "zh": "两辆载有数十名乘客的巴士也在被冲走的车辆之中。",
+      "words": {
+        "passengers": {
+          "zh": "乘客",
+          "pos": "n."
+        }
+      },
+      "explanation": "圣加万镇长安东尼奥·埃斯科瓦尔说，部分生还者打破车窗逃生。",
+      "shot": "shots/2026-12-23-04-peru-puno-mudslide/002.jpg",
+      "audio": "audio/2026-12-23-04-peru-puno-mudslide/012.mp3"
+    }
+  ]
+}

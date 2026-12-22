@@ -1,0 +1,152 @@
+{
+  "title": "20261223 SpaceX Recovers Starship Rocket Whole",
+  "pronunciation": {
+    "starbase": "STAR-bays",
+    "starlink": "STAR-link"
+  },
+  "sentences": [
+    {
+      "en": "SpaceX caught the upper stage of its Starship rocket on Tuesday, December 22.",
+      "zh": "SpaceX 于 12 月 22 日周二捕获了星舰火箭的上面级。",
+      "words": {
+        "upper": {
+          "zh": "上面的；上部的",
+          "pos": "adj."
+        }
+      },
+      "explanation": "来源：SpaceX（《科学美国人》），2026-12-22\n星舰第 16 次试飞的上面级被发射塔机械臂捕获。",
+      "audio": "audio/2026-12-23-03-spacex-starship-full-recovery/001.mp3"
+    },
+    {
+      "en": "For the first time, a rocket went to orbit and returned to Earth whole.",
+      "zh": "一枚火箭首次进入轨道后又完整地返回地球。",
+      "words": {
+        "orbit": {
+          "zh": "轨道",
+          "pos": "n."
+        }
+      },
+      "explanation": "这是史上首次完整回收一枚轨道级火箭。",
+      "audio": "audio/2026-12-23-03-spacex-starship-full-recovery/002.mp3"
+    },
+    {
+      "en": "The upper stage fell from the sky over South Texas at 2:45 P.M. EST.",
+      "zh": "美国东部时间下午 2 时 45 分，上面级从南得克萨斯上空坠落。",
+      "words": {},
+      "explanation": "上面级在降落时重新点燃发动机减速。",
+      "audio": "audio/2026-12-23-03-spacex-starship-full-recovery/003.mp3"
+    },
+    {
+      "en": "It relit its engines and swiveled into the launch tower's giant mechanical arms.",
+      "zh": "它重新点燃发动机，并转入发射塔巨大的机械臂之中。",
+      "words": {
+        "relit": {
+          "zh": "重新点燃",
+          "pos": "v."
+        },
+        "swiveled": {
+          "zh": "转动；旋转",
+          "pos": "v."
+        }
+      },
+      "explanation": "这对机械臂被 SpaceX 称为“筷子”，用来在空中夹住返回的火箭。",
+      "audio": "audio/2026-12-23-03-spacex-starship-full-recovery/004.mp3"
+    },
+    {
+      "en": "The tower had launched it from Starbase, Texas, a day earlier.",
+      "zh": "一天前，同一座发射塔将它从得克萨斯州星舰基地发射升空。",
+      "words": {},
+      "explanation": "发射塔位于得克萨斯州海岸的星舰基地（Starbase）。",
+      "audio": "audio/2026-12-23-03-spacex-starship-full-recovery/005.mp3"
+    },
+    {
+      "en": "Its Super Heavy booster had already flown home on Monday.",
+      "zh": "它的“超重型”助推器已于周一返回。",
+      "words": {
+        "booster": {
+          "zh": "助推器",
+          "pos": "n."
+        }
+      },
+      "explanation": "超重型助推器是星舰火箭的第一级。",
+      "shot": "shots/2026-12-23-03-spacex-starship-full-recovery/006.jpg",
+      "audio": "audio/2026-12-23-03-spacex-starship-full-recovery/006.mp3"
+    },
+    {
+      "en": "The same tower caught the booster six and a half minutes after liftoff.",
+      "zh": "发射升空六分半钟后，同一座发射塔就捕获了这台助推器。",
+      "words": {
+        "liftoff": {
+          "zh": "升空；发射",
+          "pos": "n."
+        }
+      },
+      "explanation": "助推器在空中被机械臂夹住，没有落入海中。",
+      "shot": "shots/2026-12-23-03-spacex-starship-full-recovery/006.jpg",
+      "audio": "audio/2026-12-23-03-spacex-starship-full-recovery/007.mp3"
+    },
+    {
+      "en": "The upper stage, called Ship 43, also released 24 Starlink V3 satellites.",
+      "zh": "这个名为“飞船 43”的上面级还释放了 24 颗星链 V3 卫星。",
+      "words": {
+        "satellites": {
+          "zh": "卫星",
+          "pos": "n."
+        }
+      },
+      "explanation": "星链（Starlink）是 SpaceX 的卫星互联网网络。",
+      "audio": "audio/2026-12-23-03-spacex-starship-full-recovery/008.mp3"
+    },
+    {
+      "en": "SpaceX had caught each half separately before, but never both in one mission.",
+      "zh": "SpaceX 此前分别捕获过这两个部分，但从未在同一次任务中同时做到。",
+      "words": {
+        "separately": {
+          "zh": "分别地",
+          "pos": "adv."
+        },
+        "mission": {
+          "zh": "任务",
+          "pos": "n."
+        }
+      },
+      "explanation": "此前 SpaceX 在 2024 年 10 月首次捕获助推器，上月首次捕获上面级。",
+      "audio": "audio/2026-12-23-03-spacex-starship-full-recovery/009.mp3"
+    },
+    {
+      "en": "The only disposable part of this flight was its payload of satellites.",
+      "zh": "这次飞行中唯一一次性使用的部分是它所搭载的卫星载荷。",
+      "words": {
+        "disposable": {
+          "zh": "一次性的；用完即弃的",
+          "pos": "adj."
+        },
+        "payload": {
+          "zh": "载荷",
+          "pos": "n."
+        }
+      },
+      "explanation": "载荷即火箭送入太空的卫星。",
+      "audio": "audio/2026-12-23-03-spacex-starship-full-recovery/010.mp3"
+    },
+    {
+      "en": "No Starship orbiter has flown twice, and SpaceX has not announced a reuse.",
+      "zh": "目前还没有星舰飞船飞过两次，SpaceX 也未宣布会再次使用这两部分。",
+      "words": {
+        "orbiter": {
+          "zh": "轨道飞行器；飞船",
+          "pos": "n."
+        }
+      },
+      "explanation": "捕获火箭与真正重复使用火箭并不相同。",
+      "audio": "audio/2026-12-23-03-spacex-starship-full-recovery/011.mp3"
+    },
+    {
+      "en": "A Starship launch from NASA's Kennedy Space Center could come in January.",
+      "zh": "从 NASA 肯尼迪航天中心发射星舰可能在 1 月进行。",
+      "words": {},
+      "explanation": "NASA 即美国国家航空航天局；该说法来自 SpaceX 首席执行官马斯克。",
+      "audio": "audio/2026-12-23-03-spacex-starship-full-recovery/012.mp3"
+    }
+  ]
+}
