@@ -615,7 +615,17 @@
       "title": "20261222 SpaceX Launches Starship Flight 16",
       "level": "B1",
       "file": "2026-12-22-04-spacex-starship-flight-16.json"
+    },
+    {
+      "title": "20261222 UN Council Recommends Caretaker Chief",
+      "level": "B1",
+      "file": "2026-12-22-05-un-caretaker-secretary-general.json"
+    },
+    {
+      "title": "20261222 Asian Shares Slip on Chip Curbs",
+      "level": "B1",
+      "file": "2026-12-22-06-asian-shares-chip-curbs.json"
     }
   ],
-  "articleCount": 123
+  "articleCount": 125
 }

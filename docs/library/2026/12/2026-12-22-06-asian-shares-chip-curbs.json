@@ -1,0 +1,152 @@
+{
+  "title": "20261222 Asian Shares Slip on Chip Curbs",
+  "pronunciation": {
+    "msci": "M-S-C-I",
+    "kospi": "KOH-spee"
+  },
+  "sentences": [
+    {
+      "en": "Asian shares weakened on Tuesday as worries about AI, or artificial intelligence, returned.",
+      "zh": "随着对人工智能的担忧再度浮现，亚洲股市周二走弱。",
+      "words": {
+        "weakened": {
+          "zh": "走弱，下跌",
+          "pos": "v."
+        }
+      },
+      "explanation": "来源：路透社（Global Banking & Finance Review），2026-12-22\n亚洲股市周二走弱，假日前的交易较为清淡，市场波动有限。",
+      "audio": "audio/2026-12-22-06-asian-shares-chip-curbs/001.mp3"
+    },
+    {
+      "en": "The US House of Representatives had approved broad chip export-control legislation.",
+      "zh": "美国众议院此前通过了范围广泛的芯片出口管制立法。",
+      "words": {
+        "approved": {
+          "zh": "批准，通过",
+          "pos": "v."
+        },
+        "legislation": {
+          "zh": "立法，法案",
+          "pos": "n."
+        }
+      },
+      "explanation": "这项法案旨在限制中国获取美国的敏感技术。",
+      "audio": "audio/2026-12-22-06-asian-shares-chip-curbs/002.mp3"
+    },
+    {
+      "en": "MSCI's broadest Asia-Pacific shares index outside Japan fell 0.8 per cent.",
+      "zh": "明晟（MSCI）亚太（除日本外）最广泛股指下跌 0.8%。",
+      "words": {
+        "index": {
+          "zh": "指数",
+          "pos": "n."
+        }
+      },
+      "explanation": "该指数从一周高点回落。",
+      "audio": "audio/2026-12-22-06-asian-shares-chip-curbs/003.mp3"
+    },
+    {
+      "en": "Japan's Nikkei dropped 0.4 per cent.",
+      "zh": "日本日经指数下跌 0.4%。",
+      "words": {
+        "dropped": {
+          "zh": "下跌",
+          "pos": "v."
+        }
+      },
+      "explanation": "日本股市同样走低。",
+      "shot": "shots/2026-12-22-06-asian-shares-chip-curbs/004.jpg",
+      "audio": "audio/2026-12-22-06-asian-shares-chip-curbs/004.mp3"
+    },
+    {
+      "en": "South Korea's Kospi weakened 2 per cent.",
+      "zh": "韩国综合股价指数（Kospi）下跌 2%。",
+      "words": {},
+      "explanation": "韩国股市的跌幅在亚洲市场中较为明显。",
+      "audio": "audio/2026-12-22-06-asian-shares-chip-curbs/005.mp3"
+    },
+    {
+      "en": "Market heavyweight SK Hynix fell more than 3 per cent.",
+      "zh": "市场权重股 SK 海力士下跌超过 3%。",
+      "words": {
+        "heavyweight": {
+          "zh": "权重股；重量级企业",
+          "pos": "n."
+        }
+      },
+      "explanation": "SK 海力士是韩国主要的半导体企业之一。",
+      "audio": "audio/2026-12-22-06-asian-shares-chip-curbs/006.mp3"
+    },
+    {
+      "en": "It would force allies like Japan and the Netherlands to tighten export controls.",
+      "zh": "该法案将迫使日本、荷兰等盟友收紧出口管制。",
+      "words": {
+        "allies": {
+          "zh": "盟友",
+          "pos": "n."
+        },
+        "tighten": {
+          "zh": "收紧",
+          "pos": "v."
+        }
+      },
+      "explanation": "法案要求盟友采取更严格的出口管制，否则将面临美国的单方面限制。",
+      "audio": "audio/2026-12-22-06-asian-shares-chip-curbs/007.mp3"
+    },
+    {
+      "en": "Otherwise, they could face unilateral US restrictions on their equipment.",
+      "zh": "否则，它们的设备可能面临美国的单方面限制。",
+      "words": {
+        "unilateral": {
+          "zh": "单方面的",
+          "pos": "adj."
+        }
+      },
+      "explanation": "这是法案对盟国设备出口提出的条件。",
+      "audio": "audio/2026-12-22-06-asian-shares-chip-curbs/008.mp3"
+    },
+    {
+      "en": "Kyle Rodda of Capital.com said chip restrictions were weighing on sentiment.",
+      "zh": "Capital.com 的凯尔·罗达表示，芯片限制正在打压市场情绪。",
+      "words": {
+        "sentiment": {
+          "zh": "情绪，人气",
+          "pos": "n."
+        }
+      },
+      "explanation": "罗达是 Capital.com 的高级金融市场分析师。",
+      "audio": "audio/2026-12-22-06-asian-shares-chip-curbs/009.mp3"
+    },
+    {
+      "en": "He said tighter AI regulation from Congress was a bigger risk.",
+      "zh": "他说，来自美国国会更严格的人工智能监管是更大的风险。",
+      "words": {
+        "regulation": {
+          "zh": "监管，法规",
+          "pos": "n."
+        }
+      },
+      "explanation": "他认为，即将由民主党主导的国会可能推出更严格的 AI 监管。",
+      "audio": "audio/2026-12-22-06-asian-shares-chip-curbs/010.mp3"
+    },
+    {
+      "en": "Nasdaq futures declined 0.1 per cent while S&P 500 futures were weaker.",
+      "zh": "纳斯达克期货下跌 0.1%，标普 500 期货也走弱。",
+      "words": {
+        "futures": {
+          "zh": "期货",
+          "pos": "n."
+        }
+      },
+      "explanation": "美股期货也显示华尔街可能低开。",
+      "audio": "audio/2026-12-22-06-asian-shares-chip-curbs/011.mp3"
+    },
+    {
+      "en": "The US dollar index traded at 106.15, pulling back from a 21-month high.",
+      "zh": "美元指数报 106.15，从 21 个月高点回落。",
+      "words": {},
+      "explanation": "美元此前连续八周上涨，一些投资者选择获利了结。",
+      "audio": "audio/2026-12-22-06-asian-shares-chip-curbs/012.mp3"
+    }
+  ]
+}
