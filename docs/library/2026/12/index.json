@@ -625,7 +625,17 @@
       "title": "20261222 Asian Shares Slip on Chip Curbs",
       "level": "B1",
       "file": "2026-12-22-06-asian-shares-chip-curbs.json"
+    },
+    {
+      "title": "20261222 New Ministers Sworn In in Malaysia",
+      "level": "B1",
+      "file": "2026-12-22-07-malaysia-ministers-sworn-in.json"
+    },
+    {
+      "title": "20261222 China Express Deliveries Top 200 Billion",
+      "level": "B1",
+      "file": "2026-12-22-08-china-express-deliveries-200b.json"
     }
   ],
-  "articleCount": 125
+  "articleCount": 127
 }

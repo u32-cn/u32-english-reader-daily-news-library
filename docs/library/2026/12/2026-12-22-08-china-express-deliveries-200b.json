@@ -1,0 +1,152 @@
+{
+  "title": "20261222 China Express Deliveries Top 200 Billion",
+  "pronunciation": {
+    "ulanqab": "oo-LAHN-chahb",
+    "catl": "C-A-T-L",
+    "chery": "CHEH-ree"
+  },
+  "sentences": [
+    {
+      "en": "China's annual express delivery volume passed 200 billion packages for the first time.",
+      "zh": "中国年度快递业务量首次突破 2000 亿件。",
+      "words": {
+        "annual": {
+          "zh": "年度的",
+          "pos": "adj."
+        },
+        "volume": {
+          "zh": "总量；业务量",
+          "pos": "n."
+        },
+        "packages": {
+          "zh": "包裹；件",
+          "pos": "n."
+        }
+      },
+      "explanation": "来源：中国国家邮政局（CGTN），2026-12-22\n国家邮政局数据显示，中国快递年业务量首次突破 2000 亿件。",
+      "shot": "shots/2026-12-22-08-china-express-deliveries-200b/001.jpg",
+      "audio": "audio/2026-12-22-08-china-express-deliveries-200b/001.mp3"
+    },
+    {
+      "en": "The State Post Bureau released the data on December 22.",
+      "zh": "国家邮政局于 12 月 22 日发布了这一数据。",
+      "words": {
+        "bureau": {
+          "zh": "局",
+          "pos": "n."
+        }
+      },
+      "explanation": "国家邮政局是中国邮政与快递行业的监管部门。",
+      "audio": "audio/2026-12-22-08-china-express-deliveries-200b/002.mp3"
+    },
+    {
+      "en": "The 200 billionth parcel was sent on Monday from Hangzhou.",
+      "zh": "第 2000 亿件快件于周一从杭州寄出。",
+      "words": {
+        "parcel": {
+          "zh": "快件；包裹",
+          "pos": "n."
+        }
+      },
+      "explanation": "第 2000 亿件快件产生的日期是 12 月 21 日。",
+      "audio": "audio/2026-12-22-08-china-express-deliveries-200b/003.mp3"
+    },
+    {
+      "en": "It was a shipment of computing servers handled by SF Express.",
+      "zh": "这是一批由顺丰速运承运的算力服务器。",
+      "words": {
+        "shipment": {
+          "zh": "一批货物",
+          "pos": "n."
+        }
+      },
+      "explanation": "computing servers 指用于数据计算的服务器设备。",
+      "audio": "audio/2026-12-22-08-china-express-deliveries-200b/004.mp3"
+    },
+    {
+      "en": "Its destination was Ulanqab in Inner Mongolia.",
+      "zh": "它的目的地是内蒙古乌兰察布。",
+      "words": {
+        "destination": {
+          "zh": "目的地",
+          "pos": "n."
+        }
+      },
+      "explanation": "Ulanqab 即内蒙古自治区乌兰察布市。",
+      "audio": "audio/2026-12-22-08-china-express-deliveries-200b/005.mp3"
+    },
+    {
+      "en": "China first passed 100 billion parcels in 2021, five years earlier.",
+      "zh": "中国在 2021 年首次突破 1000 亿件，距今仅五年。",
+      "words": {},
+      "explanation": "从 1000 亿件到 2000 亿件，中国快递年业务量翻了一倍。",
+      "audio": "audio/2026-12-22-08-china-express-deliveries-200b/006.mp3"
+    },
+    {
+      "en": "This means more than 560 million parcels were sent each day this year.",
+      "zh": "这意味着今年平均每天寄出超过 5.6 亿件包裹。",
+      "words": {},
+      "explanation": "原文还提到，这相当于每秒超过 6500 件。",
+      "shot": "shots/2026-12-22-08-china-express-deliveries-200b/001.jpg",
+      "audio": "audio/2026-12-22-08-china-express-deliveries-200b/007.mp3"
+    },
+    {
+      "en": "Courier companies now also work inside advanced manufacturing supply chains.",
+      "zh": "快递企业如今还深入到先进制造业的供应链中。",
+      "words": {
+        "courier": {
+          "zh": "快递；快递公司",
+          "pos": "n."
+        },
+        "manufacturing": {
+          "zh": "制造业",
+          "pos": "n."
+        }
+      },
+      "explanation": "快递公司不再只负责送包裹，还提供综合物流服务。",
+      "audio": "audio/2026-12-22-08-china-express-deliveries-200b/008.mp3"
+    },
+    {
+      "en": "In Fujian, they provide tailored logistics for battery maker CATL.",
+      "zh": "在福建，它们为电池制造商宁德时代提供定制物流服务。",
+      "words": {
+        "tailored": {
+          "zh": "定制的",
+          "pos": "adj."
+        },
+        "logistics": {
+          "zh": "物流",
+          "pos": "n."
+        }
+      },
+      "explanation": "CATL 即宁德时代新能源科技股份有限公司。",
+      "audio": "audio/2026-12-22-08-china-express-deliveries-200b/009.mp3"
+    },
+    {
+      "en": "In Anhui, they handle logistics for automaker Chery.",
+      "zh": "在安徽，它们为汽车制造商奇瑞提供物流服务。",
+      "words": {},
+      "explanation": "服务范围覆盖零部件入厂、整车配送和售后服务。",
+      "audio": "audio/2026-12-22-08-china-express-deliveries-200b/010.mp3"
+    },
+    {
+      "en": "Central and western China held larger shares of parcel volume this year.",
+      "zh": "今年中西部地区占全国快递业务量的比重有所提高。",
+      "words": {
+        "shares": {
+          "zh": "份额；比重",
+          "pos": "n."
+        }
+      },
+      "explanation": "快递网络正在向中西部延伸，布局更加均衡。",
+      "audio": "audio/2026-12-22-08-china-express-deliveries-200b/011.mp3"
+    },
+    {
+      "en": "In the first 11 months, their shares reached 20.9 percent and 10.5 percent.",
+      "zh": "前 11 个月，中部和西部的占比分别达到 20.9% 和 10.5%。",
+      "words": {},
+      "explanation": "国家邮政局数据显示，这两个占比较 2025 年分别提高 1.1 和 1.0 个百分点。",
+      "audio": "audio/2026-12-22-08-china-express-deliveries-200b/012.mp3"
+    }
+  ]
+}

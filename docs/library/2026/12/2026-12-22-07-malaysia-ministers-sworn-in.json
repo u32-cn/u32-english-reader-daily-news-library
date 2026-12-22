@@ -1,0 +1,155 @@
+{
+  "title": "20261222 New Ministers Sworn In in Malaysia",
+  "pronunciation": {
+    "anwar": "AHN-wahr",
+    "zahid": "ZAH-hid",
+    "istana": "is-TAH-nah",
+    "amirudin": "ah-mee-ROO-din"
+  },
+  "sentences": [
+    {
+      "en": "Johan Mahmood Merican and Amirudin Shari were sworn in as Malaysian ministers on December 22.",
+      "zh": "约翰·马哈茂德·梅里肯和阿米鲁丁·沙里于 12 月 22 日宣誓就任马来西亚部长。",
+      "words": {
+        "sworn": {
+          "zh": "宣誓（sworn in 宣誓就职）",
+          "pos": "v."
+        }
+      },
+      "explanation": "来源：马来西亚政府（马来西亚国家通讯社），2026-12-22\n马来西亚总理安瓦尔宣布内阁人事调整后，两名新部长在国家王宫宣誓就职。",
+      "shot": "shots/2026-12-22-07-malaysia-ministers-sworn-in/001.jpg",
+      "audio": "audio/2026-12-22-07-malaysia-ministers-sworn-in/001.mp3"
+    },
+    {
+      "en": "The ceremony took place before King Sultan Ibrahim at Istana Negara.",
+      "zh": "仪式在国家王宫举行，由最高元首易卜拉欣主持。",
+      "words": {
+        "ceremony": {
+          "zh": "仪式",
+          "pos": "n."
+        }
+      },
+      "explanation": "Istana Negara 即马来西亚国家王宫。",
+      "shot": "shots/2026-12-22-07-malaysia-ministers-sworn-in/001.jpg",
+      "audio": "audio/2026-12-22-07-malaysia-ministers-sworn-in/002.mp3"
+    },
+    {
+      "en": "Johan became Finance Minister, and Amirudin became Minister in the Prime Minister's Department.",
+      "zh": "梅里肯出任财政部长，阿米鲁丁出任总理府部长。",
+      "words": {},
+      "explanation": "总理府部长负责协助总理处理跨部门事务。",
+      "audio": "audio/2026-12-22-07-malaysia-ministers-sworn-in/003.mp3"
+    },
+    {
+      "en": "Prime Minister Anwar Ibrahim attended the ceremony at the palace.",
+      "zh": "总理安瓦尔·易卜拉欣出席了在王宫举行的仪式。",
+      "words": {
+        "attended": {
+          "zh": "出席",
+          "pos": "v."
+        }
+      },
+      "explanation": "安瓦尔本人也出席了授职与宣誓仪式。",
+      "audio": "audio/2026-12-22-07-malaysia-ministers-sworn-in/004.mp3"
+    },
+    {
+      "en": "Earlier that morning, Johan took his oath as a Senator.",
+      "zh": "当天上午早些时候，梅里肯先宣誓就任参议员。",
+      "words": {
+        "oath": {
+          "zh": "誓言；宣誓",
+          "pos": "n."
+        },
+        "senator": {
+          "zh": "参议员",
+          "pos": "n."
+        }
+      },
+      "explanation": "要先成为参议员，他才能被任命为内阁部长。",
+      "audio": "audio/2026-12-22-07-malaysia-ministers-sworn-in/005.mp3"
+    },
+    {
+      "en": "The oath was needed before he could join the Cabinet.",
+      "zh": "他必须先完成这一宣誓，才能进入内阁。",
+      "words": {
+        "cabinet": {
+          "zh": "内阁",
+          "pos": "n."
+        }
+      },
+      "explanation": "这一步是马来西亚任命非民选人士入阁的程序要求。",
+      "audio": "audio/2026-12-22-07-malaysia-ministers-sworn-in/006.mp3"
+    },
+    {
+      "en": "Anwar announced the appointments on December 21, after a cabinet reshuffle.",
+      "zh": "安瓦尔在 12 月 21 日内阁改组后宣布了这些任命。",
+      "words": {
+        "announced": {
+          "zh": "宣布",
+          "pos": "v."
+        },
+        "reshuffle": {
+          "zh": "改组",
+          "pos": "n."
+        }
+      },
+      "explanation": "这次改组获得了最高元首的同意。",
+      "audio": "audio/2026-12-22-07-malaysia-ministers-sworn-in/007.mp3"
+    },
+    {
+      "en": "In the reshuffle, Anwar gave up the Finance Minister post.",
+      "zh": "在改组中，安瓦尔卸任了财政部长一职。",
+      "words": {},
+      "explanation": "安瓦尔此前同时兼任总理和财政部长。",
+      "audio": "audio/2026-12-22-07-malaysia-ministers-sworn-in/008.mp3"
+    },
+    {
+      "en": "He took the Home Minister portfolio instead.",
+      "zh": "他转而出任内政部长。",
+      "words": {
+        "portfolio": {
+          "zh": "部长职务",
+          "pos": "n."
+        }
+      },
+      "explanation": "内政部长负责国内安全与治安事务。",
+      "audio": "audio/2026-12-22-07-malaysia-ministers-sworn-in/009.mp3"
+    },
+    {
+      "en": "The change came after Barisan Nasional withdrew support for Anwar's government.",
+      "zh": "这一变化发生在国民阵线撤回对安瓦尔政府的支持之后。",
+      "words": {
+        "withdrew": {
+          "zh": "撤回",
+          "pos": "v."
+        }
+      },
+      "explanation": "Barisan Nasional 即国民阵线，简称国阵。",
+      "audio": "audio/2026-12-22-07-malaysia-ministers-sworn-in/010.mp3"
+    },
+    {
+      "en": "Its chairman, Ahmad Zahid Hamidi, said the party had lost confidence in Anwar.",
+      "zh": "国阵主席艾哈迈德·扎希德·哈米迪表示，国阵已对安瓦尔失去信任。",
+      "words": {
+        "confidence": {
+          "zh": "信任",
+          "pos": "n."
+        }
+      },
+      "explanation": "扎希德·哈米迪同时是马来民族统一机构（巫统）主席。",
+      "audio": "audio/2026-12-22-07-malaysia-ministers-sworn-in/011.mp3"
+    },
+    {
+      "en": "Then all Barisan Nasional ministers and deputy ministers agreed to resign.",
+      "zh": "随后，所有来自国民阵线的部长和副部长都同意辞职。",
+      "words": {
+        "deputy": {
+          "zh": "副职",
+          "pos": "n."
+        }
+      },
+      "explanation": "这使团结政府的部长人选出现变动。",
+      "audio": "audio/2026-12-22-07-malaysia-ministers-sworn-in/012.mp3"
+    }
+  ]
+}
