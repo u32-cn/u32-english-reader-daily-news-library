@@ -635,7 +635,17 @@
       "title": "20261222 China Express Deliveries Top 200 Billion",
       "level": "B1",
       "file": "2026-12-22-08-china-express-deliveries-200b.json"
+    },
+    {
+      "title": "20261223 Oil Prices Jump on Tanker Attacks",
+      "level": "B1",
+      "file": "2026-12-23-01-oil-prices-tanker-attacks.json"
+    },
+    {
+      "title": "20261223 Israel Signs AI Deal With Nebius",
+      "level": "B1",
+      "file": "2026-12-23-02-israel-nebius-ai-deal.json"
     }
   ],
-  "articleCount": 127
+  "articleCount": 129
 }

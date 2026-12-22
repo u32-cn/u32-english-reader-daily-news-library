@@ -1,0 +1,148 @@
+{
+  "title": "20261223 Oil Prices Jump on Tanker Attacks",
+  "pronunciation": {
+    "hormuz": "hor-MOOZ",
+    "basra": "BAH-sruh",
+    "houthis": "HOO-theez"
+  },
+  "sentences": [
+    {
+      "en": "Oil prices rose more than 3 per cent on Tuesday, December 22.",
+      "zh": "12 月 22 日周二，国际油价上涨超过 3%。",
+      "words": {
+        "prices": {
+          "zh": "价格",
+          "pos": "n."
+        }
+      },
+      "explanation": "来源：《国民报》（The National），2026-12-22\n周二中东多起油轮遇袭事件推动油价上涨。",
+      "shot": "shots/2026-12-23-01-oil-prices-tanker-attacks/002.jpg",
+      "audio": "audio/2026-12-23-01-oil-prices-tanker-attacks/001.mp3"
+    },
+    {
+      "en": "Attacks on tankers spread from the Strait of Hormuz to Iraq's Basra port.",
+      "zh": "针对油轮的袭击从霍尔木兹海峡蔓延到伊拉克巴士拉港。",
+      "words": {
+        "spread": {
+          "zh": "蔓延；扩展",
+          "pos": "v."
+        }
+      },
+      "explanation": "巴士拉港是伊拉克主要的石油出口枢纽。",
+      "shot": "shots/2026-12-23-01-oil-prices-tanker-attacks/002.jpg",
+      "audio": "audio/2026-12-23-01-oil-prices-tanker-attacks/002.mp3"
+    },
+    {
+      "en": "Brent, the global benchmark, rose 3.33 per cent to $93.63 a barrel.",
+      "zh": "全球基准布伦特原油上涨 3.33%，报每桶 93.63 美元。",
+      "words": {
+        "benchmark": {
+          "zh": "基准",
+          "pos": "n."
+        }
+      },
+      "explanation": "上述价格截至阿联酋时间下午 5 时 41 分。",
+      "audio": "audio/2026-12-23-01-oil-prices-tanker-attacks/003.mp3"
+    },
+    {
+      "en": "US West Texas Intermediate gained 3.71 per cent to $84.70 a barrel.",
+      "zh": "美国西得克萨斯中质原油上涨 3.71%，报每桶 84.70 美元。",
+      "words": {
+        "gained": {
+          "zh": "上涨；攀升",
+          "pos": "v."
+        }
+      },
+      "explanation": "两种原油期货价格均升至近三周来最高水平。",
+      "audio": "audio/2026-12-23-01-oil-prices-tanker-attacks/004.mp3"
+    },
+    {
+      "en": "A Panama-flagged tanker was hit by an unidentified projectile at Basra port.",
+      "zh": "一艘悬挂巴拿马国旗的油轮在巴士拉港被不明抛射物击中。",
+      "words": {
+        "unidentified": {
+          "zh": "不明的；身份未查明的",
+          "pos": "adj."
+        },
+        "projectile": {
+          "zh": "抛射物；弹体",
+          "pos": "n."
+        }
+      },
+      "explanation": "该消息由路透社援引官方消息报道。",
+      "audio": "audio/2026-12-23-01-oil-prices-tanker-attacks/005.mp3"
+    },
+    {
+      "en": "The UK Maritime Trade Operations centre reported another tanker struck on Monday.",
+      "zh": "英国海上贸易行动办公室报告，周一另有油轮遇袭。",
+      "words": {
+        "struck": {
+          "zh": "被击中",
+          "pos": "v."
+        }
+      },
+      "explanation": "UK Maritime Trade Operations 即英国海上贸易行动办公室。",
+      "audio": "audio/2026-12-23-01-oil-prices-tanker-attacks/006.mp3"
+    },
+    {
+      "en": "That ship was hit 32 nautical miles southeast of Iraq's Al Faw port.",
+      "zh": "该船在伊拉克法奥港东南 32 海里处被击中。",
+      "words": {
+        "nautical": {
+          "zh": "海里的",
+          "pos": "adj."
+        }
+      },
+      "explanation": "nautical mile 是航海常用的距离单位，1 海里约合 1.852 公里。",
+      "audio": "audio/2026-12-23-01-oil-prices-tanker-attacks/007.mp3"
+    },
+    {
+      "en": "Yemen's Houthis also kept up strikes on Saudi Arabia.",
+      "zh": "也门胡塞武装也持续袭击沙特阿拉伯。",
+      "words": {
+        "strikes": {
+          "zh": "袭击；打击",
+          "pos": "n."
+        }
+      },
+      "explanation": "胡塞武装近期袭击了沙特多座能源设施。",
+      "audio": "audio/2026-12-23-01-oil-prices-tanker-attacks/008.mp3"
+    },
+    {
+      "en": "Saudi Arabia's crude exports rose 16.5 per cent in October to 6.27 million bpd.",
+      "zh": "沙特 10 月原油出口增长 16.5%，达到每日 627 万桶。",
+      "words": {
+        "crude": {
+          "zh": "原油的；未加工的",
+          "pos": "adj."
+        }
+      },
+      "explanation": "bpd 是 barrels per day 的缩写，意为每日桶数。",
+      "audio": "audio/2026-12-23-01-oil-prices-tanker-attacks/009.mp3"
+    },
+    {
+      "en": "Those higher exports limited the gains in oil prices.",
+      "zh": "沙特出口增加限制了油价的涨幅。",
+      "words": {
+        "limited": {
+          "zh": "限制；抑制",
+          "pos": "v."
+        }
+      },
+      "explanation": "沙特 10 月出口为 2 月以来最高水平。",
+      "audio": "audio/2026-12-23-01-oil-prices-tanker-attacks/010.mp3"
+    },
+    {
+      "en": "Last week, Brent gained 5.5 per cent after attacks on at least eight tankers.",
+      "zh": "上周，在至少八艘油轮遇袭后，布伦特原油上涨 5.5%。",
+      "words": {
+        "tankers": {
+          "zh": "油轮",
+          "pos": "n."
+        }
+      },
+      "explanation": "原文称伊朗在 24 小时内袭击了至少八艘油轮。",
+      "audio": "audio/2026-12-23-01-oil-prices-tanker-attacks/011.mp3"
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "title": "20261223 Israel Signs AI Deal With Nebius",
+  "pronunciation": {
+    "nebius": "NEB-ee-us",
+    "shekels": "SHEH-kelz",
+    "nvidia": "en-VID-ee-uh"
+  },
+  "sentences": [
+    {
+      "en": "Israel signed a six-year deal with Nebius to provide advanced computing capacity.",
+      "zh": "以色列与 Nebius 签署了一项六年协议，由其提供先进计算能力。",
+      "words": {
+        "signed": {
+          "zh": "签署",
+          "pos": "v."
+        },
+        "capacity": {
+          "zh": "能力；容量",
+          "pos": "n."
+        }
+      },
+      "explanation": "来源：以色列财政部（新华社），2026-12-22\n以色列财政部周二宣布了这项协议。",
+      "audio": "audio/2026-12-23-02-israel-nebius-ai-deal/001.mp3"
+    },
+    {
+      "en": "The Israeli Finance Ministry announced the agreement on Tuesday, December 22.",
+      "zh": "以色列财政部于 12 月 22 日周二宣布了这项协议。",
+      "words": {
+        "announced": {
+          "zh": "宣布",
+          "pos": "v."
+        }
+      },
+      "explanation": "协议由以色列财政部与总理办公室国家人工智能局共同牵头。",
+      "audio": "audio/2026-12-23-02-israel-nebius-ai-deal/002.mp3"
+    },
+    {
+      "en": "It is worth 2.59 billion shekels, or about 777 million US dollars.",
+      "zh": "协议价值 25.9 亿谢克尔，约合 7.77 亿美元。",
+      "words": {
+        "shekels": {
+          "zh": "谢克尔（以色列货币）",
+          "pos": "n."
+        }
+      },
+      "explanation": "谢克尔是以色列的法定货币。",
+      "audio": "audio/2026-12-23-02-israel-nebius-ai-deal/003.mp3"
+    },
+    {
+      "en": "Nebius is an AI, or artificial intelligence, cloud company based in Amsterdam.",
+      "zh": "Nebius 是一家总部位于阿姆斯特丹的人工智能云公司。",
+      "words": {},
+      "explanation": "AI 即 artificial intelligence，人工智能。",
+      "audio": "audio/2026-12-23-02-israel-nebius-ai-deal/004.mp3"
+    },
+    {
+      "en": "The deal will give universities, government agencies and companies advanced computing resources.",
+      "zh": "该协议将为大学、政府机构和公司提供先进计算资源。",
+      "words": {
+        "resources": {
+          "zh": "资源",
+          "pos": "n."
+        }
+      },
+      "explanation": "这些资源用于人工智能开发、科学研究和商业创新。",
+      "audio": "audio/2026-12-23-02-israel-nebius-ai-deal/005.mp3"
+    },
+    {
+      "en": "It is expected to start in November 2027.",
+      "zh": "协议预计于 2027 年 11 月启动。",
+      "words": {
+        "expected": {
+          "zh": "预计",
+          "pos": "v."
+        }
+      },
+      "explanation": "届时 Nebius 将提供英伟达先进芯片的算力使用权。",
+      "audio": "audio/2026-12-23-02-israel-nebius-ai-deal/006.mp3"
+    },
+    {
+      "en": "Nebius will provide access to advanced Nvidia graphics processing units, or GPUs.",
+      "zh": "Nebius 将提供英伟达先进图形处理器（GPU）的使用权。",
+      "words": {
+        "graphics": {
+          "zh": "图形",
+          "pos": "n."
+        }
+      },
+      "explanation": "GPU 即 graphics processing unit，图形处理器，常用于人工智能计算。",
+      "audio": "audio/2026-12-23-02-israel-nebius-ai-deal/007.mp3"
+    },
+    {
+      "en": "The infrastructure will first operate at a facility outside Israel.",
+      "zh": "相关基础设施将首先部署在以色列境外的一处设施。",
+      "words": {
+        "infrastructure": {
+          "zh": "基础设施",
+          "pos": "n."
+        }
+      },
+      "explanation": "原文称，如果海外服务无法按时交付，将启用国内临时站点。",
+      "audio": "audio/2026-12-23-02-israel-nebius-ai-deal/008.mp3"
+    },
+    {
+      "en": "A domestic site will be available if overseas services cannot be delivered on time.",
+      "zh": "如果海外服务无法按时交付，将启用以色列国内站点。",
+      "words": {
+        "domestic": {
+          "zh": "国内的",
+          "pos": "adj."
+        }
+      },
+      "explanation": "这一安排属于协议中的备用保障措施。",
+      "audio": "audio/2026-12-23-02-israel-nebius-ai-deal/009.mp3"
+    },
+    {
+      "en": "The ministry said the deal supports startups and established companies.",
+      "zh": "财政部表示，该协议将支持初创企业和成熟企业。",
+      "words": {
+        "startups": {
+          "zh": "初创公司",
+          "pos": "n."
+        }
+      },
+      "explanation": "协议还旨在降低企业计算成本，帮助它们参与国际竞争。",
+      "audio": "audio/2026-12-23-02-israel-nebius-ai-deal/010.mp3"
+    },
+    {
+      "en": "It is part of a plan to make 100,000 advanced AI processors accessible.",
+      "zh": "这是一个让 10 万个先进人工智能处理器可供使用的计划的一部分。",
+      "words": {
+        "processors": {
+          "zh": "处理器",
+          "pos": "n."
+        }
+      },
+      "explanation": "以色列政府计划让经济各领域都能获得 10 万个先进人工智能处理器。",
+      "audio": "audio/2026-12-23-02-israel-nebius-ai-deal/011.mp3"
+    },
+    {
+      "en": "The National AI Directorate and the Finance Ministry jointly led the deal.",
+      "zh": "以色列国家人工智能局与财政部共同牵头了这项协议。",
+      "words": {
+        "jointly": {
+          "zh": "共同；联合地",
+          "pos": "adv."
+        }
+      },
+      "explanation": "国家人工智能局设在以色列总理办公室之下。",
+      "audio": "audio/2026-12-23-02-israel-nebius-ai-deal/012.mp3"
+    }
+  ]
+}
