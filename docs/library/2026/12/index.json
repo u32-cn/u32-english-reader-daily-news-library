@@ -675,7 +675,17 @@
       "title": "20261223 Russia Hits Ukraine Before Ceasefire",
       "level": "B1",
       "file": "2026-12-23-08-ukraine-strikes-before-ceasefire.json"
+    },
+    {
+      "title": "20261224 US Core Inflation Hits Three-Year High",
+      "level": "B1",
+      "file": "2026-12-24-01-us-core-inflation-three-year-high.json"
+    },
+    {
+      "title": "20261224 Trump Warns Against Chip Export Bill",
+      "level": "B1",
+      "file": "2026-12-24-02-trump-chip-bill-trade-war.json"
     }
   ],
-  "articleCount": 135
+  "articleCount": 137
 }

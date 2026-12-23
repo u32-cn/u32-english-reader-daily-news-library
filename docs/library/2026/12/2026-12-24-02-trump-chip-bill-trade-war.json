@@ -1,0 +1,133 @@
+{
+  "title": "20261224 Trump Warns Against Chip Export Bill",
+  "pronunciation": {},
+  "sentences": [
+    {
+      "en": "US President Donald Trump warned against a bill restricting semiconductor exports to China.",
+      "zh": "美国总统唐纳德·特朗普对一项限制对华半导体出口的法案表示不满。",
+      "words": {
+        "semiconductor": {
+          "zh": "半导体",
+          "pos": "n."
+        }
+      },
+      "explanation": "来源：首尔经济日报（Seoul Economic Daily），2026-12-23\n特朗普通过手机短信和此前的采访，明确表达了对这项芯片出口管制法案的反对。",
+      "audio": "audio/2026-12-24-02-trump-chip-bill-trade-war/001.mp3"
+    },
+    {
+      "en": "He warned it is \"very likely to cause a massive trade war, or worse.\"",
+      "zh": "他警告说，该法案“很可能引发大规模贸易战，甚至更糟”。",
+      "words": {
+        "massive": {
+          "zh": "大规模的",
+          "pos": "adj."
+        }
+      },
+      "audio": "audio/2026-12-24-02-trump-chip-bill-trade-war/002.mp3"
+    },
+    {
+      "en": "He sent the text to The Wall Street Journal at 2 a.m. on December 23.",
+      "zh": "他在12月23日凌晨2点把这条短信发给了《华尔街日报》。",
+      "words": {},
+      "audio": "audio/2026-12-24-02-trump-chip-bill-trade-war/003.mp3"
+    },
+    {
+      "en": "He also said \"the semiconductor market is collapsing.\"",
+      "zh": "他还说“半导体市场正在崩溃”。",
+      "words": {
+        "collapsing": {
+          "zh": "崩溃；暴跌",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-24-02-trump-chip-bill-trade-war/004.mp3"
+    },
+    {
+      "en": "The bill would restrict exports of advanced semiconductors and manufacturing equipment to China.",
+      "zh": "该法案将限制向中国出口先进半导体和制造设备。",
+      "words": {
+        "exports": {
+          "zh": "出口（品）",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-24-02-trump-chip-bill-trade-war/005.mp3"
+    },
+    {
+      "en": "It passed the House 331-0 and cleared the Senate unanimously.",
+      "zh": "该法案在众议院以331比0通过，并在参议院获一致通过。",
+      "words": {
+        "unanimously": {
+          "zh": "一致地",
+          "pos": "adv."
+        }
+      },
+      "audio": "audio/2026-12-24-02-trump-chip-bill-trade-war/006.mp3"
+    },
+    {
+      "en": "Trump said the bill could also hurt American farmers.",
+      "zh": "特朗普说，该法案还可能伤害美国农民。",
+      "words": {
+        "farmers": {
+          "zh": "农民",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-24-02-trump-chip-bill-trade-war/007.mp3"
+    },
+    {
+      "en": "He wrote the US should protect only top-end chips and sell everything else.",
+      "zh": "他写道，美国只应保护最高端芯片，其余芯片都应出售。",
+      "words": {
+        "top-end": {
+          "zh": "最高端的",
+          "pos": "adj."
+        }
+      },
+      "audio": "audio/2026-12-24-02-trump-chip-bill-trade-war/008.mp3"
+    },
+    {
+      "en": "Trump said he is looking at the bill \"in great detail.\"",
+      "zh": "特朗普说，他正在“非常仔细地”研究该法案。",
+      "words": {
+        "detail": {
+          "zh": "细节",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-24-02-trump-chip-bill-trade-war/009.mp3"
+    },
+    {
+      "en": "He did not say whether he would veto it.",
+      "zh": "他没有说明是否会否决该法案。",
+      "words": {
+        "veto": {
+          "zh": "否决",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-24-02-trump-chip-bill-trade-war/010.mp3"
+    },
+    {
+      "en": "Democrats said they would push a new bill if he vetoes it.",
+      "zh": "民主党人表示，如果他否决该法案，他们将推动一项新法案。",
+      "words": {},
+      "audio": "audio/2026-12-24-02-trump-chip-bill-trade-war/011.mp3"
+    },
+    {
+      "en": "Lawmakers could also vote to override a veto, which requires two-thirds.",
+      "zh": "议员们也可能投票推翻否决，这需要三分之二的票数。",
+      "words": {
+        "override": {
+          "zh": "推翻；否决（否决权）",
+          "pos": "v."
+        },
+        "lawmakers": {
+          "zh": "议员",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-24-02-trump-chip-bill-trade-war/012.mp3"
+    }
+  ]
+}

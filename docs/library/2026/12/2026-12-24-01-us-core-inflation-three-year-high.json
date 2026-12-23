@@ -1,0 +1,135 @@
+{
+  "title": "20261224 US Core Inflation Hits Three-Year High",
+  "pronunciation": {},
+  "sentences": [
+    {
+      "en": "US core inflation rose to a three-year high of 3.4% in November.",
+      "zh": "美国11月核心通胀率升至3.4%，创三年新高。",
+      "words": {
+        "inflation": {
+          "zh": "通货膨胀",
+          "pos": "n."
+        }
+      },
+      "explanation": "来源：美国商务部（CNBC），2026-12-23\n美国商务部周三公布的数据显示，核心通胀率升至三年来最高水平，给美联储带来继续加息的压力。",
+      "audio": "audio/2026-12-24-01-us-core-inflation-three-year-high/001.mp3"
+    },
+    {
+      "en": "The personal consumption expenditures price index is the Federal Reserve's preferred inflation gauge.",
+      "zh": "个人消费支出价格指数是美联储最看重的通胀指标。",
+      "words": {
+        "gauge": {
+          "zh": "衡量指标",
+          "pos": "n."
+        }
+      },
+      "explanation": "personal consumption expenditures price index：个人消费支出（PCE）价格指数，美联储制定2%通胀目标时参考的指标。",
+      "audio": "audio/2026-12-24-01-us-core-inflation-three-year-high/002.mp3"
+    },
+    {
+      "en": "The Commerce Department said the overall index rose 3.8% from a year earlier.",
+      "zh": "商务部表示，整体指数同比上涨3.8%。",
+      "words": {},
+      "audio": "audio/2026-12-24-01-us-core-inflation-three-year-high/003.mp3"
+    },
+    {
+      "en": "That was higher than the 3.7% economists expected.",
+      "zh": "这一数字高于经济学家预期的3.7%。",
+      "words": {},
+      "audio": "audio/2026-12-24-01-us-core-inflation-three-year-high/004.mp3"
+    },
+    {
+      "en": "October's figure was revised higher to 3.9%, the department said.",
+      "zh": "该部门称，10月数据被上修至3.9%。",
+      "words": {
+        "revised": {
+          "zh": "修正；调整",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-24-01-us-core-inflation-three-year-high/005.mp3"
+    },
+    {
+      "en": "The core index excludes volatile food and energy costs.",
+      "zh": "核心指数扣除波动较大的食品和能源成本。",
+      "words": {
+        "volatile": {
+          "zh": "波动大的",
+          "pos": "adj."
+        }
+      },
+      "shot": "shots/2026-12-24-01-us-core-inflation-three-year-high/006.jpg",
+      "audio": "audio/2026-12-24-01-us-core-inflation-three-year-high/006.mp3"
+    },
+    {
+      "en": "After the report, US equity futures fell and Treasury yields rose.",
+      "zh": "报告发布后，美国股指期货下跌，美国国债收益率上升。",
+      "words": {
+        "equity": {
+          "zh": "股票",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-24-01-us-core-inflation-three-year-high/007.mp3"
+    },
+    {
+      "en": "The 10-year Treasury yield rose above 5.02%.",
+      "zh": "10年期美国国债收益率升至5.02%以上。",
+      "words": {
+        "treasury": {
+          "zh": "（美国）国债",
+          "pos": "n."
+        },
+        "yield": {
+          "zh": "收益率",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-24-01-us-core-inflation-three-year-high/008.mp3"
+    },
+    {
+      "en": "The Federal Reserve raised its benchmark interest rate earlier this month.",
+      "zh": "美联储本月早些时候上调了基准利率。",
+      "words": {
+        "benchmark": {
+          "zh": "基准的",
+          "pos": "adj."
+        }
+      },
+      "audio": "audio/2026-12-24-01-us-core-inflation-three-year-high/009.mp3"
+    },
+    {
+      "en": "The central bank also sees at least two more rate hikes in 2027.",
+      "zh": "这家央行还预计2027年至少再加息两次。",
+      "words": {
+        "hikes": {
+          "zh": "加息；上调",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-24-01-us-core-inflation-three-year-high/010.mp3"
+    },
+    {
+      "en": "A separate report showed the economy grew 4.3% in the third quarter.",
+      "zh": "另一份报告显示，美国经济第三季度增长4.3%。",
+      "words": {
+        "separate": {
+          "zh": "单独的；另一份",
+          "pos": "adj."
+        }
+      },
+      "audio": "audio/2026-12-24-01-us-core-inflation-three-year-high/011.mp3"
+    },
+    {
+      "en": "The data puts more pressure on the Federal Reserve to keep raising rates.",
+      "zh": "这些数据给美联储继续加息带来更大压力。",
+      "words": {
+        "pressure": {
+          "zh": "压力",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-24-01-us-core-inflation-three-year-high/012.mp3"
+    }
+  ]
+}
