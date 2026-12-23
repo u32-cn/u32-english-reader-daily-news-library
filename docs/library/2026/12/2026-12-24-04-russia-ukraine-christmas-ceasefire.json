@@ -1,0 +1,134 @@
+{
+  "title": "20261224 Russia-Ukraine Christmas Ceasefire Takes Effect",
+  "pronunciation": {
+    "volodymyr": "voh-loh-DEE-meer",
+    "zelenskyy": "zeh-LEN-skee"
+  },
+  "sentences": [
+    {
+      "en": "A Christmas ceasefire between Russia and Ukraine has taken effect.",
+      "zh": "俄罗斯和乌克兰之间的圣诞节停火已经生效。",
+      "words": {
+        "ceasefire": {
+          "zh": "停火",
+          "pos": "n."
+        }
+      },
+      "explanation": "来源：阿纳多卢通讯社（Anadolu Ajansı），2026-12-24\n这是俄乌双方在岁末年初安排的三次48小时停火中的第一次。",
+      "shot": "shots/2026-12-24-04-russia-ukraine-christmas-ceasefire/001.jpg",
+      "audio": "audio/2026-12-24-04-russia-ukraine-christmas-ceasefire/001.mp3"
+    },
+    {
+      "en": "The 48-hour truce began at 2101 GMT on Wednesday.",
+      "zh": "这项48小时的停火于格林尼治时间周三21时01分开始。",
+      "words": {
+        "truce": {
+          "zh": "休战；停火",
+          "pos": "n."
+        }
+      },
+      "shot": "shots/2026-12-24-04-russia-ukraine-christmas-ceasefire/001.jpg",
+      "audio": "audio/2026-12-24-04-russia-ukraine-christmas-ceasefire/002.mp3"
+    },
+    {
+      "en": "It is scheduled to last until 2101 GMT on Friday.",
+      "zh": "停火计划持续到格林尼治时间周五21时01分。",
+      "words": {
+        "scheduled": {
+          "zh": "按计划；预定",
+          "pos": "adj."
+        }
+      },
+      "audio": "audio/2026-12-24-04-russia-ukraine-christmas-ceasefire/003.mp3"
+    },
+    {
+      "en": "The truce covers both Christmas Eve and Christmas Day.",
+      "zh": "这次停火覆盖平安夜和圣诞节当天。",
+      "words": {
+        "covers": {
+          "zh": "涵盖；包括",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-24-04-russia-ukraine-christmas-ceasefire/004.mp3"
+    },
+    {
+      "en": "It is the first of three ceasefires between the two countries.",
+      "zh": "这是两国三次停火中的第一次。",
+      "words": {},
+      "audio": "audio/2026-12-24-04-russia-ukraine-christmas-ceasefire/005.mp3"
+    },
+    {
+      "en": "The ceasefire was announced after US President Donald Trump called both sides on December 11.",
+      "zh": "这次停火是在美国总统唐纳德·特朗普12月11日与双方通话后宣布的。",
+      "words": {
+        "announced": {
+          "zh": "宣布",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-24-04-russia-ukraine-christmas-ceasefire/006.mp3"
+    },
+    {
+      "en": "After those calls, both presidents expressed support for the ceasefire proposals.",
+      "zh": "通话后，两国总统都对停火提议表示支持。",
+      "words": {
+        "proposals": {
+          "zh": "提议；方案",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-24-04-russia-ukraine-christmas-ceasefire/007.mp3"
+    },
+    {
+      "en": "Two more ceasefires will follow over the next two weeks.",
+      "zh": "未来两周还将有两次停火。",
+      "words": {},
+      "audio": "audio/2026-12-24-04-russia-ukraine-christmas-ceasefire/008.mp3"
+    },
+    {
+      "en": "They cover the New Year and Orthodox Christmas holidays.",
+      "zh": "它们覆盖新年和东正教圣诞节假期。",
+      "words": {
+        "holidays": {
+          "zh": "假期；节日",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-24-04-russia-ukraine-christmas-ceasefire/009.mp3"
+    },
+    {
+      "en": "Ukrainian President Volodymyr Zelenskyy said Ukraine was ready to ensure the ceasefire.",
+      "zh": "乌克兰总统弗拉基米尔·泽连斯基表示，乌方准备确保停火。",
+      "words": {
+        "ensure": {
+          "zh": "确保；保证",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-24-04-russia-ukraine-christmas-ceasefire/010.mp3"
+    },
+    {
+      "en": "He said Ukraine would respond in kind to any violations by Russia.",
+      "zh": "他说，如果俄罗斯违反停火，乌克兰将作出对等回应。",
+      "words": {
+        "violations": {
+          "zh": "违反；违规行为",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-24-04-russia-ukraine-christmas-ceasefire/011.mp3"
+    },
+    {
+      "en": "Zelenskyy also said preparations were underway for another prisoner exchange.",
+      "zh": "泽连斯基还说，新一轮战俘交换的准备工作正在进行。",
+      "words": {
+        "exchange": {
+          "zh": "交换",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-24-04-russia-ukraine-christmas-ceasefire/012.mp3"
+    }
+  ]
+}

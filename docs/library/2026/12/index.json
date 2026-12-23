@@ -685,7 +685,17 @@
       "title": "20261224 Trump Warns Against Chip Export Bill",
       "level": "B1",
       "file": "2026-12-24-02-trump-chip-bill-trade-war.json"
+    },
+    {
+      "title": "20261224 US-China Trade Truce Extended Six Months",
+      "level": "B1",
+      "file": "2026-12-24-03-us-china-extend-trade-truce.json"
+    },
+    {
+      "title": "20261224 Russia-Ukraine Christmas Ceasefire Takes Effect",
+      "level": "B1",
+      "file": "2026-12-24-04-russia-ukraine-christmas-ceasefire.json"
     }
   ],
-  "articleCount": 137
+  "articleCount": 139
 }

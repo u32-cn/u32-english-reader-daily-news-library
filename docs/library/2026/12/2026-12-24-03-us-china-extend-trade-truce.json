@@ -1,0 +1,140 @@
+{
+  "title": "20261224 US-China Trade Truce Extended Six Months",
+  "pronunciation": {},
+  "sentences": [
+    {
+      "en": "The US and China agreed on Wednesday to extend their trade truce.",
+      "zh": "美国和中国周三同意延长贸易休战。",
+      "words": {
+        "truce": {
+          "zh": "休战；停战协议",
+          "pos": "n."
+        }
+      },
+      "explanation": "来源：美国财政部（CNBC），2026-12-23\n美国财政部长贝森特和贸易代表格里尔发表联合声明，宣布将中美贸易休战延长六个月。",
+      "audio": "audio/2026-12-24-03-us-china-extend-trade-truce/001.mp3"
+    },
+    {
+      "en": "The agreement now runs through July 10.",
+      "zh": "该协议现在有效期至7月10日。",
+      "words": {},
+      "audio": "audio/2026-12-24-03-us-china-extend-trade-truce/002.mp3"
+    },
+    {
+      "en": "Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced the extension.",
+      "zh": "财政部长斯科特·贝森特和贸易代表贾米森·格里尔宣布了这一延期。",
+      "words": {
+        "extension": {
+          "zh": "延期；延长",
+          "pos": "n."
+        }
+      },
+      "explanation": "Treasury Secretary：财政部长；US Trade Representative：美国贸易代表。",
+      "shot": "shots/2026-12-24-03-us-china-extend-trade-truce/003.jpg",
+      "audio": "audio/2026-12-24-03-us-china-extend-trade-truce/003.mp3"
+    },
+    {
+      "en": "It was set to expire on January 10.",
+      "zh": "该协议原定于1月10日到期。",
+      "words": {
+        "expire": {
+          "zh": "到期；失效",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-24-03-us-china-extend-trade-truce/004.mp3"
+    },
+    {
+      "en": "\"This avoids unnecessary disruption to the economy,\" the two officials said.",
+      "zh": "这两位官员说：“这避免了对经济不必要的干扰。”",
+      "words": {
+        "disruption": {
+          "zh": "干扰；中断",
+          "pos": "n."
+        }
+      },
+      "shot": "shots/2026-12-24-03-us-china-extend-trade-truce/003.jpg",
+      "audio": "audio/2026-12-24-03-us-china-extend-trade-truce/005.mp3"
+    },
+    {
+      "en": "They also said the US would intensify efforts to restore critical industries.",
+      "zh": "他们还表示，美国将加大力度恢复关键产业。",
+      "words": {
+        "intensify": {
+          "zh": "加强；加大",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-24-03-us-china-extend-trade-truce/006.mp3"
+    },
+    {
+      "en": "President Donald Trump said \"both sides will avoid further escalation\" on tariffs.",
+      "zh": "总统唐纳德·特朗普表示，双方在关税问题上“将避免进一步升级”。",
+      "words": {
+        "escalation": {
+          "zh": "升级；加剧",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-24-03-us-china-extend-trade-truce/007.mp3"
+    },
+    {
+      "en": "Trump is still deciding whether to sign a bill on chip exports.",
+      "zh": "特朗普仍在决定是否签署一项关于芯片出口的法案。",
+      "words": {},
+      "audio": "audio/2026-12-24-03-us-china-extend-trade-truce/008.mp3"
+    },
+    {
+      "en": "The bill would limit his authority to approve advanced chip sales to China.",
+      "zh": "该法案将限制他批准向中国出售先进芯片的权力。",
+      "words": {
+        "authority": {
+          "zh": "权力；授权",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-24-03-us-china-extend-trade-truce/009.mp3"
+    },
+    {
+      "en": "The original truce was struck by Trump and Xi Jinping in October 2025.",
+      "zh": "最初的休战协议由特朗普和中国国家主席习近平于2025年10月达成。",
+      "words": {
+        "struck": {
+          "zh": "达成（协议）",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-24-03-us-china-extend-trade-truce/010.mp3"
+    },
+    {
+      "en": "Under that deal, Washington eased trade restrictions and Beijing relaxed critical mineral curbs.",
+      "zh": "根据该协议，华盛顿放宽了贸易限制，北京放宽了关键矿产出口管制。",
+      "words": {
+        "eased": {
+          "zh": "放宽；缓和",
+          "pos": "v."
+        },
+        "critical": {
+          "zh": "关键的",
+          "pos": "adj."
+        },
+        "curbs": {
+          "zh": "限制；管制",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-24-03-us-china-extend-trade-truce/011.mp3"
+    },
+    {
+      "en": "It follows Trump and Xi's fourth meeting this year at the G20 summit.",
+      "zh": "此前，特朗普和习近平今年在二十国集团峰会上举行了第四次会面。",
+      "words": {
+        "summit": {
+          "zh": "峰会",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-24-03-us-china-extend-trade-truce/012.mp3"
+    }
+  ]
+}
