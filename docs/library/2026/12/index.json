@@ -655,7 +655,17 @@
       "title": "20261223 Peru Mudslide Kills at Least 23",
       "level": "B1",
       "file": "2026-12-23-04-peru-puno-mudslide.json"
+    },
+    {
+      "title": "20261223 Trump Sees No Immediate Iran Plan",
+      "level": "B1",
+      "file": "2026-12-23-05-trump-eisenkot-iran.json"
+    },
+    {
+      "title": "20261223 Anthropic AI Cannot Be Fully Monitored",
+      "level": "B1",
+      "file": "2026-12-23-06-metr-anthropic-ai-agents.json"
     }
   ],
-  "articleCount": 131
+  "articleCount": 133
 }
