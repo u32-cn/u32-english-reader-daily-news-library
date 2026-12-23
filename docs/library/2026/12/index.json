@@ -665,7 +665,17 @@
       "title": "20261223 Anthropic AI Cannot Be Fully Monitored",
       "level": "B1",
       "file": "2026-12-23-06-metr-anthropic-ai-agents.json"
+    },
+    {
+      "title": "20261223 China Weighs New Rare Earth Curbs",
+      "level": "B1",
+      "file": "2026-12-23-07-china-rare-earth-curbs.json"
+    },
+    {
+      "title": "20261223 Russia Hits Ukraine Before Ceasefire",
+      "level": "B1",
+      "file": "2026-12-23-08-ukraine-strikes-before-ceasefire.json"
     }
   ],
-  "articleCount": 133
+  "articleCount": 135
 }

@@ -1,0 +1,154 @@
+{
+  "title": "20261223 Russia Hits Ukraine Before Ceasefire",
+  "pronunciation": {
+    "kyiv": "KEE-eef",
+    "zaporizhzhia": "zah-poh-REE-zhah",
+    "zelenskiy": "zeh-LEN-skee",
+    "volodymyr": "voh-loh-DEE-meer"
+  },
+  "sentences": [
+    {
+      "en": "Russia launched missiles and drones at Kyiv and other cities on Wednesday.",
+      "zh": "周三，俄罗斯向基辅和其他城市发射了导弹和无人机。",
+      "words": {
+        "missiles": {
+          "zh": "导弹",
+          "pos": "n."
+        },
+        "drones": {
+          "zh": "无人机",
+          "pos": "n."
+        }
+      },
+      "explanation": "来源：路透社（The Star），2026-12-23\n乌克兰官员称，袭击发生在圣诞节停火生效前数小时。",
+      "audio": "audio/2026-12-23-08-ukraine-strikes-before-ceasefire/001.mp3"
+    },
+    {
+      "en": "The attacks came hours before a Christmas ceasefire was due to start.",
+      "zh": "袭击发生在圣诞节停火即将生效前数小时。",
+      "words": {
+        "ceasefire": {
+          "zh": "停火",
+          "pos": "n."
+        }
+      },
+      "explanation": "俄乌双方此前同意在圣诞和新年期间停火，首轮停火原定于格林尼治时间 21:00 开始。",
+      "audio": "audio/2026-12-23-08-ukraine-strikes-before-ceasefire/002.mp3"
+    },
+    {
+      "en": "A heavy night of attacks killed at least 14 people, and dozens were injured.",
+      "zh": "一夜猛烈的袭击造成至少 14 人死亡，数十人受伤。",
+      "words": {
+        "injured": {
+          "zh": "受伤的",
+          "pos": "adj."
+        }
+      },
+      "explanation": "路透社报道称，俄军连夜袭击造成至少 14 人死亡、数十人受伤。",
+      "audio": "audio/2026-12-23-08-ukraine-strikes-before-ceasefire/003.mp3"
+    },
+    {
+      "en": "Nine people were killed in overnight and morning attacks on Zaporizhzhia.",
+      "zh": "扎波罗热在夜间和上午的袭击中有 9 人死亡。",
+      "words": {},
+      "explanation": "扎波罗热位于前线附近，近期几乎每天都遭到袭击。",
+      "audio": "audio/2026-12-23-08-ukraine-strikes-before-ceasefire/004.mp3"
+    },
+    {
+      "en": "President Volodymyr Zelenskiy said Russia fired around 30 ballistic missiles overnight.",
+      "zh": "总统弗拉基米尔·泽连斯基说，俄罗斯夜间发射了约 30 枚弹道导弹。",
+      "words": {
+        "ballistic": {
+          "zh": "弹道的",
+          "pos": "adj."
+        }
+      },
+      "explanation": "弹道导弹沿抛物线飞行，通常比巡航导弹飞得更快。",
+      "audio": "audio/2026-12-23-08-ukraine-strikes-before-ceasefire/005.mp3"
+    },
+    {
+      "en": "He said Russia also fired another volley of cruise missiles on Wednesday.",
+      "zh": "他说，俄罗斯周三又发射了一批巡航导弹。",
+      "words": {
+        "volley": {
+          "zh": "（导弹等的）齐射；连发",
+          "pos": "n."
+        }
+      },
+      "explanation": "泽连斯基称，新一批巡航导弹在周三飞向乌克兰。",
+      "audio": "audio/2026-12-23-08-ukraine-strikes-before-ceasefire/006.mp3"
+    },
+    {
+      "en": "Russia targeted energy and logistics facilities, Zelenskiy said.",
+      "zh": "泽连斯基说，俄罗斯的目标包括能源和物流设施。",
+      "words": {
+        "logistics": {
+          "zh": "物流",
+          "pos": "n."
+        }
+      },
+      "explanation": "泽连斯基说，俄军袭击能源和物流设施，也针对乌克兰城市的日常生活。",
+      "audio": "audio/2026-12-23-08-ukraine-strikes-before-ceasefire/007.mp3"
+    },
+    {
+      "en": "In Kyiv, two people were killed and 20 more were injured overnight.",
+      "zh": "在基辅，夜间有 2 人死亡，另有 20 人受伤。",
+      "words": {},
+      "explanation": "基辅市长克利奇科说，救援人员还在搜救被困公寓中的居民。",
+      "shot": "shots/2026-12-23-08-ukraine-strikes-before-ceasefire/008.jpg",
+      "audio": "audio/2026-12-23-08-ukraine-strikes-before-ceasefire/008.mp3"
+    },
+    {
+      "en": "A school was hit, and power and water supplies were disrupted in the city.",
+      "zh": "一所学校被击中，该市的电力和水供应也遭到破坏。",
+      "words": {
+        "disrupted": {
+          "zh": "中断；被打乱",
+          "pos": "v."
+        }
+      },
+      "explanation": "基辅是一座约 300 万人口的城市，袭击导致部分区域断电、断水。",
+      "shot": "shots/2026-12-23-08-ukraine-strikes-before-ceasefire/008.jpg",
+      "audio": "audio/2026-12-23-08-ukraine-strikes-before-ceasefire/009.mp3"
+    },
+    {
+      "en": "The Russian defence ministry said it struck military, energy and port infrastructure.",
+      "zh": "俄罗斯国防部称，俄军打击了军事、能源和港口基础设施。",
+      "words": {
+        "struck": {
+          "zh": "打击；袭击（strike 的过去式）",
+          "pos": "v."
+        },
+        "infrastructure": {
+          "zh": "基础设施",
+          "pos": "n."
+        }
+      },
+      "explanation": "俄国防部称，打击目标包括基辅、扎波罗热、敖德萨和赫尔松等地的设施。",
+      "audio": "audio/2026-12-23-08-ukraine-strikes-before-ceasefire/010.mp3"
+    },
+    {
+      "en": "The first of three 48-hour holiday ceasefires was due to start at 2100 GMT.",
+      "zh": "三个为期 48 小时的节日停火中的第一个原定于格林尼治时间 21:00 开始。",
+      "words": {},
+      "explanation": "根据俄方公布的时间表，首轮停火覆盖圣诞节，之后还有新年和东正教圣诞节两轮停火。",
+      "audio": "audio/2026-12-23-08-ukraine-strikes-before-ceasefire/011.mp3"
+    },
+    {
+      "en": "Both sides have pledged to observe the ceasefires.",
+      "zh": "双方都承诺遵守停火。",
+      "words": {
+        "pledged": {
+          "zh": "承诺；保证",
+          "pos": "v."
+        },
+        "observe": {
+          "zh": "遵守",
+          "pos": "v."
+        }
+      },
+      "explanation": "俄乌双方都表示会执行这三轮节日停火。",
+      "audio": "audio/2026-12-23-08-ukraine-strikes-before-ceasefire/012.mp3"
+    }
+  ]
+}

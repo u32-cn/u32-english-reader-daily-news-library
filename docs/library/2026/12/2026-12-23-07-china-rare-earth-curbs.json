@@ -1,0 +1,151 @@
+{
+  "title": "20261223 China Weighs New Rare Earth Curbs",
+  "pronunciation": {
+    "reuters": "ROY-terz"
+  },
+  "sentences": [
+    {
+      "en": "China is considering broad new restrictions on rare earth exports, Reuters reported on Wednesday.",
+      "zh": "路透社周三报道，中国正在考虑对稀土出口实施广泛的新限制。",
+      "words": {
+        "exports": {
+          "zh": "出口（品）",
+          "pos": "n."
+        }
+      },
+      "explanation": "来源：路透社（The Edge Malaysia），2026-12-23\n两名知情人士向路透社透露，北京正在讨论新的稀土出口限制措施，可能包括全面禁止出口。",
+      "shot": "shots/2026-12-23-07-china-rare-earth-curbs/001.jpg",
+      "audio": "audio/2026-12-23-07-china-rare-earth-curbs/001.mp3"
+    },
+    {
+      "en": "The measures could include an outright ban, two people familiar with the matter said.",
+      "zh": "两名知情人士说，这些措施可能包括彻底禁止出口。",
+      "words": {
+        "outright": {
+          "zh": "彻底的；完全的",
+          "pos": "adj."
+        }
+      },
+      "explanation": "“an outright ban”指不设例外的全面禁令，而不只是许可证管理。",
+      "audio": "audio/2026-12-23-07-china-rare-earth-curbs/002.mp3"
+    },
+    {
+      "en": "They would answer US legislation on advanced artificial intelligence chips and chipmaking equipment.",
+      "zh": "这些措施将是对美国一项针对先进人工智能芯片和芯片制造设备立法的回应。",
+      "words": {
+        "legislation": {
+          "zh": "立法；法律",
+          "pos": "n."
+        }
+      },
+      "explanation": "美国国会通过的这项法案旨在限制中国获取先进人工智能芯片和芯片制造设备。",
+      "audio": "audio/2026-12-23-07-china-rare-earth-curbs/003.mp3"
+    },
+    {
+      "en": "Congress approved the bill on Monday, and it awaits President Donald Trump's signature.",
+      "zh": "美国国会周一通过了这项法案，目前正等待总统唐纳德·特朗普签署。",
+      "words": {
+        "signature": {
+          "zh": "签署",
+          "pos": "n."
+        }
+      },
+      "explanation": "法案在参众两院均获通过，仍需总统签字才能成为法律。",
+      "audio": "audio/2026-12-23-07-china-rare-earth-curbs/004.mp3"
+    },
+    {
+      "en": "Trump declined on Tuesday to say whether he would sign it.",
+      "zh": "特朗普周二拒绝表明他是否会签署该法案。",
+      "words": {
+        "declined": {
+          "zh": "拒绝；婉拒",
+          "pos": "v."
+        }
+      },
+      "explanation": "特朗普对记者说“走着瞧”，并表示自己刚刚收到法案、正在研究。",
+      "audio": "audio/2026-12-23-07-china-rare-earth-curbs/005.mp3"
+    },
+    {
+      "en": "Beijing may also restrict foreign-made chipmaking equipment that contains Chinese rare earths.",
+      "zh": "北京还可能限制含有中国稀土的外国制造芯片设备。",
+      "words": {},
+      "explanation": "知情人士称，把管制延伸到含中国稀土的外国设备，可能让中国对全球芯片制造商拥有影响力。",
+      "audio": "audio/2026-12-23-07-china-rare-earth-curbs/006.mp3"
+    },
+    {
+      "en": "Reuters could not determine whether Beijing had decided to implement any measures.",
+      "zh": "路透社无法确定北京是否已决定实施任何措施。",
+      "words": {},
+      "explanation": "路透社称，尚不清楚中方是否已拍板，也不清楚可能针对哪些市场。",
+      "audio": "audio/2026-12-23-07-china-rare-earth-curbs/007.mp3"
+    },
+    {
+      "en": "China requires licences for seven of 17 rare earth elements and related products.",
+      "zh": "中国目前对 17 种稀土元素中的 7 种及相关产品实行许可证管理。",
+      "words": {
+        "licences": {
+          "zh": "许可证",
+          "pos": "n."
+        },
+        "elements": {
+          "zh": "元素",
+          "pos": "n."
+        }
+      },
+      "explanation": "中国现有的稀土出口管制范围较窄，只要求 7 种稀土元素和部分相关产品申请许可证。",
+      "audio": "audio/2026-12-23-07-china-rare-earth-curbs/008.mp3"
+    },
+    {
+      "en": "In October 2025, Beijing announced sweeping restrictions on foreign products containing Chinese rare earths.",
+      "zh": "2025 年 10 月，北京宣布对含有中国稀土的外国产品实施广泛限制。",
+      "words": {
+        "sweeping": {
+          "zh": "大范围的；全面的",
+          "pos": "adj."
+        }
+      },
+      "explanation": "当时的规定要求，外国产品只要含有价值低至 0.1% 的中国管制稀土，就需申请许可证。",
+      "audio": "audio/2026-12-23-07-china-rare-earth-curbs/009.mp3"
+    },
+    {
+      "en": "It suspended the measures as part of a trade truce with Washington.",
+      "zh": "作为与美国贸易休战的一部分，中国暂停了这些措施。",
+      "words": {
+        "suspended": {
+          "zh": "暂停",
+          "pos": "v."
+        },
+        "truce": {
+          "zh": "休战；停战协定",
+          "pos": "n."
+        }
+      },
+      "explanation": "中美贸易休战期间，中方暂缓执行上述稀土管制措施。",
+      "audio": "audio/2026-12-23-07-china-rare-earth-curbs/010.mp3"
+    },
+    {
+      "en": "That suspension expires on January 10, and talks to extend it continue.",
+      "zh": "该暂停措施将于 1 月 10 日到期，延长暂停的谈判仍在继续。",
+      "words": {
+        "expires": {
+          "zh": "到期",
+          "pos": "v."
+        }
+      },
+      "explanation": "暂停期限将至，两国正在讨论是否延长贸易休战。",
+      "audio": "audio/2026-12-23-07-china-rare-earth-curbs/011.mp3"
+    },
+    {
+      "en": "China accounted for 91% of global refined rare earth output used in magnets in 2024.",
+      "zh": "2024 年，中国占全球用于磁体的精炼稀土产量的 91%。",
+      "words": {
+        "refined": {
+          "zh": "精炼的",
+          "pos": "adj."
+        }
+      },
+      "explanation": "据国际能源署数据，中国在稀土加工环节占据主导地位。",
+      "audio": "audio/2026-12-23-07-china-rare-earth-curbs/012.mp3"
+    }
+  ]
+}
