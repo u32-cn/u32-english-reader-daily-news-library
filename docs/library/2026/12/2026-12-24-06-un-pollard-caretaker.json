@@ -1,0 +1,137 @@
+{
+  "title": "20261224 UN Appoints Pollard as Caretaker Secretary-General",
+  "pronunciation": {
+    "pollard": "PAW-lerd"
+  },
+  "sentences": [
+    {
+      "en": "The UN General Assembly appointed Catherine Pollard as caretaker secretary-general on Wednesday.",
+      "zh": "联合国大会周三任命凯瑟琳·波拉德为代理秘书长。",
+      "words": {
+        "appointed": {
+          "zh": "任命",
+          "pos": "v."
+        },
+        "caretaker": {
+          "zh": "代理的",
+          "pos": "adj."
+        }
+      },
+      "explanation": "来源：联合国大会（CGTN），2026-12-24\n联合国大会根据安理会推荐作出任命，原秘书长古特雷斯的任期于12月31日结束。",
+      "shot": "shots/2026-12-24-06-un-pollard-caretaker/001.jpg",
+      "audio": "audio/2026-12-24-06-un-pollard-caretaker/001.mp3"
+    },
+    {
+      "en": "It acted on a recommendation from the Security Council.",
+      "zh": "这一任命是根据安理会的推荐作出的。",
+      "words": {},
+      "audio": "audio/2026-12-24-06-un-pollard-caretaker/002.mp3"
+    },
+    {
+      "en": "The council had failed to agree on a nominee for the post.",
+      "zh": "安理会此前未能就该职位的提名人选达成一致。",
+      "words": {
+        "nominee": {
+          "zh": "被提名人",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-24-06-un-pollard-caretaker/003.mp3"
+    },
+    {
+      "en": "The assembly adopted the resolution by acclamation.",
+      "zh": "大会以口头表决方式通过了这项决议。",
+      "words": {
+        "acclamation": {
+          "zh": "口头表决；一致通过",
+          "pos": "n."
+        }
+      },
+      "explanation": "by acclamation：以掌声或口头表决方式通过，不经正式投票。",
+      "audio": "audio/2026-12-24-06-un-pollard-caretaker/004.mp3"
+    },
+    {
+      "en": "Pollard immediately took her oath of office.",
+      "zh": "波拉德随即宣誓就职。",
+      "words": {
+        "oath": {
+          "zh": "誓词；宣誓",
+          "pos": "n."
+        }
+      },
+      "shot": "shots/2026-12-24-06-un-pollard-caretaker/001.jpg",
+      "audio": "audio/2026-12-24-06-un-pollard-caretaker/005.mp3"
+    },
+    {
+      "en": "Her tenure will run from January 1 to February 28, 2027.",
+      "zh": "她的任期将从2027年1月1日至2月28日。",
+      "words": {
+        "tenure": {
+          "zh": "任期",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-24-06-un-pollard-caretaker/006.mp3"
+    },
+    {
+      "en": "The resolution stresses that the search for the next secretary-general will continue.",
+      "zh": "决议强调，下一任秘书长的遴选工作将继续进行。",
+      "words": {
+        "stresses": {
+          "zh": "强调",
+          "pos": "v."
+        },
+        "resolution": {
+          "zh": "决议",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-24-06-un-pollard-caretaker/007.mp3"
+    },
+    {
+      "en": "Pollard will not be appointed as the next secretary-general.",
+      "zh": "波拉德将不会被任命为下一任秘书长。",
+      "words": {},
+      "audio": "audio/2026-12-24-06-un-pollard-caretaker/008.mp3"
+    },
+    {
+      "en": "Pollard, 66, has been an under-secretary-general since 2019.",
+      "zh": "现年66岁的波拉德自2019年起担任副秘书长。",
+      "words": {
+        "under-secretary-general": {
+          "zh": "副秘书长",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-24-06-un-pollard-caretaker/009.mp3"
+    },
+    {
+      "en": "She is responsible for management strategy, policy and compliance.",
+      "zh": "她负责管理战略、政策和合规事务。",
+      "words": {
+        "compliance": {
+          "zh": "合规；遵规",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-24-06-un-pollard-caretaker/010.mp3"
+    },
+    {
+      "en": "From 2015 to 2019, she was under-secretary-general for General Assembly and conference management.",
+      "zh": "2015年至2019年，她担任主管大会和会议管理事务的副秘书长。",
+      "words": {
+        "conference": {
+          "zh": "会议",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-24-06-un-pollard-caretaker/011.mp3"
+    },
+    {
+      "en": "Pollard began her career in the UN system in 1989.",
+      "zh": "波拉德于1989年在联合国系统开始其职业生涯。",
+      "words": {},
+      "audio": "audio/2026-12-24-06-un-pollard-caretaker/012.mp3"
+    }
+  ]
+}

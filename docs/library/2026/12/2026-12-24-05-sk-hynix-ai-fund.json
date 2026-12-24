@@ -1,0 +1,138 @@
+{
+  "title": "20261224 SK hynix Plans $10b AI Fund",
+  "pronunciation": {
+    "hynix": "HY-niks"
+  },
+  "sentences": [
+    {
+      "en": "SK hynix said Thursday it will put $10 billion into a new fund.",
+      "zh": "SK海力士周四表示，将向一只新基金投入100亿美元。",
+      "words": {
+        "fund": {
+          "zh": "基金",
+          "pos": "n."
+        }
+      },
+      "explanation": "来源：SK海力士（The Korea Herald），2026-12-24\nSK海力士是韩国存储芯片制造商，其高带宽存储芯片大量用于人工智能加速器。",
+      "shot": "shots/2026-12-24-05-sk-hynix-ai-fund/001.jpg",
+      "audio": "audio/2026-12-24-05-sk-hynix-ai-fund/001.mp3"
+    },
+    {
+      "en": "The fund will invest in artificial intelligence and semiconductor companies next year.",
+      "zh": "该基金将于明年投资人工智能和半导体公司。",
+      "words": {
+        "invest": {
+          "zh": "投资",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-24-05-sk-hynix-ai-fund/002.mp3"
+    },
+    {
+      "en": "The world's second-largest DRAM-maker announced the plan in a regulatory filing.",
+      "zh": "这家全球第二大动态随机存取存储器（DRAM）制造商在一份监管申报文件中宣布了这一计划。",
+      "words": {
+        "filing": {
+          "zh": "（监管）申报文件",
+          "pos": "n."
+        }
+      },
+      "explanation": "DRAM：动态随机存取存储器，一种常见的内存芯片。第二大：按营收规模计仅次于三星。",
+      "shot": "shots/2026-12-24-05-sk-hynix-ai-fund/001.jpg",
+      "audio": "audio/2026-12-24-05-sk-hynix-ai-fund/003.mp3"
+    },
+    {
+      "en": "Its board approved the investment plan at a meeting on Wednesday.",
+      "zh": "其董事会周三在会议上批准了这项投资计划。",
+      "words": {
+        "board": {
+          "zh": "董事会",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-24-05-sk-hynix-ai-fund/004.mp3"
+    },
+    {
+      "en": "It will make quarterly cash contributions throughout 2027.",
+      "zh": "它将在2027年全年按季度以现金形式出资。",
+      "words": {
+        "contributions": {
+          "zh": "出资；缴款",
+          "pos": "n."
+        },
+        "quarterly": {
+          "zh": "每季度的",
+          "pos": "adj."
+        }
+      },
+      "audio": "audio/2026-12-24-05-sk-hynix-ai-fund/005.mp3"
+    },
+    {
+      "en": "The amount and timing may change with market conditions.",
+      "zh": "出资的金额和时间可能会随市场状况而变化。",
+      "words": {},
+      "audio": "audio/2026-12-24-05-sk-hynix-ai-fund/006.mp3"
+    },
+    {
+      "en": "An external fund manager will independently select the investments.",
+      "zh": "外部基金管理人将独立挑选投资项目。",
+      "words": {
+        "independently": {
+          "zh": "独立地",
+          "pos": "adv."
+        }
+      },
+      "audio": "audio/2026-12-24-05-sk-hynix-ai-fund/007.mp3"
+    },
+    {
+      "en": "SK hynix will not pick individual companies in advance, according to industry sources.",
+      "zh": "据业内人士称，SK海力士不会事先挑选具体公司。",
+      "words": {},
+      "audio": "audio/2026-12-24-05-sk-hynix-ai-fund/008.mp3"
+    },
+    {
+      "en": "It will diversify across AI and semiconductor industries to manage risk.",
+      "zh": "它将在人工智能和半导体行业之间分散投资以管理风险。",
+      "words": {
+        "diversify": {
+          "zh": "分散投资",
+          "pos": "v."
+        }
+      },
+      "explanation": "这里 AI 即上文的人工智能（artificial intelligence）。",
+      "audio": "audio/2026-12-24-05-sk-hynix-ai-fund/009.mp3"
+    },
+    {
+      "en": "Surging demand for memory chips used in AI has bolstered its finances.",
+      "zh": "用于人工智能的存储芯片需求激增，增强了该公司的财力。",
+      "words": {
+        "surging": {
+          "zh": "激增的",
+          "pos": "adj."
+        },
+        "bolstered": {
+          "zh": "提振；增强",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-24-05-sk-hynix-ai-fund/010.mp3"
+    },
+    {
+      "en": "SK hynix held 114.5 trillion won in cash at the end of September.",
+      "zh": "截至9月底，SK海力士持有114.5万亿韩元现金。",
+      "words": {},
+      "audio": "audio/2026-12-24-05-sk-hynix-ai-fund/011.mp3"
+    },
+    {
+      "en": "It said its shareholder return policy will remain unchanged.",
+      "zh": "该公司表示，其股东回报政策将保持不变。",
+      "words": {
+        "shareholder": {
+          "zh": "股东",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-24-05-sk-hynix-ai-fund/012.mp3"
+    }
+  ]
+}
