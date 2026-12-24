@@ -1,0 +1,141 @@
+{
+  "title": "20261224 Imperial Brands Backs £30.2bn Takeover Bid",
+  "pronunciation": {},
+  "sentences": [
+    {
+      "en": "Imperial Brands said Thursday it was “minded to recommend” a £30.2 billion takeover offer.",
+      "zh": "帝国品牌周四表示，它“倾向于建议（股东接受）”一项价值302亿英镑的收购要约。",
+      "words": {
+        "recommend": {
+          "zh": "建议；推荐",
+          "pos": "v."
+        }
+      },
+      "explanation": "来源：Imperial Brands（The Independent），2026-12-24\n“minded to recommend”是英国收购规则下的董事会表态，意为“倾向于建议股东接受”，但前提是对方正式发出要约。",
+      "audio": "audio/2026-12-24-07-imperial-brands-takeover/001.mp3"
+    },
+    {
+      "en": "The Bristol-based tobacco company is listed on London's FTSE 100 index.",
+      "zh": "这家总部位于布里斯托尔的烟草公司在伦敦富时100指数上市。",
+      "words": {
+        "listed": {
+          "zh": "上市的",
+          "pos": "adj."
+        }
+      },
+      "explanation": "富时100指数（FTSE 100）是伦敦证券交易所的主要股指。",
+      "audio": "audio/2026-12-24-07-imperial-brands-takeover/002.mp3"
+    },
+    {
+      "en": "Altria and Japan Tobacco said Wednesday they would offer £40 per share in cash.",
+      "zh": "奥驰亚和日本烟草周三表示，将以每股40英镑的现金报价收购。",
+      "words": {
+        "cash": {
+          "zh": "现金",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-24-07-imperial-brands-takeover/003.mp3"
+    },
+    {
+      "en": "It was the fifth takeover approach from the two companies.",
+      "zh": "这是这两家公司提出的第五次收购接洽。",
+      "words": {
+        "approach": {
+          "zh": "接洽；提议",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-24-07-imperial-brands-takeover/004.mp3"
+    },
+    {
+      "en": "Imperial's board rejected the four earlier proposals.",
+      "zh": "帝国品牌董事会此前已拒绝了前四次提案。",
+      "words": {
+        "rejected": {
+          "zh": "拒绝",
+          "pos": "v."
+        }
+      },
+      "explanation": "拒绝提案的细节：前四次提议均因估值问题被董事会拒绝（据 The Independent 报道）。",
+      "audio": "audio/2026-12-24-07-imperial-brands-takeover/005.mp3"
+    },
+    {
+      "en": "The offer values Imperial's entire share capital at about £30.2 billion.",
+      "zh": "该报价对帝国品牌全部股本的估值约为302亿英镑。",
+      "words": {
+        "capital": {
+          "zh": "资本；股本",
+          "pos": "n."
+        }
+      },
+      "explanation": "share capital：股本，即公司全部股份对应的资本。",
+      "audio": "audio/2026-12-24-07-imperial-brands-takeover/006.mp3"
+    },
+    {
+      "en": "Imperial owns cigarette brands including JPS, Gauloises and Davidoff.",
+      "zh": "帝国品牌旗下拥有JPS、高卢（Gauloises）和大卫杜夫（Davidoff）等卷烟品牌。",
+      "words": {
+        "brands": {
+          "zh": "品牌",
+          "pos": "n."
+        }
+      },
+      "shot": "shots/2026-12-24-07-imperial-brands-takeover/007.jpg",
+      "audio": "audio/2026-12-24-07-imperial-brands-takeover/007.mp3"
+    },
+    {
+      "en": "The board would recommend the offer if a firm offer is made.",
+      "zh": "如果对方发出正式要约，董事会将建议股东接受。",
+      "words": {
+        "board": {
+          "zh": "董事会",
+          "pos": "n."
+        }
+      },
+      "explanation": "原文引述董事会声明：若对方宣布正式收购意向，董事会将“一致倾向于建议”接受（would unanimously be minded to recommend）。",
+      "audio": "audio/2026-12-24-07-imperial-brands-takeover/008.mp3"
+    },
+    {
+      "en": "A takeover would move Imperial off the London Stock Exchange.",
+      "zh": "被收购将使帝国品牌从伦敦证券交易所退市。",
+      "words": {},
+      "explanation": "帝国品牌1901年在英国创立，在伦敦证券交易所上市已30年。",
+      "audio": "audio/2026-12-24-07-imperial-brands-takeover/009.mp3"
+    },
+    {
+      "en": "The companies have until January 15 to make a formal offer.",
+      "zh": "两家公司必须在1月15日前发出正式要约。",
+      "words": {
+        "formal": {
+          "zh": "正式的",
+          "pos": "adj."
+        }
+      },
+      "explanation": "按英国收购规则，竞购方须在截止日前宣布正式要约或放弃收购，否则视为退出。",
+      "audio": "audio/2026-12-24-07-imperial-brands-takeover/010.mp3"
+    },
+    {
+      "en": "Imperial's share price rose by 5% following the announcement on Thursday.",
+      "zh": "周四消息公布后，帝国品牌股价上涨5%。",
+      "words": {
+        "announcement": {
+          "zh": "公告；消息公布",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-24-07-imperial-brands-takeover/011.mp3"
+    },
+    {
+      "en": "Imperial was founded in the UK in 1901.",
+      "zh": "帝国品牌于1901年在英国创立。",
+      "words": {
+        "founded": {
+          "zh": "创立",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-24-07-imperial-brands-takeover/012.mp3"
+    }
+  ]
+}

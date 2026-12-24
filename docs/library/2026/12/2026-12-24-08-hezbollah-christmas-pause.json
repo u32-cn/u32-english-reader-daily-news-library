@@ -1,0 +1,139 @@
+{
+  "title": "20261224 Hezbollah Suspends Protests for Christmas",
+  "pronunciation": {
+    "hezbollah": "hez-buh-LAH"
+  },
+  "sentences": [
+    {
+      "en": "Hezbollah said Thursday it would suspend anti-government protests on December 24 and 25.",
+      "zh": "真主党周四表示，将于12月24日和25日暂停反政府抗议活动。",
+      "words": {
+        "suspend": {
+          "zh": "暂停；中止",
+          "pos": "v."
+        }
+      },
+      "explanation": "来源：真主党（The Star），2026-12-24\n真主党是黎巴嫩的什叶派穆斯林武装组织，得到伊朗支持。",
+      "audio": "audio/2026-12-24-08-hezbollah-christmas-pause/001.mp3"
+    },
+    {
+      "en": "The Iran-backed movement had staged daily protests against government decisions.",
+      "zh": "这个受伊朗支持的运动的抗议者连日举行抗议，反对政府的相关决定。",
+      "words": {
+        "staged": {
+          "zh": "举行；发起",
+          "pos": "v."
+        },
+        "decisions": {
+          "zh": "决定",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-24-08-hezbollah-christmas-pause/002.mp3"
+    },
+    {
+      "en": "The government had banned Hezbollah's military activities and sought to prosecute weapons smuggling.",
+      "zh": "政府已禁止真主党的军事活动，并寻求起诉为其走私武器的人。",
+      "words": {
+        "prosecute": {
+          "zh": "起诉；检控",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-24-08-hezbollah-christmas-pause/003.mp3"
+    },
+    {
+      "en": "On Wednesday, Hezbollah staged its most widespread protests yet, blocking roads in Beirut.",
+      "zh": "周三，真主党举行了迄今规模最大的抗议，封锁了贝鲁特的道路。",
+      "words": {
+        "widespread": {
+          "zh": "广泛的；大规模的",
+          "pos": "adj."
+        }
+      },
+      "shot": "shots/2026-12-24-08-hezbollah-christmas-pause/004.jpg",
+      "audio": "audio/2026-12-24-08-hezbollah-christmas-pause/004.mp3"
+    },
+    {
+      "en": "It also blocked roads in some Christian-majority areas for the first time.",
+      "zh": "它首次封锁了一些基督徒占多数的地区的道路。",
+      "words": {},
+      "shot": "shots/2026-12-24-08-hezbollah-christmas-pause/004.jpg",
+      "audio": "audio/2026-12-24-08-hezbollah-christmas-pause/005.mp3"
+    },
+    {
+      "en": "A Christmas tree in downtown Beirut was set on fire before the protests.",
+      "zh": "抗议开始前，贝鲁特市中心的一棵圣诞树被人纵火。",
+      "words": {},
+      "audio": "audio/2026-12-24-08-hezbollah-christmas-pause/006.mp3"
+    },
+    {
+      "en": "Hezbollah denied it was responsible.",
+      "zh": "真主党否认对此负责。",
+      "words": {
+        "responsible": {
+          "zh": "有责任的；负责的",
+          "pos": "adj."
+        }
+      },
+      "audio": "audio/2026-12-24-08-hezbollah-christmas-pause/007.mp3"
+    },
+    {
+      "en": "The group said protests would resume after Christmas.",
+      "zh": "该组织表示，抗议将在圣诞节后恢复。",
+      "words": {
+        "resume": {
+          "zh": "恢复；重新开始",
+          "pos": "v."
+        }
+      },
+      "explanation": "真主党在声明中说，暂停是“出于体谅同胞”（out of consideration for our fellow citizens）过节。",
+      "audio": "audio/2026-12-24-08-hezbollah-christmas-pause/008.mp3"
+    },
+    {
+      "en": "Workers cleared debris around the burnt tree on Wednesday.",
+      "zh": "周三，工人们清理了这棵被烧毁的圣诞树周围的残骸。",
+      "words": {
+        "debris": {
+          "zh": "残骸；碎片",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-24-08-hezbollah-christmas-pause/009.mp3"
+    },
+    {
+      "en": "A new lighting ceremony was announced for Thursday evening.",
+      "zh": "新的点灯仪式定于周四晚上举行。",
+      "words": {
+        "ceremony": {
+          "zh": "仪式",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-24-08-hezbollah-christmas-pause/010.mp3"
+    },
+    {
+      "en": "Many feared the protests would revive sectarian violence in Lebanon.",
+      "zh": "许多人担心抗议会在黎巴嫩引发教派冲突。",
+      "words": {
+        "sectarian": {
+          "zh": "教派的",
+          "pos": "adj."
+        }
+      },
+      "explanation": "黎巴嫩1975至1990年内战期间各教派曾经交战，持续多年的教派矛盾令民众担忧。",
+      "audio": "audio/2026-12-24-08-hezbollah-christmas-pause/011.mp3"
+    },
+    {
+      "en": "Christians are believed to make up roughly a third of Lebanon's 5 million people.",
+      "zh": "黎巴嫩人口约500万，基督徒据信约占三分之一。",
+      "words": {
+        "roughly": {
+          "zh": "大约",
+          "pos": "adv."
+        }
+      },
+      "audio": "audio/2026-12-24-08-hezbollah-christmas-pause/012.mp3"
+    }
+  ]
+}
