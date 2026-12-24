@@ -1,0 +1,135 @@
+{
+  "title": "20261225 Astronauts Complete Spacewalk for Repairs",
+  "pronunciation": {
+    "anil": "AH-nil",
+    "menon": "MEN-on",
+    "kutryk": "KOO-trik"
+  },
+  "sentences": [
+    {
+      "en": "NASA said two astronauts completed a spacewalk outside the International Space Station on Thursday.",
+      "zh": "美国国家航空航天局（NASA）表示，两名宇航员周四在“国际空间站”外完成了一次太空行走。",
+      "words": {
+        "spacewalk": {
+          "zh": "太空行走",
+          "pos": "n."
+        },
+        "international": {
+          "zh": "国际的",
+          "pos": "adj."
+        }
+      },
+      "explanation": "来源：美国国家航空航天局（NASA），2026-12-24\n国际空间站（ISS）的宇航员在圣诞夜出舱，为更换故障的泵模块做准备。",
+      "shot": "shots/2026-12-25-03-iss-spacewalk-repairs/001.jpg",
+      "audio": "audio/2026-12-25-03-iss-spacewalk-repairs/001.mp3"
+    },
+    {
+      "en": "The spacewalk lasted 6 hours and 20 minutes.",
+      "zh": "这次太空行走持续了6小时20分钟。",
+      "words": {
+        "lasted": {
+          "zh": "持续",
+          "pos": "v."
+        }
+      },
+      "shot": "shots/2026-12-25-03-iss-spacewalk-repairs/001.jpg",
+      "audio": "audio/2026-12-25-03-iss-spacewalk-repairs/002.mp3"
+    },
+    {
+      "en": "NASA astronaut Anil Menon and Canadian astronaut Joshua Kutryk performed the work.",
+      "zh": "美国宇航员阿尼尔·梅农和加拿大宇航员约书亚·库特里克完成了这项工作。",
+      "words": {},
+      "shot": "shots/2026-12-25-03-iss-spacewalk-repairs/001.jpg",
+      "audio": "audio/2026-12-25-03-iss-spacewalk-repairs/003.mp3"
+    },
+    {
+      "en": "They removed two of four fluid lines from a failed pump module.",
+      "zh": "他们从故障的泵模块上拆下了四根流体管线中的两根。",
+      "words": {
+        "fluid": {
+          "zh": "流体的；液体",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-25-03-iss-spacewalk-repairs/004.mp3"
+    },
+    {
+      "en": "The lines carry ammonia, a chemical used to cool station systems.",
+      "zh": "这些管线输送氨，一种用于冷却空间站系统的化学物质。",
+      "words": {
+        "ammonia": {
+          "zh": "氨",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-25-03-iss-spacewalk-repairs/005.mp3"
+    },
+    {
+      "en": "The crew had difficulty with a stuck clamp on the device.",
+      "zh": "宇航员在拆卸该装置上一个卡住的夹具时遇到了困难。",
+      "words": {
+        "clamp": {
+          "zh": "夹具",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-25-03-iss-spacewalk-repairs/006.mp3"
+    },
+    {
+      "en": "They did not attempt to remove the fourth fluid line.",
+      "zh": "他们没有尝试拆除第四根流体管线。",
+      "words": {
+        "attempt": {
+          "zh": "尝试",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-25-03-iss-spacewalk-repairs/007.mp3"
+    },
+    {
+      "en": "Ground teams moved the astronauts to other tasks.",
+      "zh": "地面团队随后安排两名宇航员去做其他任务。",
+      "words": {},
+      "audio": "audio/2026-12-25-03-iss-spacewalk-repairs/008.mp3"
+    },
+    {
+      "en": "Engineers will use photos from the spacewalk to plan the next attempt.",
+      "zh": "工程师将利用这次太空行走拍摄的照片，为下一次尝试制定计划。",
+      "words": {
+        "engineers": {
+          "zh": "工程师",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-25-03-iss-spacewalk-repairs/009.mp3"
+    },
+    {
+      "en": "The failed pump module must be replaced with a spare unit.",
+      "zh": "故障的泵模块必须用一个备用装置替换。",
+      "words": {
+        "spare": {
+          "zh": "备用的",
+          "pos": "adj."
+        }
+      },
+      "audio": "audio/2026-12-25-03-iss-spacewalk-repairs/010.mp3"
+    },
+    {
+      "en": "NASA said it is planning one or more additional spacewalks.",
+      "zh": "NASA表示，正在计划再进行一次或多次太空行走。",
+      "words": {
+        "additional": {
+          "zh": "额外的；更多的",
+          "pos": "adj."
+        }
+      },
+      "audio": "audio/2026-12-25-03-iss-spacewalk-repairs/011.mp3"
+    },
+    {
+      "en": "It was the 287th spacewalk supporting the station's assembly and maintenance.",
+      "zh": "这是支持空间站组装和维护的第287次太空行走。",
+      "words": {},
+      "audio": "audio/2026-12-25-03-iss-spacewalk-repairs/012.mp3"
+    }
+  ]
+}

@@ -725,7 +725,17 @@
       "title": "20261225 OpenAI Tightens Rules After Agents' Wedding",
       "level": "B1",
       "file": "2026-12-25-02-openai-agents-wedding.json"
+    },
+    {
+      "title": "20261225 Astronauts Complete Spacewalk for Repairs",
+      "level": "B1",
+      "file": "2026-12-25-03-iss-spacewalk-repairs.json"
+    },
+    {
+      "title": "20261225 Dutch Court Halts Meta Glasses Sales",
+      "level": "B1",
+      "file": "2026-12-25-04-dutch-court-meta-glasses-sales.json"
     }
   ],
-  "articleCount": 145
+  "articleCount": 147
 }

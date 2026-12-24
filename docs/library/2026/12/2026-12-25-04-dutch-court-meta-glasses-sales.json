@@ -1,0 +1,128 @@
+{
+  "title": "20261225 Dutch Court Halts Meta Glasses Sales",
+  "pronunciation": {},
+  "sentences": [
+    {
+      "en": "A Dutch court on Thursday banned sales of Meta smart glasses in the Netherlands.",
+      "zh": "荷兰一家法院周四裁定，禁止在荷兰销售Meta智能眼镜。",
+      "words": {
+        "banned": {
+          "zh": "禁止",
+          "pos": "v."
+        }
+      },
+      "explanation": "来源：阿姆斯特丹地区法院（新华社），2026-12-25\n阿姆斯特丹地区法院作出的是临时裁决，认定这款眼镜容易被用于在他人不知情时拍摄。",
+      "audio": "audio/2026-12-25-04-dutch-court-meta-glasses-sales/001.mp3"
+    },
+    {
+      "en": "The court said the glasses could be used to record people without their knowledge.",
+      "zh": "法院称，这款眼镜可能被用来在他人不知情的情况下录像。",
+      "words": {
+        "record": {
+          "zh": "录制；录像",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-25-04-dutch-court-meta-glasses-sales/002.mp3"
+    },
+    {
+      "en": "The court also banned Meta from using recordings to train AI models.",
+      "zh": "法院还禁止Meta利用录像资料训练人工智能模型。",
+      "words": {
+        "train": {
+          "zh": "训练",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-25-04-dutch-court-meta-glasses-sales/003.mp3"
+    },
+    {
+      "en": "AI, or artificial intelligence, models learn from large amounts of data.",
+      "zh": "人工智能（AI）模型从大量数据中学习。",
+      "words": {},
+      "audio": "audio/2026-12-25-04-dutch-court-meta-glasses-sales/004.mp3"
+    },
+    {
+      "en": "The court said Meta was violating the European Union's data protection rules.",
+      "zh": "法院表示，Meta违反了欧盟的数据保护规则。",
+      "words": {
+        "violating": {
+          "zh": "违反",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-25-04-dutch-court-meta-glasses-sales/005.mp3"
+    },
+    {
+      "en": "Meta faces a penalty of 100,000 euros per day if it fails to comply.",
+      "zh": "如果Meta不遵守裁决，将面临每天10万欧元的罚款。",
+      "words": {
+        "penalty": {
+          "zh": "罚款",
+          "pos": "n."
+        },
+        "comply": {
+          "zh": "遵守",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-25-04-dutch-court-meta-glasses-sales/006.mp3"
+    },
+    {
+      "en": "The penalty starts on January 18, 2027, the court said.",
+      "zh": "法院表示，该罚款自2027年1月18日起生效。",
+      "words": {},
+      "audio": "audio/2026-12-25-04-dutch-court-meta-glasses-sales/007.mp3"
+    },
+    {
+      "en": "The maximum total fine is 10 million euros.",
+      "zh": "罚款总额最高为1000万欧元。",
+      "words": {
+        "maximum": {
+          "zh": "最高的",
+          "pos": "adj."
+        }
+      },
+      "audio": "audio/2026-12-25-04-dutch-court-meta-glasses-sales/008.mp3"
+    },
+    {
+      "en": "Dutch groups, including the Consumers' Association, brought the case.",
+      "zh": "包括荷兰消费者协会在内的荷兰团体提起了诉讼。",
+      "words": {},
+      "audio": "audio/2026-12-25-04-dutch-court-meta-glasses-sales/009.mp3"
+    },
+    {
+      "en": "Meta said it disagreed with the ruling and would appeal.",
+      "zh": "Meta表示不同意该裁决，并将提起上诉。",
+      "words": {
+        "appeal": {
+          "zh": "上诉",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-25-04-dutch-court-meta-glasses-sales/010.mp3"
+    },
+    {
+      "en": "The ruling came amid growing concerns about AI-powered wearable devices.",
+      "zh": "这项裁决出台之际，人们对人工智能可穿戴设备的担忧日益增加。",
+      "words": {
+        "wearable": {
+          "zh": "可穿戴的",
+          "pos": "adj."
+        }
+      },
+      "audio": "audio/2026-12-25-04-dutch-court-meta-glasses-sales/011.mp3"
+    },
+    {
+      "en": "On November 19, the Dutch Data Protection Authority advised against buying AI camera glasses.",
+      "zh": "11月19日，荷兰数据保护局建议不要购买AI摄像眼镜。",
+      "words": {
+        "authority": {
+          "zh": "管理局",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-25-04-dutch-court-meta-glasses-sales/012.mp3"
+    }
+  ]
+}
