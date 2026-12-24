@@ -715,7 +715,17 @@
       "title": "20261224 Hezbollah Suspends Protests for Christmas",
       "level": "B1",
       "file": "2026-12-24-08-hezbollah-christmas-pause.json"
+    },
+    {
+      "title": "20261225 Kremlin Dismisses Extending Christmas Ceasefire",
+      "level": "B1",
+      "file": "2026-12-25-01-kremlin-ceasefire-extension.json"
+    },
+    {
+      "title": "20261225 OpenAI Tightens Rules After Agents' Wedding",
+      "level": "B1",
+      "file": "2026-12-25-02-openai-agents-wedding.json"
     }
   ],
-  "articleCount": 143
+  "articleCount": 145
 }

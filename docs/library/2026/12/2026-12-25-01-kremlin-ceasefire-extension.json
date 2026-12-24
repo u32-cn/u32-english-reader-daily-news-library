@@ -1,0 +1,140 @@
+{
+  "title": "20261225 Kremlin Dismisses Extending Christmas Ceasefire",
+  "pronunciation": {
+    "peskov": "PYES-kof",
+    "dmitry": "d-MEE-tree"
+  },
+  "sentences": [
+    {
+      "en": "The Kremlin said Thursday there were no talks on extending the ongoing ceasefire.",
+      "zh": "克里姆林宫周四表示，目前没有就延长正在进行的停火进行任何讨论。",
+      "words": {
+        "kremlin": {
+          "zh": "克里姆林宫",
+          "pos": "n."
+        },
+        "extending": {
+          "zh": "延长",
+          "pos": "v."
+        },
+        "ongoing": {
+          "zh": "正在进行的",
+          "pos": "adj."
+        }
+      },
+      "explanation": "来源：克里姆林宫（Anadolu Ajansı），2026-12-24\n俄罗斯与乌克兰自12月24日起执行为期48小时的圣诞停火，乌方提议把停火延长至明年1月。",
+      "audio": "audio/2026-12-25-01-kremlin-ceasefire-extension/001.mp3"
+    },
+    {
+      "en": "Spokesman Dmitry Peskov said Moscow had noted a statement by Ukraine's president.",
+      "zh": "发言人德米特里·佩斯科夫说，俄方已注意到乌克兰总统的一项声明。",
+      "words": {
+        "spokesman": {
+          "zh": "发言人",
+          "pos": "n."
+        },
+        "noted": {
+          "zh": "注意到",
+          "pos": "v."
+        }
+      },
+      "shot": "shots/2026-12-25-01-kremlin-ceasefire-extension/002.jpg",
+      "audio": "audio/2026-12-25-01-kremlin-ceasefire-extension/002.mp3"
+    },
+    {
+      "en": "He said Russia's position was based on the three agreed ceasefires.",
+      "zh": "他说，俄方的立场建立在已商定的三轮停火之上。",
+      "words": {
+        "position": {
+          "zh": "立场",
+          "pos": "n."
+        }
+      },
+      "shot": "shots/2026-12-25-01-kremlin-ceasefire-extension/002.jpg",
+      "audio": "audio/2026-12-25-01-kremlin-ceasefire-extension/003.mp3"
+    },
+    {
+      "en": "He added that no other decisions had been made.",
+      "zh": "他补充说，没有作出其他任何决定。",
+      "words": {},
+      "shot": "shots/2026-12-25-01-kremlin-ceasefire-extension/002.jpg",
+      "audio": "audio/2026-12-25-01-kremlin-ceasefire-extension/004.mp3"
+    },
+    {
+      "en": "A 48-hour Christmas ceasefire took effect at 2101 GMT on Wednesday.",
+      "zh": "为期48小时的圣诞停火于格林尼治时间周三21时01分生效。",
+      "words": {
+        "ceasefire": {
+          "zh": "停火",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-25-01-kremlin-ceasefire-extension/005.mp3"
+    },
+    {
+      "en": "It is the first of three holiday ceasefires between Russia and Ukraine.",
+      "zh": "这是俄罗斯与乌克兰之间三轮节日停火中的第一轮。",
+      "words": {},
+      "audio": "audio/2026-12-25-01-kremlin-ceasefire-extension/006.mp3"
+    },
+    {
+      "en": "The ceasefire is due to end at 2101 GMT on Friday.",
+      "zh": "此次停火定于格林尼治时间周五21时01分结束。",
+      "words": {},
+      "audio": "audio/2026-12-25-01-kremlin-ceasefire-extension/007.mp3"
+    },
+    {
+      "en": "Two more truces will follow for the New Year and Orthodox Christmas.",
+      "zh": "随后还将有两轮停火，分别对应新年和东正教圣诞节。",
+      "words": {
+        "truce": {
+          "zh": "停火",
+          "pos": "n."
+        },
+        "orthodox": {
+          "zh": "东正教的",
+          "pos": "adj."
+        }
+      },
+      "audio": "audio/2026-12-25-01-kremlin-ceasefire-extension/008.mp3"
+    },
+    {
+      "en": "Ukrainian President Volodymyr Zelenskyy has called for the truce to be extended.",
+      "zh": "乌克兰总统弗拉基米尔·泽连斯基呼吁延长停火。",
+      "words": {},
+      "audio": "audio/2026-12-25-01-kremlin-ceasefire-extension/009.mp3"
+    },
+    {
+      "en": "Peskov said Russia was treating the ceasefire with \"great responsibility.\"",
+      "zh": "佩斯科夫说，俄方正以“高度的责任感”对待这次停火。",
+      "words": {},
+      "audio": "audio/2026-12-25-01-kremlin-ceasefire-extension/010.mp3"
+    },
+    {
+      "en": "He also referred to a Defence Ministry statement claiming violations by Ukraine.",
+      "zh": "他还提到国防部的一份声明，称乌克兰方面存在违反停火的行为。",
+      "words": {
+        "defence": {
+          "zh": "国防",
+          "pos": "n."
+        },
+        "violations": {
+          "zh": "违反行为",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-25-01-kremlin-ceasefire-extension/011.mp3"
+    },
+    {
+      "en": "\"We hope that all the terms will be observed,\" Peskov said.",
+      "zh": "“我们希望所有条款都得到遵守，”佩斯科夫说。",
+      "words": {
+        "terms": {
+          "zh": "条款",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-25-01-kremlin-ceasefire-extension/012.mp3"
+    }
+  ]
+}
