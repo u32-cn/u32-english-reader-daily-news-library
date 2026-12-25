@@ -1,0 +1,146 @@
+{
+  "title": "20261226 Nigeria Stampede Police Question People",
+  "pronunciation": {
+    "asuquo": "ah-SOO-kwoh",
+    "ekpenyong": "ek-PEN-yong",
+    "eitokpah": "ay-TOK-pah"
+  },
+  "sentences": [
+    {
+      "en": "Police in Nigeria's Cross River State invited people for questioning about a stampede.",
+      "zh": "尼日利亚克罗斯河州警方就一起踩踏事件传唤了相关人员接受问询。",
+      "words": {
+        "invited": {
+          "zh": "传唤；邀请",
+          "pos": "v."
+        },
+        "questioning": {
+          "zh": "问询；审问",
+          "pos": "n."
+        }
+      },
+      "explanation": "来源：十字河州警方（The Papers），2026-12-25\n警方称已邀请与事件有关的人接受调查，目前尚未逮捕任何人。",
+      "shot": "shots/2026-12-26-02-nigeria-calabar-stampede/001.jpg",
+      "audio": "audio/2026-12-26-02-nigeria-calabar-stampede/001.mp3"
+    },
+    {
+      "en": "The stampede happened on Friday, December 25, in Calabar, the state capital.",
+      "zh": "这起踩踏事件发生在12月25日星期五，地点是该州首府卡拉巴尔。",
+      "words": {
+        "stampede": {
+          "zh": "踩踏事件",
+          "pos": "n."
+        }
+      },
+      "shot": "shots/2026-12-26-02-nigeria-calabar-stampede/001.jpg",
+      "audio": "audio/2026-12-26-02-nigeria-calabar-stampede/002.mp3"
+    },
+    {
+      "en": "At least 19 people died in the crowd surge, police said.",
+      "zh": "警方称，至少有19人在人群拥挤中死亡。",
+      "words": {
+        "crowd": {
+          "zh": "人群",
+          "pos": "n."
+        }
+      },
+      "shot": "shots/2026-12-26-02-nigeria-calabar-stampede/001.jpg",
+      "audio": "audio/2026-12-26-02-nigeria-calabar-stampede/003.mp3"
+    },
+    {
+      "en": "The dead were 15 women, three adult men, and one child.",
+      "zh": "死者中有15名女性、3名成年男性和1名儿童。",
+      "words": {},
+      "shot": "shots/2026-12-26-02-nigeria-calabar-stampede/001.jpg",
+      "audio": "audio/2026-12-26-02-nigeria-calabar-stampede/004.mp3"
+    },
+    {
+      "en": "Twelve other people were injured and are receiving medical care.",
+      "zh": "另有12人受伤，正在接受治疗。",
+      "words": {
+        "injured": {
+          "zh": "受伤的",
+          "pos": "adj."
+        }
+      },
+      "shot": "shots/2026-12-26-02-nigeria-calabar-stampede/001.jpg",
+      "audio": "audio/2026-12-26-02-nigeria-calabar-stampede/005.mp3"
+    },
+    {
+      "en": "They are being treated at the University of Calabar Teaching Hospital.",
+      "zh": "他们正在卡拉巴尔大学教学医院接受救治。",
+      "words": {},
+      "audio": "audio/2026-12-26-02-nigeria-calabar-stampede/006.mp3"
+    },
+    {
+      "en": "Crowds gathered at the City Boy Movement Secretariat along Marian Road.",
+      "zh": "人群聚集在马里安路旁的“城市男孩运动”秘书处。",
+      "words": {
+        "gathered": {
+          "zh": "聚集",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-26-02-nigeria-calabar-stampede/007.mp3"
+    },
+    {
+      "en": "They came to receive relief items facilitated by Senator Asuquo Ekpenyong.",
+      "zh": "他们前来领取由参议员阿苏奎·埃克彭永协助提供的救济物资。",
+      "words": {
+        "relief": {
+          "zh": "救济；救援",
+          "pos": "n."
+        },
+        "senator": {
+          "zh": "参议员",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-26-02-nigeria-calabar-stampede/008.mp3"
+    },
+    {
+      "en": "Police spokesman Sunday Eitokpah said the invited people are being questioned.",
+      "zh": "警方发言人桑迪·埃托克帕说，被传唤者正在接受问询。",
+      "words": {
+        "spokesman": {
+          "zh": "发言人",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-26-02-nigeria-calabar-stampede/009.mp3"
+    },
+    {
+      "en": "\"For now, no arrest,\" he said.",
+      "zh": "“目前没有逮捕任何人，”他说。",
+      "words": {
+        "arrest": {
+          "zh": "逮捕",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-26-02-nigeria-calabar-stampede/010.mp3"
+    },
+    {
+      "en": "He said relatives identified some victims, and others went to the morgue.",
+      "zh": "他说，部分遇难者已由家属辨认，其余遗体被送往停尸房。",
+      "words": {
+        "victims": {
+          "zh": "遇难者",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-26-02-nigeria-calabar-stampede/011.mp3"
+    },
+    {
+      "en": "Police have cleared the venue and urged residents to report dangerous crowds early.",
+      "zh": "警方已清理现场，并呼吁居民及早报告危险的人群聚集。",
+      "words": {
+        "residents": {
+          "zh": "居民",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-26-02-nigeria-calabar-stampede/012.mp3"
+    }
+  ]
+}

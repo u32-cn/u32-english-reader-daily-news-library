@@ -1,0 +1,125 @@
+{
+  "title": "20261226 Russia-Ukraine Christmas Ceasefire Expires",
+  "pronunciation": {},
+  "sentences": [
+    {
+      "en": "A two-day Christmas ceasefire between Russia and Ukraine expired on Friday.",
+      "zh": "俄罗斯与乌克兰之间为期两天的圣诞停火于周五到期。",
+      "words": {
+        "ceasefire": {
+          "zh": "停火",
+          "pos": "n."
+        },
+        "expired": {
+          "zh": "到期；结束",
+          "pos": "v."
+        }
+      },
+      "explanation": "来源：俄罗斯国防部（Anadolu Ajansı），2026-12-26\n这是美俄乌领导人通话后宣布的三次节日停火中的第一次。",
+      "shot": "shots/2026-12-26-03-russia-ukraine-ceasefire-expires/001.jpg",
+      "audio": "audio/2026-12-26-03-russia-ukraine-ceasefire-expires/001.mp3"
+    },
+    {
+      "en": "It began at 21:01 GMT on Wednesday and ended at 21:01 GMT on Friday.",
+      "zh": "停火于格林尼治时间周三21时01分开始，周五21时01分结束。",
+      "words": {},
+      "audio": "audio/2026-12-26-03-russia-ukraine-ceasefire-expires/002.mp3"
+    },
+    {
+      "en": "Both sides said there were no major long-range strikes inside their territories.",
+      "zh": "双方均表示，各自领土纵深没有发生大规模远程打击。",
+      "words": {
+        "major": {
+          "zh": "大规模的；重大的",
+          "pos": "adj."
+        },
+        "territories": {
+          "zh": "领土",
+          "pos": "n."
+        }
+      },
+      "shot": "shots/2026-12-26-03-russia-ukraine-ceasefire-expires/001.jpg",
+      "audio": "audio/2026-12-26-03-russia-ukraine-ceasefire-expires/003.mp3"
+    },
+    {
+      "en": "US European Command made the same assessment earlier on Friday.",
+      "zh": "美国欧洲司令部周五早些时候也作出了同样的评估。",
+      "words": {
+        "assessment": {
+          "zh": "评估",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-26-03-russia-ukraine-ceasefire-expires/004.mp3"
+    },
+    {
+      "en": "But both countries accused each other of violating the truce repeatedly.",
+      "zh": "但两国互相指责对方多次违反停火。",
+      "words": {
+        "accused": {
+          "zh": "指责",
+          "pos": "v."
+        },
+        "violating": {
+          "zh": "违反",
+          "pos": "v."
+        },
+        "truce": {
+          "zh": "停火；休战",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-26-03-russia-ukraine-ceasefire-expires/005.mp3"
+    },
+    {
+      "en": "Russia's Defense Ministry said Ukraine violated the ceasefire 3,556 times.",
+      "zh": "俄罗斯国防部称，乌克兰违反停火达3556次。",
+      "words": {
+        "defense": {
+          "zh": "国防",
+          "pos": "n."
+        },
+        "ministry": {
+          "zh": "部",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-26-03-russia-ukraine-ceasefire-expires/006.mp3"
+    },
+    {
+      "en": "Ukraine's General Staff said it recorded more than 100 Russian violations.",
+      "zh": "乌克兰总参谋部称，记录到俄罗斯100多次违规行为。",
+      "words": {},
+      "audio": "audio/2026-12-26-03-russia-ukraine-ceasefire-expires/007.mp3"
+    },
+    {
+      "en": "The ongoing war makes independent verification of these claims difficult.",
+      "zh": "正在进行的战争使独立核实这些说法变得困难。",
+      "words": {
+        "verification": {
+          "zh": "核实",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-26-03-russia-ukraine-ceasefire-expires/008.mp3"
+    },
+    {
+      "en": "The truce was the first of three holiday ceasefires.",
+      "zh": "这次停火是三次节日停火中的第一次。",
+      "words": {},
+      "audio": "audio/2026-12-26-03-russia-ukraine-ceasefire-expires/009.mp3"
+    },
+    {
+      "en": "US President Donald Trump discussed the truces with both presidents on December 11.",
+      "zh": "美国总统唐纳德·特朗普12月11日与两国总统讨论了停火安排。",
+      "words": {},
+      "audio": "audio/2026-12-26-03-russia-ukraine-ceasefire-expires/010.mp3"
+    },
+    {
+      "en": "Two more ceasefires are scheduled for New Year's and Orthodox Christmas.",
+      "zh": "另两次停火定于新年和东正教圣诞节期间。",
+      "words": {},
+      "audio": "audio/2026-12-26-03-russia-ukraine-ceasefire-expires/011.mp3"
+    }
+  ]
+}
