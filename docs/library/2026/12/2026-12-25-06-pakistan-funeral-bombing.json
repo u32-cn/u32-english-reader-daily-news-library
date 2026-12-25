@@ -1,0 +1,136 @@
+{
+  "title": "20261225 Pakistan Funeral Bombing Kills 27",
+  "pronunciation": {
+    "qambar": "KUM-bar",
+    "khyber": "KY-ber",
+    "pakhtunkhwa": "puk-TOON-kwah",
+    "khawarij": "khah-WAH-rij"
+  },
+  "sentences": [
+    {
+      "en": "A suicide bomber killed at least 27 people at a funeral in northwestern Pakistan.",
+      "zh": "一名自杀式炸弹袭击者在巴基斯坦西北部一场葬礼上造成至少27人死亡。",
+      "words": {
+        "bomber": {
+          "zh": "炸弹袭击者",
+          "pos": "n."
+        }
+      },
+      "explanation": "来源：巴基斯坦警方（中国日报），2026-12-25\n爆炸发生在开伯尔-普什图省，伤者已被送往医院。",
+      "audio": "audio/2026-12-25-06-pakistan-funeral-bombing/001.mp3"
+    },
+    {
+      "en": "The attack happened on Thursday in Qambar Khel, Khyber Pakhtunkhwa Province.",
+      "zh": "袭击周四发生在开伯尔-普什图省的坎巴尔凯尔。",
+      "words": {},
+      "audio": "audio/2026-12-25-06-pakistan-funeral-bombing/002.mp3"
+    },
+    {
+      "en": "The bomber detonated an explosive vest among mourners, police and rescue officials said.",
+      "zh": "警方和救援官员说，袭击者在哀悼人群中引爆了炸弹背心。",
+      "words": {
+        "detonated": {
+          "zh": "引爆",
+          "pos": "v."
+        },
+        "vest": {
+          "zh": "背心",
+          "pos": "n."
+        },
+        "mourners": {
+          "zh": "哀悼者",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-25-06-pakistan-funeral-bombing/003.mp3"
+    },
+    {
+      "en": "The province borders Afghanistan.",
+      "zh": "该省与阿富汗接壤。",
+      "words": {},
+      "audio": "audio/2026-12-25-06-pakistan-funeral-bombing/004.mp3"
+    },
+    {
+      "en": "About 20 others were wounded, a rescue services spokesman said.",
+      "zh": "一名救援部门发言人说，另有约20人受伤。",
+      "words": {
+        "wounded": {
+          "zh": "受伤",
+          "pos": "adj."
+        }
+      },
+      "audio": "audio/2026-12-25-06-pakistan-funeral-bombing/005.mp3"
+    },
+    {
+      "en": "Officials said the death toll was likely to rise.",
+      "zh": "官员表示死亡人数可能还会上升。",
+      "words": {
+        "toll": {
+          "zh": "死亡人数",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-25-06-pakistan-funeral-bombing/006.mp3"
+    },
+    {
+      "en": "Authorities declared an emergency at health facilities and canceled doctors' leave.",
+      "zh": "当局在医疗机构宣布进入紧急状态，并取消医生休假。",
+      "words": {},
+      "audio": "audio/2026-12-25-06-pakistan-funeral-bombing/007.mp3"
+    },
+    {
+      "en": "President Asif Ali Zardari and Prime Minister Shehbaz Sharif condemned the attack.",
+      "zh": "总统阿西夫·阿里·扎尔达里和总理夏巴兹·谢里夫谴责了这次袭击。",
+      "words": {
+        "condemned": {
+          "zh": "谴责",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-25-06-pakistan-funeral-bombing/008.mp3"
+    },
+    {
+      "en": "No group immediately claimed responsibility for the bombing.",
+      "zh": "没有组织立即宣称对爆炸负责。",
+      "words": {},
+      "audio": "audio/2026-12-25-06-pakistan-funeral-bombing/009.mp3"
+    },
+    {
+      "en": "Police blamed the attack on groups called Khawarij, a term for the TTP.",
+      "zh": "警方将袭击归咎于被称为“Khawarij”的组织，这是对巴基斯坦塔利班（TTP）的称呼。",
+      "words": {
+        "blamed": {
+          "zh": "归咎于",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-25-06-pakistan-funeral-bombing/010.mp3"
+    },
+    {
+      "en": "The Pakistani Taliban, or TTP, denied involvement in the attack.",
+      "zh": "巴基斯坦塔利班（TTP）否认参与袭击。",
+      "words": {
+        "denied": {
+          "zh": "否认",
+          "pos": "v."
+        },
+        "involvement": {
+          "zh": "参与",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-25-06-pakistan-funeral-bombing/011.mp3"
+    },
+    {
+      "en": "Attacks on mourners at funerals are rare in Pakistan.",
+      "zh": "在巴基斯坦，针对葬礼哀悼者的袭击较为罕见。",
+      "words": {
+        "rare": {
+          "zh": "罕见的",
+          "pos": "adj."
+        }
+      },
+      "audio": "audio/2026-12-25-06-pakistan-funeral-bombing/012.mp3"
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "title": "20261225 Pope Urges Peace in Christmas Message",
+  "pronunciation": {
+    "pizzaballa": "PEET-sah-BAH-lah"
+  },
+  "sentences": [
+    {
+      "en": "Pope Leo XIV urged an end to hostilities in a Christmas address on Thursday.",
+      "zh": "教宗良十四世周四在圣诞讲话中呼吁结束敌对行动。",
+      "words": {
+        "hostilities": {
+          "zh": "敌对行动",
+          "pos": "n."
+        },
+        "urged": {
+          "zh": "敦促；呼吁",
+          "pos": "v."
+        }
+      },
+      "explanation": "来源：罗马教廷（The News Pakistan），2026-12-25\n教宗在圣诞夜弥撒上呼吁和平，并提到伯利恒的圣诞庆祝活动。",
+      "shot": "shots/2026-12-25-05-pope-christmas-peace/001.jpg",
+      "audio": "audio/2026-12-25-05-pope-christmas-peace/001.mp3"
+    },
+    {
+      "en": "He spoke at Christmas Eve Mass in St Peter's Basilica at the Vatican.",
+      "zh": "他在梵蒂冈圣伯多禄大殿的圣诞夜弥撒上发表讲话。",
+      "words": {
+        "basilica": {
+          "zh": "（宗座）圣殿大堂",
+          "pos": "n."
+        }
+      },
+      "shot": "shots/2026-12-25-05-pope-christmas-peace/001.jpg",
+      "audio": "audio/2026-12-25-05-pope-christmas-peace/002.mp3"
+    },
+    {
+      "en": "He called for the peace of Christmas to spread worldwide.",
+      "zh": "他呼吁圣诞的和平传播到全世界。",
+      "words": {
+        "worldwide": {
+          "zh": "在全世界",
+          "pos": "adv."
+        }
+      },
+      "audio": "audio/2026-12-25-05-pope-christmas-peace/003.mp3"
+    },
+    {
+      "en": "Pope Leo XIV leads the world's 1.4 billion Catholics.",
+      "zh": "教宗良十四世领导着全球14亿天主教徒。",
+      "words": {
+        "catholics": {
+          "zh": "天主教徒",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-25-05-pope-christmas-peace/004.mp3"
+    },
+    {
+      "en": "In Bethlehem, Cardinal Pierbattista Pizzaballa also celebrated Mass.",
+      "zh": "在伯利恒，枢机主教彼埃巴蒂斯塔·皮扎巴拉也主持了弥撒。",
+      "words": {
+        "cardinal": {
+          "zh": "枢机主教",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-25-05-pope-christmas-peace/005.mp3"
+    },
+    {
+      "en": "Bethlehem is the Palestinian town where Christians believe Jesus Christ was born.",
+      "zh": "伯利恒是巴勒斯坦城镇，基督徒相信耶稣基督诞生于此。",
+      "words": {},
+      "audio": "audio/2026-12-25-05-pope-christmas-peace/006.mp3"
+    },
+    {
+      "en": "Scouts marched into Manger Square playing Christmas songs on drums and bagpipes.",
+      "zh": "童军们奏着鼓和风笛，唱着圣诞歌曲列队走进马槽广场。",
+      "words": {
+        "scouts": {
+          "zh": "童军",
+          "pos": "n."
+        },
+        "bagpipes": {
+          "zh": "风笛",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-25-05-pope-christmas-peace/007.mp3"
+    },
+    {
+      "en": "They passed a decorated Christmas tree in the square.",
+      "zh": "他们经过广场上一棵装饰好的圣诞树。",
+      "words": {},
+      "audio": "audio/2026-12-25-05-pope-christmas-peace/008.mp3"
+    },
+    {
+      "en": "Hundreds of people came to the square early in the day.",
+      "zh": "当天一早就有数百人来到广场。",
+      "words": {
+        "hundreds": {
+          "zh": "数百人",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-25-05-pope-christmas-peace/009.mp3"
+    },
+    {
+      "en": "The number of international tourists was lower than in the past.",
+      "zh": "国际游客人数比过去少。",
+      "words": {},
+      "audio": "audio/2026-12-25-05-pope-christmas-peace/010.mp3"
+    },
+    {
+      "en": "A temporary ceasefire also paused fighting between Russia and Ukraine.",
+      "zh": "一项临时停火也使俄罗斯和乌克兰之间的战斗暂停。",
+      "words": {
+        "ceasefire": {
+          "zh": "停火",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-25-05-pope-christmas-peace/011.mp3"
+    },
+    {
+      "en": "In Lebanon, authorities lit a new Christmas tree in Beirut's Martyrs' Square.",
+      "zh": "在黎巴嫩，当局在贝鲁特烈士广场点亮了一棵新的圣诞树。",
+      "words": {
+        "lit": {
+          "zh": "点亮（light 的过去式）",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-25-05-pope-christmas-peace/012.mp3"
+    }
+  ]
+}
