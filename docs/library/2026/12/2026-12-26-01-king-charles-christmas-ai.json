@@ -1,0 +1,137 @@
+{
+  "title": "20261226 King Charles Warns on AI",
+  "pronunciation": {
+    "gloucestershire": "GLOS-ter-sher"
+  },
+  "sentences": [
+    {
+      "en": "King Charles warned about new technology in his Christmas message on Friday.",
+      "zh": "查尔斯国王周五在圣诞致辞中警告称，新技术的发展令人担忧。",
+      "words": {
+        "warned": {
+          "zh": "警告；提醒",
+          "pos": "v."
+        }
+      },
+      "explanation": "来源：英国王室（AAP News），2026-12-25\n查尔斯国王在圣诞致辞中谈到新技术，呼吁人们不要让机器盖过人性。",
+      "shot": "shots/2026-12-26-01-king-charles-christmas-ai/001.jpg",
+      "audio": "audio/2026-12-26-01-king-charles-christmas-ai/001.mp3"
+    },
+    {
+      "en": "He said machines must never overshadow humanity.",
+      "zh": "他说，机器绝不能盖过人性。",
+      "words": {
+        "overshadow": {
+          "zh": "使黯然失色；盖过",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-26-01-king-charles-christmas-ai/002.mp3"
+    },
+    {
+      "en": "The King recorded the message at Highgrove House in Gloucestershire, England.",
+      "zh": "国王在英格兰格洛斯特郡的海格罗夫庄园录制了致辞。",
+      "words": {},
+      "shot": "shots/2026-12-26-01-king-charles-christmas-ai/001.jpg",
+      "audio": "audio/2026-12-26-01-king-charles-christmas-ai/003.mp3"
+    },
+    {
+      "en": "It was the first time he recorded it at his private home.",
+      "zh": "这是他首次在自己的私人宅邸录制圣诞致辞。",
+      "words": {
+        "private": {
+          "zh": "私人的",
+          "pos": "adj."
+        }
+      },
+      "audio": "audio/2026-12-26-01-king-charles-christmas-ai/004.mp3"
+    },
+    {
+      "en": "He said new technologies are developing at an ever faster rate.",
+      "zh": "他说，新技术正以越来越快的速度发展。",
+      "words": {
+        "rate": {
+          "zh": "速度",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-26-01-king-charles-christmas-ai/005.mp3"
+    },
+    {
+      "en": "Their potential is almost limitless, for tremendous good and great harm.",
+      "zh": "它们的潜力几乎是无限的，既能带来巨大益处，也能造成巨大危害。",
+      "words": {
+        "limitless": {
+          "zh": "无限的",
+          "pos": "adj."
+        }
+      },
+      "audio": "audio/2026-12-26-01-king-charles-christmas-ai/006.mp3"
+    },
+    {
+      "en": "He said technology must never eclipse \"that light of humanity within us.\"",
+      "zh": "他说，技术绝不能遮蔽“我们内心的人性之光”。",
+      "words": {
+        "eclipse": {
+          "zh": "使黯然失色；遮蔽",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-26-01-king-charles-christmas-ai/007.mp3"
+    },
+    {
+      "en": "He said machines cannot copy human compassion and selflessness.",
+      "zh": "他说，机器无法复制人类的同情心和无私精神。",
+      "words": {
+        "compassion": {
+          "zh": "同情心",
+          "pos": "n."
+        },
+        "selflessness": {
+          "zh": "无私",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-26-01-king-charles-christmas-ai/008.mp3"
+    },
+    {
+      "en": "\"This is what sets man apart from machine,\" he said.",
+      "zh": "“这正是人与机器的区别所在，”他说。",
+      "words": {
+        "apart": {
+          "zh": "分开；区别于",
+          "pos": "adv."
+        }
+      },
+      "audio": "audio/2026-12-26-01-king-charles-christmas-ai/009.mp3"
+    },
+    {
+      "en": "In September, he warned AI, or artificial intelligence, executives about the same dangers.",
+      "zh": "今年9月，他曾就同样的危险警告人工智能企业高管。",
+      "words": {
+        "executives": {
+          "zh": "高管；管理人员",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-26-01-king-charles-christmas-ai/010.mp3"
+    },
+    {
+      "en": "He met those executives at a summit in Dumfries House, Scotland.",
+      "zh": "他在苏格兰邓弗里斯宫的一次峰会上会见了这些高管。",
+      "words": {
+        "summit": {
+          "zh": "峰会",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-26-01-king-charles-christmas-ai/011.mp3"
+    },
+    {
+      "en": "He also spoke about his visit to the United States in April.",
+      "zh": "他还谈到了自己今年4月的美国之行。",
+      "words": {},
+      "audio": "audio/2026-12-26-01-king-charles-christmas-ai/012.mp3"
+    }
+  ]
+}

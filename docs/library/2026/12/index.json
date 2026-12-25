@@ -755,7 +755,12 @@
       "title": "20261225 US Winter Storm Cuts Power",
       "level": "B1",
       "file": "2026-12-25-08-us-winter-storm-power.json"
+    },
+    {
+      "title": "20261226 King Charles Warns on AI",
+      "level": "B1",
+      "file": "2026-12-26-01-king-charles-christmas-ai.json"
     }
   ],
-  "articleCount": 151
+  "articleCount": 152
 }
