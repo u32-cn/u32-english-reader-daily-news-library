@@ -1,0 +1,132 @@
+{
+  "title": "20261225 Sudan Says RSF Crossed Ethiopian Border",
+  "pronunciation": {
+    "gedaref": "geh-DAH-ref"
+  },
+  "sentences": [
+    {
+      "en": "Sudan's army said Friday its forces clashed with RSF fighters from Ethiopia.",
+      "zh": "苏丹军方周五表示，其部队与来自埃塞俄比亚的快速支援部队武装人员发生交火。",
+      "words": {
+        "clashed": {
+          "zh": "发生冲突；交火",
+          "pos": "v."
+        }
+      },
+      "explanation": "来源：苏丹武装部队（Anadolu Ajansı），2026-12-25\n自埃塞俄比亚方向进入苏丹的快速支援部队武装人员与苏丹政府军交战。",
+      "shot": "shots/2026-12-25-07-sudan-rsf-ethiopia-border/001.jpg",
+      "audio": "audio/2026-12-25-07-sudan-rsf-ethiopia-border/001.mp3"
+    },
+    {
+      "en": "The fighters had crossed into Sudan at dawn, the army said.",
+      "zh": "军方称，这些武装人员在黎明时分越境进入苏丹。",
+      "words": {
+        "dawn": {
+          "zh": "黎明",
+          "pos": "n."
+        }
+      },
+      "shot": "shots/2026-12-25-07-sudan-rsf-ethiopia-border/001.jpg",
+      "audio": "audio/2026-12-25-07-sudan-rsf-ethiopia-border/002.mp3"
+    },
+    {
+      "en": "It said the RSF attacked army positions in eastern Gedaref state.",
+      "zh": "军方称，快速支援部队袭击了加达里夫州东部的军方阵地。",
+      "words": {
+        "positions": {
+          "zh": "阵地",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-25-07-sudan-rsf-ethiopia-border/003.mp3"
+    },
+    {
+      "en": "The RSF is the Rapid Support Forces, a paramilitary group.",
+      "zh": "RSF 即快速支援部队，是一支准军事武装。",
+      "words": {
+        "paramilitary": {
+          "zh": "准军事的",
+          "pos": "adj."
+        }
+      },
+      "audio": "audio/2026-12-25-07-sudan-rsf-ethiopia-border/004.mp3"
+    },
+    {
+      "en": "The army did not give details about the clashes or casualties.",
+      "zh": "军方没有提供交火或伤亡的具体细节。",
+      "words": {
+        "casualties": {
+          "zh": "伤亡人员",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-25-07-sudan-rsf-ethiopia-border/005.mp3"
+    },
+    {
+      "en": "Ethiopia told the RSF on Thursday to stay away from the border.",
+      "zh": "埃塞俄比亚周四要求快速支援部队远离两国边境。",
+      "words": {
+        "border": {
+          "zh": "边境",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-25-07-sudan-rsf-ethiopia-border/006.mp3"
+    },
+    {
+      "en": "Ethiopia also said no attacks on Sudan would come from its territory.",
+      "zh": "埃塞俄比亚还表示，不会从其领土对苏丹发动袭击。",
+      "words": {
+        "territory": {
+          "zh": "领土",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-25-07-sudan-rsf-ethiopia-border/007.mp3"
+    },
+    {
+      "en": "Sudan's army and the RSF have fought since April 2023.",
+      "zh": "苏丹军方与快速支援部队自2023年4月起交战。",
+      "words": {
+        "fought": {
+          "zh": "交战；打仗",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-25-07-sudan-rsf-ethiopia-border/008.mp3"
+    },
+    {
+      "en": "They disagree about integrating the RSF into the military.",
+      "zh": "双方在将快速支援部队并入正规军的问题上存在分歧。",
+      "words": {
+        "integrating": {
+          "zh": "整编；并入",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-25-07-sudan-rsf-ethiopia-border/009.mp3"
+    },
+    {
+      "en": "The conflict has killed tens of thousands of people, according to the U.N.",
+      "zh": "据联合国称，这场冲突已造成数万人死亡。",
+      "words": {
+        "conflict": {
+          "zh": "冲突",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-25-07-sudan-rsf-ethiopia-border/010.mp3"
+    },
+    {
+      "en": "It has also displaced around 13 million others, the U.N. says.",
+      "zh": "联合国称，冲突还使约1300万人流离失所。",
+      "words": {
+        "displaced": {
+          "zh": "使流离失所",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-25-07-sudan-rsf-ethiopia-border/011.mp3"
+    }
+  ]
+}

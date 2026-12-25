@@ -1,0 +1,141 @@
+{
+  "title": "20261225 US Winter Storm Cuts Power",
+  "pronunciation": {},
+  "sentences": [
+    {
+      "en": "A winter storm knocked out power and grounded flights across the US on Thursday.",
+      "zh": "一场冬季风暴周四在全美各地导致停电和航班停飞。",
+      "words": {
+        "grounded": {
+          "zh": "使停飞",
+          "pos": "v."
+        }
+      },
+      "explanation": "来源：半岛电视台（bdnews24），2026-12-25\n这场风暴从美国西海岸一路向东移动，正值圣诞假期出行高峰。",
+      "shot": "shots/2026-12-25-08-us-winter-storm-power/001.jpg",
+      "audio": "audio/2026-12-25-08-us-winter-storm-power/001.mp3"
+    },
+    {
+      "en": "More than 250,000 electricity customers lost power by Thursday morning.",
+      "zh": "截至周四上午，超过25万户电力用户断电。",
+      "words": {
+        "power": {
+          "zh": "电力；供电",
+          "pos": "n."
+        }
+      },
+      "shot": "shots/2026-12-25-08-us-winter-storm-power/001.jpg",
+      "audio": "audio/2026-12-25-08-us-winter-storm-power/002.mp3"
+    },
+    {
+      "en": "That figure came from PowerOutage.us, a site that tracks outages.",
+      "zh": "该数字来自追踪停电情况的网站 PowerOutage.us。",
+      "words": {
+        "tracks": {
+          "zh": "追踪；监测",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-25-08-us-winter-storm-power/003.mp3"
+    },
+    {
+      "en": "In New York, about 42,105 customers were without electricity.",
+      "zh": "在纽约州，约有42,105户用户断电。",
+      "words": {
+        "electricity": {
+          "zh": "电力",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-25-08-us-winter-storm-power/004.mp3"
+    },
+    {
+      "en": "Connecticut reported about 35,954 customers without power.",
+      "zh": "康涅狄格州报告约35,954户用户断电。",
+      "words": {
+        "customers": {
+          "zh": "用户；客户",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-25-08-us-winter-storm-power/005.mp3"
+    },
+    {
+      "en": "The storm moved east late on Wednesday, bringing torrential rain and strong winds.",
+      "zh": "风暴于周三晚间东移，带来暴雨和强风。",
+      "words": {
+        "torrential": {
+          "zh": "倾盆的；汹涌的",
+          "pos": "adj."
+        }
+      },
+      "audio": "audio/2026-12-25-08-us-winter-storm-power/006.mp3"
+    },
+    {
+      "en": "New York City was under a flood watch on Thursday.",
+      "zh": "纽约市周四处于洪水预警状态。",
+      "words": {
+        "watch": {
+          "zh": "预警；监视",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-25-08-us-winter-storm-power/007.mp3"
+    },
+    {
+      "en": "The Federal Aviation Administration issued at least three ground stops by Thursday morning.",
+      "zh": "美国联邦航空管理局截至周四上午至少发布了三次地面停飞令。",
+      "words": {
+        "issued": {
+          "zh": "发布",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-25-08-us-winter-storm-power/008.mp3"
+    },
+    {
+      "en": "Hundreds of flights were cancelled, mostly at airports in New York, Newark and Boston.",
+      "zh": "数百个航班被取消，主要集中在纽约、纽瓦克和波士顿的机场。",
+      "words": {
+        "cancelled": {
+          "zh": "取消",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-25-08-us-winter-storm-power/009.mp3"
+    },
+    {
+      "en": "FlightAware logged at least 13,000 delays and nearly 1,000 cancellations since Wednesday.",
+      "zh": "航班追踪网站 FlightAware 记录称，自周三以来至少出现1.3万次延误和近1000次取消。",
+      "words": {
+        "cancellations": {
+          "zh": "取消的航班",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-25-08-us-winter-storm-power/010.mp3"
+    },
+    {
+      "en": "New York City and Philadelphia broke daily rainfall records dating from 2003.",
+      "zh": "纽约市和费城打破了自2003年以来的单日降雨纪录。",
+      "words": {
+        "records": {
+          "zh": "纪录",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-25-08-us-winter-storm-power/011.mp3"
+    },
+    {
+      "en": "More than 121 million people are likely to travel back after the holiday weekend.",
+      "zh": "假日周末过后，预计将有超过1.21亿人返程。",
+      "words": {
+        "likely": {
+          "zh": "可能的",
+          "pos": "adj."
+        }
+      },
+      "audio": "audio/2026-12-25-08-us-winter-storm-power/012.mp3"
+    }
+  ]
+}

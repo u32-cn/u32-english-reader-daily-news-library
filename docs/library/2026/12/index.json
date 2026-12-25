@@ -745,7 +745,17 @@
       "title": "20261225 Pakistan Funeral Bombing Kills 27",
       "level": "B1",
       "file": "2026-12-25-06-pakistan-funeral-bombing.json"
+    },
+    {
+      "title": "20261225 Sudan Says RSF Crossed Ethiopian Border",
+      "level": "B1",
+      "file": "2026-12-25-07-sudan-rsf-ethiopia-border.json"
+    },
+    {
+      "title": "20261225 US Winter Storm Cuts Power",
+      "level": "B1",
+      "file": "2026-12-25-08-us-winter-storm-power.json"
     }
   ],
-  "articleCount": 149
+  "articleCount": 151
 }
