@@ -780,7 +780,12 @@
       "title": "20261226 White House Ballroom Exposes Secret Bunker",
       "level": "B1",
       "file": "2026-12-26-05-white-house-bunker-exposed.json"
+    },
+    {
+      "title": "20261226 Russia Strikes Kyiv After Christmas Ceasefire",
+      "level": "B1",
+      "file": "2026-12-26-06-kyiv-missiles-after-ceasefire.json"
     }
   ],
-  "articleCount": 156
+  "articleCount": 157
 }

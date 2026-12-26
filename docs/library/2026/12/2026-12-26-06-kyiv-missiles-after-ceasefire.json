@@ -1,0 +1,140 @@
+{
+  "title": "20261226 Russia Strikes Kyiv After Christmas Ceasefire",
+  "pronunciation": {
+    "klitschko": "KLITCH-koh"
+  },
+  "sentences": [
+    {
+      "en": "Russia attacked Kyiv with missiles and drones after a 48-hour Christmas ceasefire ended.",
+      "zh": "俄罗斯在为期48小时的圣诞停火结束后，用导弹和无人机袭击了基辅。",
+      "words": {
+        "attacked": {
+          "zh": "袭击",
+          "pos": "v."
+        },
+        "ceasefire": {
+          "zh": "停火",
+          "pos": "n."
+        },
+        "missiles": {
+          "zh": "导弹",
+          "pos": "n."
+        },
+        "drones": {
+          "zh": "无人机",
+          "pos": "n."
+        }
+      },
+      "explanation": "来源：乌克兰官员（路透社，GMA News Online），2026-12-26\n袭击发生在停火到期约一小时后。",
+      "shot": "shots/2026-12-26-06-kyiv-missiles-after-ceasefire/001.jpg",
+      "audio": "audio/2026-12-26-06-kyiv-missiles-after-ceasefire/001.mp3"
+    },
+    {
+      "en": "The attack killed one person and wounded 13, officials said.",
+      "zh": "官员称，袭击造成1人死亡、13人受伤。",
+      "words": {
+        "wounded": {
+          "zh": "使受伤",
+          "pos": "v."
+        }
+      },
+      "shot": "shots/2026-12-26-06-kyiv-missiles-after-ceasefire/001.jpg",
+      "audio": "audio/2026-12-26-06-kyiv-missiles-after-ceasefire/002.mp3"
+    },
+    {
+      "en": "It also cut power to parts of the Ukrainian capital.",
+      "zh": "袭击还导致乌克兰首都部分地区断电。",
+      "words": {},
+      "shot": "shots/2026-12-26-06-kyiv-missiles-after-ceasefire/001.jpg",
+      "audio": "audio/2026-12-26-06-kyiv-missiles-after-ceasefire/003.mp3"
+    },
+    {
+      "en": "The ceasefire ended at 2101 GMT on Friday.",
+      "zh": "停火于格林尼治时间周五21时01分结束。",
+      "words": {},
+      "audio": "audio/2026-12-26-06-kyiv-missiles-after-ceasefire/004.mp3"
+    },
+    {
+      "en": "Kyiv Mayor Vitali Klitschko reported the attack just over an hour later.",
+      "zh": "基辅市长维塔利·克利奇科在刚过一个多小时后通报了这次袭击。",
+      "words": {
+        "reported": {
+          "zh": "通报；报告",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-26-06-kyiv-missiles-after-ceasefire/005.mp3"
+    },
+    {
+      "en": "Ukraine's air force said Russia used ballistic missiles and 73 drones.",
+      "zh": "乌克兰空军称，俄罗斯使用了弹道导弹和73架无人机。",
+      "words": {},
+      "audio": "audio/2026-12-26-06-kyiv-missiles-after-ceasefire/006.mp3"
+    },
+    {
+      "en": "It said 56 of the drones were shot down.",
+      "zh": "乌空军称，其中56架无人机被击落。",
+      "words": {
+        "shot": {
+          "zh": "击落（shoot down 的过去分词）",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-26-06-kyiv-missiles-after-ceasefire/007.mp3"
+    },
+    {
+      "en": "Russia's defense ministry accused Ukraine of violating the ceasefire 3,210 times.",
+      "zh": "俄罗斯国防部指责乌克兰违反停火3210次。",
+      "words": {
+        "violating": {
+          "zh": "违反",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-26-06-kyiv-missiles-after-ceasefire/008.mp3"
+    },
+    {
+      "en": "Ukraine's General Staff said Russia broke the ceasefire 7,383 times.",
+      "zh": "乌克兰总参谋部称，俄罗斯违反停火7383次。",
+      "words": {
+        "broke": {
+          "zh": "违反（break 的过去式）",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-26-06-kyiv-missiles-after-ceasefire/009.mp3"
+    },
+    {
+      "en": "The US military said both sides halted major long-range attacks.",
+      "zh": "美国军方表示，双方都停止了大规模远程打击。",
+      "words": {
+        "halted": {
+          "zh": "停止",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-26-06-kyiv-missiles-after-ceasefire/010.mp3"
+    },
+    {
+      "en": "Two more ceasefires are due from December 31 to January 2 and January 6 to January 8.",
+      "zh": "另两次停火分别安排在12月31日至1月2日、1月6日至1月8日。",
+      "words": {},
+      "audio": "audio/2026-12-26-06-kyiv-missiles-after-ceasefire/011.mp3"
+    },
+    {
+      "en": "The Kremlin rejected Ukraine's proposal to extend this ceasefire.",
+      "zh": "克里姆林宫拒绝了乌克兰延长此次停火的提议。",
+      "words": {
+        "rejected": {
+          "zh": "拒绝",
+          "pos": "v."
+        },
+        "extend": {
+          "zh": "延长",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-26-06-kyiv-missiles-after-ceasefire/012.mp3"
+    }
+  ]
+}
