@@ -1,0 +1,143 @@
+{
+  "title": "20261227 Tribeca LOYAL Leads Sydney to Hobart",
+  "pronunciation": {
+    "urm": "YOO-ahr-em",
+    "tribeca": "trih-BEK-ah"
+  },
+  "sentences": [
+    {
+      "en": "Tribeca LOYAL led the Sydney to Hobart race as day two began on Sunday.",
+      "zh": "周日进入第二天，Tribeca LOYAL 号在悉尼至霍巴特帆船赛中领跑。",
+      "words": {
+        "led": {
+          "zh": "领先",
+          "pos": "v."
+        }
+      },
+      "explanation": "来源：澳大利亚联合新闻社（The Canberra Times），2026-12-27\nTribeca LOYAL 号在悉尼至霍巴特帆船赛第二天清晨确立领先优势。",
+      "shot": "shots/2026-12-27-02-sydney-hobart-lead/001.jpg",
+      "audio": "audio/2026-12-27-02-sydney-hobart-lead/001.mp3"
+    },
+    {
+      "en": "All 91 boats that started were still sailing south.",
+      "zh": "全部91艘出发的帆船仍在向南航行。",
+      "words": {},
+      "shot": "shots/2026-12-27-02-sydney-hobart-lead/001.jpg",
+      "audio": "audio/2026-12-27-02-sydney-hobart-lead/002.mp3"
+    },
+    {
+      "en": "The boat is skippered by Anthony Bell.",
+      "zh": "这艘船由安东尼·贝尔担任船长。",
+      "words": {
+        "skippered": {
+          "zh": "担任船长",
+          "pos": "v."
+        }
+      },
+      "shot": "shots/2026-12-27-02-sydney-hobart-lead/001.jpg",
+      "audio": "audio/2026-12-27-02-sydney-hobart-lead/003.mp3"
+    },
+    {
+      "en": "His crew are aiming to repeat their victory from a decade ago.",
+      "zh": "他的团队希望重现十年前的胜利。",
+      "words": {
+        "victory": {
+          "zh": "胜利",
+          "pos": "n."
+        }
+      },
+      "shot": "shots/2026-12-27-02-sydney-hobart-lead/001.jpg",
+      "audio": "audio/2026-12-27-02-sydney-hobart-lead/004.mp3"
+    },
+    {
+      "en": "InfoTrack was nearly 10 nautical miles behind in second place.",
+      "zh": "InfoTrack 号落后近10海里，位列第二。",
+      "words": {
+        "nautical": {
+          "zh": "海里的",
+          "pos": "adj."
+        }
+      },
+      "audio": "audio/2026-12-27-02-sydney-hobart-lead/005.mp3"
+    },
+    {
+      "en": "Palm Beach XI was third after leading early in the evening.",
+      "zh": "Palm Beach XI 号傍晚一度领先，之后退居第三。",
+      "words": {},
+      "audio": "audio/2026-12-27-02-sydney-hobart-lead/006.mp3"
+    },
+    {
+      "en": "Loyal had led from the start at 1.00pm until about 6.30pm.",
+      "zh": "LOYAL 号从下午1点起航后一直领先，直到约6点30分。",
+      "words": {},
+      "audio": "audio/2026-12-27-02-sydney-hobart-lead/007.mp3"
+    },
+    {
+      "en": "Mark Richards' Palm Beach XI pushed ahead at that point.",
+      "zh": "马克·理查兹的 Palm Beach XI 号在此时超到了前面。",
+      "words": {
+        "pushed": {
+          "zh": "推进；挤到",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-27-02-sydney-hobart-lead/008.mp3"
+    },
+    {
+      "en": "Loyal regained the lead at about 10.40pm.",
+      "zh": "LOYAL 号在晚上约10点40分重新夺回领先位置。",
+      "words": {
+        "regained": {
+          "zh": "重新获得",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-27-02-sydney-hobart-lead/009.mp3"
+    },
+    {
+      "en": "Winds were under three knots for much of Saturday afternoon.",
+      "zh": "周六下午大部分时间里风速不到3节。",
+      "words": {
+        "knots": {
+          "zh": "节（航速单位）",
+          "pos": "n."
+        },
+        "afternoon": {
+          "zh": "下午",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-27-02-sydney-hobart-lead/010.mp3"
+    },
+    {
+      "en": "Gusty evening winds then lifted the pace of the fleet.",
+      "zh": "傍晚的阵风随后加快了船队的速度。",
+      "words": {
+        "gusty": {
+          "zh": "阵风的；多阵风的",
+          "pos": "adj."
+        },
+        "fleet": {
+          "zh": "船队",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-27-02-sydney-hobart-lead/011.mp3"
+    },
+    {
+      "en": "URM Group led the overall standings for the Tattersall Cup.",
+      "zh": "URM Group 号在塔特索尔杯总成绩榜上领先。",
+      "words": {
+        "standings": {
+          "zh": "排名榜",
+          "pos": "n."
+        },
+        "overall": {
+          "zh": "总体的",
+          "pos": "adj."
+        }
+      },
+      "audio": "audio/2026-12-27-02-sydney-hobart-lead/012.mp3"
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "title": "20261227 Storms Cut Power to 80,000 in Australia",
+  "pronunciation": {
+    "ausgrid": "AWS-grid",
+    "storms": "stɔːmz",
+    "bega": "BEE-gah",
+    "gippsland": "GIPPS-land"
+  },
+  "sentences": [
+    {
+      "en": "Storms and heavy rain have cut power to more than 80,000 people in eastern Australia.",
+      "zh": "风暴和暴雨导致澳大利亚东部超过8万人断电。",
+      "words": {
+        "storms": {
+          "zh": "风暴",
+          "pos": "n."
+        }
+      },
+      "explanation": "来源：新南威尔士州紧急服务局（NewsWire，PerthNow），2026-12-27\n暴雨和强风在澳大利亚东部引发停电和洪水预警。",
+      "shot": "shots/2026-12-27-01-australia-storm-blackouts/001.jpg",
+      "audio": "audio/2026-12-27-01-australia-storm-blackouts/001.mp3"
+    },
+    {
+      "en": "The outages hit Sydney, the Central Coast, Newcastle and the lower Hunter.",
+      "zh": "停电波及悉尼、中央海岸、纽卡斯尔和亨特河下游地区。",
+      "words": {
+        "outages": {
+          "zh": "停电",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-27-01-australia-storm-blackouts/002.mp3"
+    },
+    {
+      "en": "Ausgrid said some customers were still without power on Sunday morning.",
+      "zh": "澳大利亚电网公司 Ausgrid 说，周日早上仍有部分用户没有恢复供电。",
+      "words": {
+        "customers": {
+          "zh": "用户；客户",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-27-01-australia-storm-blackouts/003.mp3"
+    },
+    {
+      "en": "The energy company said its crews were working around the clock.",
+      "zh": "这家能源公司说，抢修人员正在昼夜不停地工作。",
+      "words": {
+        "crews": {
+          "zh": "工作人员；抢修队",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-27-01-australia-storm-blackouts/004.mp3"
+    },
+    {
+      "en": "Heavy rain has also brought flood warnings to parts of New South Wales.",
+      "zh": "强降雨还给新南威尔士州部分地区带来了洪水预警。",
+      "words": {
+        "flood": {
+          "zh": "洪水",
+          "pos": "n."
+        },
+        "warnings": {
+          "zh": "预警",
+          "pos": "n."
+        }
+      },
+      "shot": "shots/2026-12-27-01-australia-storm-blackouts/001.jpg",
+      "audio": "audio/2026-12-27-01-australia-storm-blackouts/005.mp3"
+    },
+    {
+      "en": "Warnings were issued for Bega and the south coast, and Gippsland in Victoria.",
+      "zh": "发布预警的地区包括贝加、南海岸以及维多利亚州的吉普斯兰。",
+      "words": {
+        "issued": {
+          "zh": "发布",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-27-01-australia-storm-blackouts/006.mp3"
+    },
+    {
+      "en": "The New South Wales State Emergency Service urged people to stay alert.",
+      "zh": "新南威尔士州紧急服务局敦促民众保持警惕。",
+      "words": {
+        "urged": {
+          "zh": "敦促",
+          "pos": "v."
+        },
+        "alert": {
+          "zh": "警惕的",
+          "pos": "adj."
+        }
+      },
+      "audio": "audio/2026-12-27-01-australia-storm-blackouts/007.mp3"
+    },
+    {
+      "en": "It told residents not to drive on flooded roads.",
+      "zh": "该机构提醒居民不要在被洪水淹没的道路上开车。",
+      "words": {
+        "flooded": {
+          "zh": "被洪水淹没的",
+          "pos": "adj."
+        }
+      },
+      "audio": "audio/2026-12-27-01-australia-storm-blackouts/008.mp3"
+    },
+    {
+      "en": "On Sunday, Sydney was forecast to be partly cloudy.",
+      "zh": "预报显示，周日悉尼多云。",
+      "words": {
+        "forecast": {
+          "zh": "预报",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-27-01-australia-storm-blackouts/009.mp3"
+    },
+    {
+      "en": "Temperatures in the city were expected to reach 29 degrees.",
+      "zh": "预计该市气温将达到29度。",
+      "words": {},
+      "audio": "audio/2026-12-27-01-australia-storm-blackouts/010.mp3"
+    }
+  ]
+}
