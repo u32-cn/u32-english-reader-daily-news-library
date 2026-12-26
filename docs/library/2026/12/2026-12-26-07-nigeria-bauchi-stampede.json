@@ -1,0 +1,145 @@
+{
+  "title": "20261226 Nigeria Stampede Kills 20 in Bauchi",
+  "pronunciation": {
+    "bauchi": "BOW-chee",
+    "calabar": "KAL-ah-bar"
+  },
+  "sentences": [
+    {
+      "en": "A crowd crush killed at least 20 people in northern Nigeria's Bauchi state on Saturday.",
+      "zh": "尼日利亚北部包奇州周六发生人群拥挤踩踏事件，造成至少20人死亡。",
+      "words": {
+        "crush": {
+          "zh": "拥挤；挤压",
+          "pos": "n."
+        }
+      },
+      "explanation": "来源：包奇州州长（路透社，The Jerusalem Post），2026-12-26\n这是尼日利亚两天内第二起致命踩踏事件。",
+      "shot": "shots/2026-12-26-07-nigeria-bauchi-stampede/001.jpg",
+      "audio": "audio/2026-12-26-07-nigeria-bauchi-stampede/001.mp3"
+    },
+    {
+      "en": "They had gathered for an annual Christmas event with gifts.",
+      "zh": "他们聚集参加每年一次发放礼物的圣诞活动。",
+      "words": {
+        "gathered": {
+          "zh": "聚集",
+          "pos": "v."
+        }
+      },
+      "shot": "shots/2026-12-26-07-nigeria-bauchi-stampede/001.jpg",
+      "audio": "audio/2026-12-26-07-nigeria-bauchi-stampede/002.mp3"
+    },
+    {
+      "en": "It was the second deadly stampede in Nigeria in two days.",
+      "zh": "这是尼日利亚两天内发生的第二起致命踩踏事件。",
+      "words": {
+        "stampede": {
+          "zh": "踩踏",
+          "pos": "n."
+        }
+      },
+      "shot": "shots/2026-12-26-07-nigeria-bauchi-stampede/001.jpg",
+      "audio": "audio/2026-12-26-07-nigeria-bauchi-stampede/003.mp3"
+    },
+    {
+      "en": "A similar incident in Calabar on Friday killed 19 people and injured 12.",
+      "zh": "周五南部城市卡拉巴尔的一起类似事件造成19人死亡、12人受伤。",
+      "words": {
+        "incident": {
+          "zh": "事件",
+          "pos": "n."
+        }
+      },
+      "shot": "shots/2026-12-26-07-nigeria-bauchi-stampede/001.jpg",
+      "audio": "audio/2026-12-26-07-nigeria-bauchi-stampede/004.mp3"
+    },
+    {
+      "en": "Bauchi State Governor Bala Mohammed said the crowd surged and broke the main gate.",
+      "zh": "包奇州州长巴拉·穆罕默德说，人群向前涌并撞破了大门。",
+      "words": {
+        "surged": {
+          "zh": "涌动；向前挤",
+          "pos": "v."
+        },
+        "gate": {
+          "zh": "大门",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-26-07-nigeria-bauchi-stampede/005.mp3"
+    },
+    {
+      "en": "\"The stampede was too much,\" Mohammed said after visiting the scene.",
+      "zh": "穆罕默德在查看现场后说：“踩踏太严重了。”",
+      "words": {
+        "visiting": {
+          "zh": "查看；走访",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-26-07-nigeria-bauchi-stampede/006.mp3"
+    },
+    {
+      "en": "He said the event had been suspended.",
+      "zh": "他说活动已被暂停。",
+      "words": {
+        "suspended": {
+          "zh": "暂停",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-26-07-nigeria-bauchi-stampede/007.mp3"
+    },
+    {
+      "en": "Police spokesperson Nafiu Habib said thousands had gathered for the event.",
+      "zh": "警方发言人纳菲乌·哈比布说，有数千人聚集参加活动。",
+      "words": {
+        "spokesperson": {
+          "zh": "发言人",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-26-07-nigeria-bauchi-stampede/008.mp3"
+    },
+    {
+      "en": "Police were investigating the incident, Habib said.",
+      "zh": "哈比布说，警方正在调查此事。",
+      "words": {
+        "investigating": {
+          "zh": "调查",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-26-07-nigeria-bauchi-stampede/009.mp3"
+    },
+    {
+      "en": "Bauchi is a mainly Muslim state with a sizable Christian minority.",
+      "zh": "包奇州以穆斯林为主，也有相当数量的基督徒少数群体。",
+      "words": {
+        "minority": {
+          "zh": "少数群体",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-26-07-nigeria-bauchi-stampede/010.mp3"
+    },
+    {
+      "en": "Since 2019, the state has given food and gifts to Christians at Christmas.",
+      "zh": "自2019年起，该州每逢圣诞向基督徒发放食物和礼物。",
+      "words": {},
+      "audio": "audio/2026-12-26-07-nigeria-bauchi-stampede/011.mp3"
+    },
+    {
+      "en": "The governor said the event aimed to promote religious harmony.",
+      "zh": "州长说，这项活动旨在促进宗教和谐。",
+      "words": {
+        "harmony": {
+          "zh": "和谐",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-26-07-nigeria-bauchi-stampede/012.mp3"
+    }
+  ]
+}
