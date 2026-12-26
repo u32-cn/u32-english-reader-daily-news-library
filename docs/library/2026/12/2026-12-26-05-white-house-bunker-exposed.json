@@ -1,0 +1,138 @@
+{
+  "title": "20261226 White House Ballroom Exposes Secret Bunker",
+  "pronunciation": {
+    "franklin": "FRANK-lin"
+  },
+  "sentences": [
+    {
+      "en": "The New York Times said construction exposed a secret bunker at the White House.",
+      "zh": "《纽约时报》称，白宫的一处施工暴露出了一座秘密总统掩体的位置。",
+      "words": {
+        "construction": {
+          "zh": "施工；建筑工程",
+          "pos": "n."
+        },
+        "exposed": {
+          "zh": "暴露；显露",
+          "pos": "v."
+        },
+        "bunker": {
+          "zh": "掩体；地堡",
+          "pos": "n."
+        }
+      },
+      "explanation": "来源：纽约时报（Nine.com.au），2026-12-26\n白宫东翼舞厅工程让一座二战时期修建的地下掩体位置被公开。",
+      "shot": "shots/2026-12-26-05-white-house-bunker-exposed/001.jpg",
+      "audio": "audio/2026-12-26-05-white-house-bunker-exposed/001.mp3"
+    },
+    {
+      "en": "The newspaper reviewed more than 300 images taken over eight months.",
+      "zh": "该报查看了八个月内拍摄的300多张照片。",
+      "words": {
+        "reviewed": {
+          "zh": "查看；审查",
+          "pos": "v."
+        },
+        "images": {
+          "zh": "照片；图像",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-26-05-white-house-bunker-exposed/002.mp3"
+    },
+    {
+      "en": "The pictures showed part of the East Wing's Presidential Emergency Operations Centre.",
+      "zh": "照片显示了白宫东翼总统紧急行动中心的一部分。",
+      "words": {},
+      "audio": "audio/2026-12-26-05-white-house-bunker-exposed/003.mp3"
+    },
+    {
+      "en": "This is an underground bunker built during World War II.",
+      "zh": "这是一座二战期间修建的地下掩体。",
+      "words": {
+        "underground": {
+          "zh": "地下的",
+          "pos": "adj."
+        }
+      },
+      "audio": "audio/2026-12-26-05-white-house-bunker-exposed/004.mp3"
+    },
+    {
+      "en": "Its exact location had never been publicly disclosed in eight decades.",
+      "zh": "八十年来，它的确切位置从未被公开披露。",
+      "words": {
+        "disclosed": {
+          "zh": "披露",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-26-05-white-house-bunker-exposed/005.mp3"
+    },
+    {
+      "en": "Two former White House officials confirmed the outline was visible in the excavation pit.",
+      "zh": "两名白宫前官员证实，在开挖坑中可以看到掩体的轮廓。",
+      "words": {
+        "officials": {
+          "zh": "官员",
+          "pos": "n."
+        },
+        "excavation": {
+          "zh": "挖掘；开挖",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-26-05-white-house-bunker-exposed/006.mp3"
+    },
+    {
+      "en": "The bunker was built under President Franklin D. Roosevelt during World War II.",
+      "zh": "这座掩体是二战期间在总统富兰克林·D·罗斯福任内修建的。",
+      "words": {},
+      "audio": "audio/2026-12-26-05-white-house-bunker-exposed/007.mp3"
+    },
+    {
+      "en": "It also had a secret tunnel to the Treasury Department building.",
+      "zh": "它还设有一条通往财政部大楼的秘密通道。",
+      "words": {
+        "tunnel": {
+          "zh": "通道；隧道",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-26-05-white-house-bunker-exposed/008.mp3"
+    },
+    {
+      "en": "It protected Vice President Dick Cheney and President George W. Bush.",
+      "zh": "它曾保护过副总统迪克·切尼和总统乔治·W·布什。",
+      "words": {
+        "protected": {
+          "zh": "保护",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-26-05-white-house-bunker-exposed/009.mp3"
+    },
+    {
+      "en": "They used it in the moments after the September 11 terror attacks.",
+      "zh": "在“9·11”恐怖袭击发生后的时刻，他们使用了这座掩体。",
+      "words": {},
+      "audio": "audio/2026-12-26-05-white-house-bunker-exposed/010.mp3"
+    },
+    {
+      "en": "The Times said it was likely expanded into an atomic bomb shelter.",
+      "zh": "该报称，它可能在20世纪50年代被扩建为防原子弹掩体。",
+      "words": {},
+      "audio": "audio/2026-12-26-05-white-house-bunker-exposed/011.mp3"
+    },
+    {
+      "en": "Security experts said the old bunker serves as a backup in a crisis.",
+      "zh": "安全专家说，这座旧掩体在危机时可作为备用设施。",
+      "words": {
+        "backup": {
+          "zh": "备用设施；后备",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-26-05-white-house-bunker-exposed/012.mp3"
+    }
+  ]
+}

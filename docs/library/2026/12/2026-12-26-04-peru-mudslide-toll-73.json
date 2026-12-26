@@ -1,0 +1,135 @@
+{
+  "title": "20261226 Peru Mudslide Toll Reaches 73",
+  "pronunciation": {
+    "macusani": "mah-koo-SAH-nee"
+  },
+  "sentences": [
+    {
+      "en": "The death toll from a mudslide in southern Peru rose to 73 on Friday.",
+      "zh": "秘鲁南部一起泥石流灾害的死亡人数周五升至73人。",
+      "words": {
+        "toll": {
+          "zh": "死亡人数",
+          "pos": "n."
+        },
+        "mudslide": {
+          "zh": "泥石流",
+          "pos": "n."
+        },
+        "rose": {
+          "zh": "上升",
+          "pos": "v."
+        }
+      },
+      "explanation": "来源：圣加班区政府（China Daily Global），2026-12-26\n圣加班区区长埃斯科瓦尔周五向秘鲁电视台Canal N通报了最新死亡人数。",
+      "audio": "audio/2026-12-26-04-peru-mudslide-toll-73/001.mp3"
+    },
+    {
+      "en": "San Gaban District Mayor Antonio Escobar gave the new figure.",
+      "zh": "圣加班区区长安东尼奥·埃斯科瓦尔公布了这一新数字。",
+      "words": {
+        "mayor": {
+          "zh": "区长；市长",
+          "pos": "n."
+        },
+        "figure": {
+          "zh": "数字",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-26-04-peru-mudslide-toll-73/002.mp3"
+    },
+    {
+      "en": "He told Canal N that search teams had found 73 dead.",
+      "zh": "他告诉Canal N电视台，搜救队已找到73名遇难者。",
+      "words": {},
+      "audio": "audio/2026-12-26-04-peru-mudslide-toll-73/003.mp3"
+    },
+    {
+      "en": "Bodies found on Friday were taken to a morgue in Macusani.",
+      "zh": "周五找到的遗体被送往马库萨尼的停尸房。",
+      "words": {
+        "morgue": {
+          "zh": "停尸房",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-26-04-peru-mudslide-toll-73/004.mp3"
+    },
+    {
+      "en": "The National Police had earlier reported recovering 59 bodies.",
+      "zh": "秘鲁国家警察此前通报已找到59具遗体。",
+      "words": {},
+      "audio": "audio/2026-12-26-04-peru-mudslide-toll-73/005.mp3"
+    },
+    {
+      "en": "Those victims included 26 men, 23 women, and 10 minors.",
+      "zh": "这些遇难者包括26名男性、23名女性和10名未成年人。",
+      "words": {
+        "victims": {
+          "zh": "遇难者",
+          "pos": "n."
+        },
+        "minors": {
+          "zh": "未成年人",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-26-04-peru-mudslide-toll-73/006.mp3"
+    },
+    {
+      "en": "The mudslide swept several vehicles off a highway on Monday night.",
+      "zh": "这起泥石流在周一晚间把数辆汽车冲出了公路。",
+      "words": {
+        "swept": {
+          "zh": "冲走",
+          "pos": "v."
+        },
+        "vehicles": {
+          "zh": "车辆",
+          "pos": "n."
+        },
+        "highway": {
+          "zh": "公路",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-26-04-peru-mudslide-toll-73/007.mp3"
+    },
+    {
+      "en": "It hit the Interoceanic Highway in Peru's southern Puno region.",
+      "zh": "事发地点位于秘鲁南部普诺大区的跨洋公路。",
+      "words": {},
+      "audio": "audio/2026-12-26-04-peru-mudslide-toll-73/008.mp3"
+    },
+    {
+      "en": "Crews worked from 5 a.m. until nightfall to search the area.",
+      "zh": "救援人员从早上5点一直工作到天黑，在该地区搜寻。",
+      "words": {
+        "crews": {
+          "zh": "救援人员；工作队",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-26-04-peru-mudslide-toll-73/009.mp3"
+    },
+    {
+      "en": "Local residents, soldiers, and police officers took part in the search.",
+      "zh": "当地居民、士兵和警察都参与了搜寻工作。",
+      "words": {},
+      "audio": "audio/2026-12-26-04-peru-mudslide-toll-73/010.mp3"
+    },
+    {
+      "en": "Heavy rainfall has recently caused floods and landslides in several parts of Peru.",
+      "zh": "近期强降雨在秘鲁多地引发了洪水和山体滑坡。",
+      "words": {},
+      "audio": "audio/2026-12-26-04-peru-mudslide-toll-73/011.mp3"
+    },
+    {
+      "en": "Escobar asked for a helicopter to help transport patients and continue searching.",
+      "zh": "埃斯科瓦尔请求派遣一架直升机，帮助运送伤员并继续搜寻。",
+      "words": {},
+      "audio": "audio/2026-12-26-04-peru-mudslide-toll-73/012.mp3"
+    }
+  ]
+}
