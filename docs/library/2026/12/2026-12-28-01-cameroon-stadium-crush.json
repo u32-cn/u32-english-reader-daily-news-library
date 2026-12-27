@@ -1,0 +1,152 @@
+{
+  "title": "20261228 21 Killed in Cameroon Stadium Crush",
+  "pronunciation": {
+    "cameroon": "kam-uh-ROON",
+    "yaounde": "yah-OON-day",
+    "tiakola": "tee-ah-KOH-lah"
+  },
+  "sentences": [
+    {
+      "en": "At least 21 people died in a crush at a concert in Cameroon.",
+      "zh": "喀麦隆一场演唱会上的拥挤踩踏造成至少 21 人死亡。",
+      "words": {
+        "crush": {
+          "zh": "（人群）拥挤踩踏",
+          "pos": "n."
+        }
+      },
+      "explanation": "来源：路透社（GMA News），2026-12-27\n首句给出最核心的事实：喀麦隆一场演唱会前发生踩踏，至少 21 人遇难。",
+      "shot": "shots/2026-12-28-01-cameroon-stadium-crush/001.jpg",
+      "audio": "audio/2026-12-28-01-cameroon-stadium-crush/001.mp3"
+    },
+    {
+      "en": "The crush happened on Saturday in the capital, Yaounde.",
+      "zh": "踩踏事件于周六发生在首都雅温得。",
+      "words": {},
+      "explanation": "Yaounde 是喀麦隆首都，位于该国中部。",
+      "audio": "audio/2026-12-28-01-cameroon-stadium-crush/002.mp3"
+    },
+    {
+      "en": "Thousands of fans came to see French-Congolese rapper Tiakola.",
+      "zh": "数千名歌迷前来观看法国-刚果裔说唱歌手 Tiakola 的演出。",
+      "words": {
+        "fans": {
+          "zh": "歌迷，粉丝",
+          "pos": "n."
+        },
+        "rapper": {
+          "zh": "说唱歌手",
+          "pos": "n."
+        }
+      },
+      "explanation": "Tiakola 是法国-刚果裔说唱歌手，当时正在进行非洲巡演。",
+      "shot": "shots/2026-12-28-01-cameroon-stadium-crush/001.jpg",
+      "audio": "audio/2026-12-28-01-cameroon-stadium-crush/003.mp3"
+    },
+    {
+      "en": "The concert was due to take place at a military stadium.",
+      "zh": "演唱会原定在一座军事体育场举行。",
+      "words": {
+        "military": {
+          "zh": "军事的",
+          "pos": "adj."
+        },
+        "stadium": {
+          "zh": "体育场",
+          "pos": "n."
+        }
+      },
+      "explanation": "be due to do 表示“原定要做某事”。演出地点是雅温得的 Ngoa-Ekelle 军事体育场。",
+      "audio": "audio/2026-12-28-01-cameroon-stadium-crush/004.mp3"
+    },
+    {
+      "en": "Fans tried to enter through small entry points, witnesses told Reuters.",
+      "zh": "目击者告诉路透社，歌迷们试图从小入口挤进场内。",
+      "words": {
+        "witnesses": {
+          "zh": "目击者",
+          "pos": "n."
+        },
+        "entry": {
+          "zh": "入口",
+          "pos": "n."
+        }
+      },
+      "explanation": "witnesses 是 witness 的复数；entry point 指入口处。",
+      "audio": "audio/2026-12-28-01-cameroon-stadium-crush/005.mp3"
+    },
+    {
+      "en": "People pushed at the entrance as they waited to get in.",
+      "zh": "人们在入口处一边等待入场，一边互相推挤。",
+      "words": {},
+      "explanation": "有目击者说，检票人员逐个查票，后面的人等得不耐烦开始推挤。",
+      "audio": "audio/2026-12-28-01-cameroon-stadium-crush/006.mp3"
+    },
+    {
+      "en": "The prime minister's office gave the provisional toll on Sunday.",
+      "zh": "总理府周日公布了这一临时伤亡数字。",
+      "words": {
+        "provisional": {
+          "zh": "临时的，暂定的",
+          "pos": "adj."
+        },
+        "toll": {
+          "zh": "伤亡人数",
+          "pos": "n."
+        }
+      },
+      "explanation": "provisional toll 指“临时伤亡数字”，之后可能更新。",
+      "audio": "audio/2026-12-28-01-cameroon-stadium-crush/007.mp3"
+    },
+    {
+      "en": "It said 31 people were also injured, but none were in serious condition.",
+      "zh": "声明说另有 31 人受伤，但均无生命危险。",
+      "words": {
+        "injured": {
+          "zh": "受伤的",
+          "pos": "adj."
+        }
+      },
+      "explanation": "none 指 none of the injured people（伤者中没有人）。",
+      "audio": "audio/2026-12-28-01-cameroon-stadium-crush/008.mp3"
+    },
+    {
+      "en": "The office expressed condolences to the bereaved families.",
+      "zh": "总理府向遇难者家属表达了慰问。",
+      "words": {
+        "condolences": {
+          "zh": "慰问，吊唁",
+          "pos": "n."
+        }
+      },
+      "explanation": "express condolences to 是固定搭配，表示“向……表示慰问”。",
+      "audio": "audio/2026-12-28-01-cameroon-stadium-crush/009.mp3"
+    },
+    {
+      "en": "Tiakola, 27, was due to perform as part of his African tour.",
+      "zh": "27 岁的 Tiakola 原定作为非洲巡演的一站登台演出。",
+      "words": {
+        "perform": {
+          "zh": "演出，表演",
+          "pos": "v."
+        }
+      },
+      "explanation": "Tiakola 本名 William Mundala，此行为新专辑做非洲巡演。",
+      "audio": "audio/2026-12-28-01-cameroon-stadium-crush/010.mp3"
+    },
+    {
+      "en": "It also called for calm after the crush.",
+      "zh": "总理府还呼吁人们在踩踏事件后保持冷静。",
+      "words": {},
+      "explanation": "call for calm 意为“呼吁保持冷静”。",
+      "audio": "audio/2026-12-28-01-cameroon-stadium-crush/011.mp3"
+    },
+    {
+      "en": "It said false information was circulating on social media.",
+      "zh": "声明称社交媒体上流传着不实信息。",
+      "words": {},
+      "explanation": "circulate 意为“（信息）流传、传播”。",
+      "audio": "audio/2026-12-28-01-cameroon-stadium-crush/012.mp3"
+    }
+  ]
+}

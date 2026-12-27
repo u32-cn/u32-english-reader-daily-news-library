@@ -1,0 +1,151 @@
+{
+  "title": "20261228 Malaysia Flood Evacuees Rise to 4,651",
+  "pronunciation": {
+    "terengganu": "teh-reng-GAH-noo",
+    "kemaman": "keh-MAH-mahn",
+    "dungun": "DOONG-goon"
+  },
+  "sentences": [
+    {
+      "en": "Flood evacuees in Malaysia's Terengganu state rose to 4,651 people on Sunday.",
+      "zh": "周日，马来西亚登嘉楼州的洪水撤离人数升至 4,651 人。",
+      "words": {
+        "evacuees": {
+          "zh": "撤离者，灾民",
+          "pos": "n."
+        },
+        "rose": {
+          "zh": "上升（rise 的过去式）",
+          "pos": "v."
+        }
+      },
+      "explanation": "来源：登嘉楼州民防部队（New Straits Times），2026-12-27\n首句给出最核心的事实：登嘉楼州的洪水撤离人数继续上升。",
+      "shot": "shots/2026-12-28-02-malaysia-terengganu-floods/001.jpg",
+      "audio": "audio/2026-12-28-02-malaysia-terengganu-floods/001.mp3"
+    },
+    {
+      "en": "They come from 1,250 families and stay in 34 relief centres.",
+      "zh": "他们来自 1,250 个家庭，被安置在 34 个救济中心。",
+      "words": {
+        "relief": {
+          "zh": "救济，援助",
+          "pos": "n."
+        },
+        "centres": {
+          "zh": "中心（centre 的复数）",
+          "pos": "n."
+        }
+      },
+      "explanation": "relief centre 指政府为灾民设立的临时安置点。",
+      "audio": "audio/2026-12-28-02-malaysia-terengganu-floods/002.mp3"
+    },
+    {
+      "en": "The number was 3,704 people from 985 families at 2pm.",
+      "zh": "当天下午 2 点，这一数字还是 3,704 人、来自 985 个家庭。",
+      "words": {},
+      "explanation": "下午 2 点到傍晚 6 点，撤离人数增加近一千人。",
+      "audio": "audio/2026-12-28-02-malaysia-terengganu-floods/003.mp3"
+    },
+    {
+      "en": "The Terengganu Civil Defence Force reported the figures.",
+      "zh": "这些数字由登嘉楼州民防部队公布。",
+      "words": {},
+      "explanation": "Civil Defence Force 是马来西亚的民防部队，负责灾害救援。",
+      "audio": "audio/2026-12-28-02-malaysia-terengganu-floods/004.mp3"
+    },
+    {
+      "en": "Kemaman district recorded the highest number of evacuees.",
+      "zh": "甘马挽县的撤离人数最多。",
+      "words": {
+        "district": {
+          "zh": "县，区",
+          "pos": "n."
+        },
+        "recorded": {
+          "zh": "记录，录得",
+          "pos": "v."
+        }
+      },
+      "explanation": "Kemaman 是登嘉楼州受灾最严重的县。",
+      "audio": "audio/2026-12-28-02-malaysia-terengganu-floods/005.mp3"
+    },
+    {
+      "en": "It had 4,388 people from 1,175 families at 28 centres.",
+      "zh": "该县有 4,388 人、来自 1,175 个家庭，被安置在 28 个中心。",
+      "words": {},
+      "explanation": "It 指 Kemaman district，即甘马挽县。",
+      "audio": "audio/2026-12-28-02-malaysia-terengganu-floods/006.mp3"
+    },
+    {
+      "en": "In Dungun, 263 people from 74 families stayed at six centres.",
+      "zh": "在龙运县，263 名来自 74 个家庭的人住在 6 个中心。",
+      "words": {},
+      "explanation": "Dungun 是登嘉楼州另一个受洪水影响的县。",
+      "shot": "shots/2026-12-28-02-malaysia-terengganu-floods/001.jpg",
+      "audio": "audio/2026-12-28-02-malaysia-terengganu-floods/007.mp3"
+    },
+    {
+      "en": "SK Kuala Kemaman housed 466 people from 116 families.",
+      "zh": "Kuala Kemaman 小学收容了 466 人、来自 116 个家庭。",
+      "words": {
+        "housed": {
+          "zh": "收容，安置",
+          "pos": "v."
+        }
+      },
+      "explanation": "SK 是 Sekolah Kebangsaan 的缩写，指马来西亚的国民小学。",
+      "audio": "audio/2026-12-28-02-malaysia-terengganu-floods/008.mp3"
+    },
+    {
+      "en": "It was the centre with the most evacuees in Kemaman.",
+      "zh": "它是甘马挽县撤离人数最多的安置中心。",
+      "words": {},
+      "explanation": "It 指 SK Kuala Kemaman 这所小学。",
+      "audio": "audio/2026-12-28-02-malaysia-terengganu-floods/009.mp3"
+    },
+    {
+      "en": "The Civil Defence Force said weather conditions across the state were cloudy.",
+      "zh": "民防部队说，全州天气为多云。",
+      "words": {
+        "cloudy": {
+          "zh": "多云的",
+          "pos": "adj."
+        }
+      },
+      "explanation": "weather conditions 指天气状况。",
+      "audio": "audio/2026-12-28-02-malaysia-terengganu-floods/010.mp3"
+    },
+    {
+      "en": "Monitoring and flood victim management would continue, it said.",
+      "zh": "它表示，监测和灾民管理工作将继续进行。",
+      "words": {
+        "monitoring": {
+          "zh": "监测",
+          "pos": "n."
+        },
+        "management": {
+          "zh": "管理",
+          "pos": "n."
+        }
+      },
+      "explanation": "monitoring 和 management 在这里都是名词，作主语。",
+      "audio": "audio/2026-12-28-02-malaysia-terengganu-floods/011.mp3"
+    },
+    {
+      "en": "The number of evacuees is expected to fluctuate with weather conditions.",
+      "zh": "预计撤离人数会随天气状况波动。",
+      "words": {
+        "fluctuate": {
+          "zh": "波动，起伏",
+          "pos": "v."
+        },
+        "weather": {
+          "zh": "天气",
+          "pos": "n."
+        }
+      },
+      "explanation": "fluctuate 意为“波动”；be expected to 表示“预计会”。",
+      "audio": "audio/2026-12-28-02-malaysia-terengganu-floods/012.mp3"
+    }
+  ]
+}

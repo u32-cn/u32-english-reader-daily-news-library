@@ -820,7 +820,17 @@
       "title": "20261227 Four Killed in Nepal Helicopter Crash",
       "level": "B1",
       "file": "2026-12-27-06-nepal-helicopter-crash.json"
+    },
+    {
+      "title": "20261228 21 Killed in Cameroon Stadium Crush",
+      "level": "B1",
+      "file": "2026-12-28-01-cameroon-stadium-crush.json"
+    },
+    {
+      "title": "20261228 Malaysia Flood Evacuees Rise to 4,651",
+      "level": "B1",
+      "file": "2026-12-28-02-malaysia-terengganu-floods.json"
     }
   ],
-  "articleCount": 164
+  "articleCount": 166
 }
