@@ -830,7 +830,17 @@
       "title": "20261228 Malaysia Flood Evacuees Rise to 4,651",
       "level": "B1",
       "file": "2026-12-28-02-malaysia-terengganu-floods.json"
+    },
+    {
+      "title": "20261228 Saicic Wins Serbia Presidential Election",
+      "level": "B1",
+      "file": "2026-12-28-03-serbia-saicic-election.json"
+    },
+    {
+      "title": "20261228 Ukraine Strikes Russia With Domestic Missiles",
+      "level": "B1",
+      "file": "2026-12-28-04-ukraine-domestic-missiles.json"
     }
   ],
-  "articleCount": 166
+  "articleCount": 168
 }

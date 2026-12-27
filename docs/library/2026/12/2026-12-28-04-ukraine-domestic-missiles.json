@@ -1,0 +1,143 @@
+{
+  "title": "20261228 Ukraine Strikes Russia With Domestic Missiles",
+  "pronunciation": {
+    "zelenskiy": "zuh-LEN-skee",
+    "elektrodetal": "eh-lek-troh-DEH-tahl",
+    "karachev": "KAH-rah-chef",
+    "iskander": "iss-KAHN-der"
+  },
+  "sentences": [
+    {
+      "en": "Ukraine hit a Russian missile parts plant using only its own missiles.",
+      "zh": "乌克兰仅用本国导弹袭击了俄罗斯一家导弹零部件工厂。",
+      "words": {
+        "missiles": {
+          "zh": "导弹",
+          "pos": "n.",
+          "ipa": "/ˈmɪslz/"
+        }
+      },
+      "explanation": "来源：路透社（GMA News），2026-12-28\n乌克兰方面称，这是近五年战争中首次完全依靠本国导弹能力打击俄境内目标。",
+      "shot": "shots/2026-12-28-04-ukraine-domestic-missiles/001.jpg",
+      "audio": "audio/2026-12-28-04-ukraine-domestic-missiles/001.mp3"
+    },
+    {
+      "en": "President Volodymyr Zelenskiy announced the strike on December 27.",
+      "zh": "总统弗拉基米尔·泽连斯基在12月27日宣布了这次打击。",
+      "words": {},
+      "explanation": "泽连斯基在社交平台X上发布了这一消息。",
+      "audio": "audio/2026-12-28-04-ukraine-domestic-missiles/002.mp3"
+    },
+    {
+      "en": "He called it the first such operation in the almost five-year war.",
+      "zh": "他称这是这场近五年战争中的首次此类行动。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2026-12-28-04-ukraine-domestic-missiles/003.mp3"
+    },
+    {
+      "en": "The target was the Elektrodetal plant in Russia's Bryansk region.",
+      "zh": "目标是俄罗斯布良斯克州的Elektrodetal工厂。",
+      "words": {
+        "target": {
+          "zh": "目标",
+          "pos": "n.",
+          "ipa": "/ˈtɑːrɡɪt/"
+        }
+      },
+      "explanation": "Elektrodetal是工厂名称。",
+      "audio": "audio/2026-12-28-04-ukraine-domestic-missiles/004.mp3"
+    },
+    {
+      "en": "It makes electronics for Russia's Kinzhal and Iskander missiles.",
+      "zh": "该厂为俄罗斯的“匕首”和“伊斯坎德尔”导弹生产电子元件。",
+      "words": {
+        "electronics": {
+          "zh": "电子元件",
+          "pos": "n.",
+          "ipa": "/ɪˌlekˈtrɑːnɪks/"
+        }
+      },
+      "explanation": "俄罗斯经常在袭击乌克兰时使用“伊斯坎德尔”导弹。",
+      "audio": "audio/2026-12-28-04-ukraine-domestic-missiles/005.mp3"
+    },
+    {
+      "en": "Ukraine used FP-5, Neptune, Sapsan and FP-7 missiles in the attack.",
+      "zh": "乌克兰在袭击中使用了FP-5、“海王星”、“萨普桑”和FP-7导弹。",
+      "words": {
+        "attack": {
+          "zh": "袭击",
+          "pos": "n.",
+          "ipa": "/əˈtæk/"
+        }
+      },
+      "explanation": "其中FP-5和“海王星”是巡航导弹，“萨普桑”和新研发的FP-7是弹道导弹。",
+      "audio": "audio/2026-12-28-04-ukraine-domestic-missiles/006.mp3"
+    },
+    {
+      "en": "FP-7 is a newly developed ballistic missile.",
+      "zh": "FP-7是一种新研发的弹道导弹。",
+      "words": {
+        "ballistic": {
+          "zh": "弹道的",
+          "pos": "adj.",
+          "ipa": "/bəˈlɪstɪk/"
+        }
+      },
+      "explanation": "泽连斯基没有说明发射了多少枚导弹。",
+      "audio": "audio/2026-12-28-04-ukraine-domestic-missiles/007.mp3"
+    },
+    {
+      "en": "The Bryansk governor said missiles hit the town of Karachev.",
+      "zh": "布良斯克州州长称导弹击中了卡拉切夫镇。",
+      "words": {
+        "governor": {
+          "zh": "州长",
+          "pos": "n.",
+          "ipa": "/ˈɡʌvərnər/"
+        }
+      },
+      "explanation": "该州位于俄罗斯境内，与乌克兰接壤。",
+      "audio": "audio/2026-12-28-04-ukraine-domestic-missiles/008.mp3"
+    },
+    {
+      "en": "He said residential buildings and civilian infrastructure were damaged.",
+      "zh": "他说居民楼和民用基础设施受损。",
+      "words": {
+        "residential": {
+          "zh": "住宅的",
+          "pos": "adj.",
+          "ipa": "/ˌrezɪˈdenʃl/"
+        }
+      },
+      "explanation": "该州长没有提到工厂。",
+      "audio": "audio/2026-12-28-04-ukraine-domestic-missiles/009.mp3"
+    },
+    {
+      "en": "Ukraine has mostly relied on domestic long-range drones for such strikes.",
+      "zh": "乌克兰此类打击主要依靠国产远程无人机。",
+      "words": {
+        "drones": {
+          "zh": "无人机",
+          "pos": "n.",
+          "ipa": "/droʊnz/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-28-04-ukraine-domestic-missiles/010.mp3"
+    },
+    {
+      "en": "Zelenskiy said putting Ukrainian ballistic missiles into operation was the 2026 goal.",
+      "zh": "泽连斯基表示，将乌克兰弹道导弹投入实战是2026年的目标。",
+      "words": {
+        "operation": {
+          "zh": "运作，实战使用",
+          "pos": "n.",
+          "ipa": "/ˌɑːpəˈreɪʃn/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-28-04-ukraine-domestic-missiles/011.mp3"
+    }
+  ]
+}

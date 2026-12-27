@@ -1,0 +1,159 @@
+{
+  "title": "20261228 Saicic Wins Serbia Presidential Election",
+  "pronunciation": {
+    "saicic": "SIGH-cheech",
+    "dacic": "DAH-cheech",
+    "vucic": "VOO-cheech",
+    "karic": "KAH-reech"
+  },
+  "sentences": [
+    {
+      "en": "Radomir Saicic declared victory in Serbia's presidential election on December 27.",
+      "zh": "拉多米尔·萨伊契奇在12月27日的塞尔维亚总统选举中宣布获胜。",
+      "words": {
+        "declared": {
+          "zh": "宣布",
+          "pos": "v.",
+          "ipa": "/dɪˈklerd/"
+        }
+      },
+      "explanation": "来源：安纳杜卢通讯社（Anadolu Agency），2026-12-28\n塞尔维亚12月27日提前举行总统选举，学生团体支持的候选人萨伊契奇宣布胜选。",
+      "shot": "shots/2026-12-28-03-serbia-saicic-election/001.jpg",
+      "audio": "audio/2026-12-28-03-serbia-saicic-election/001.mp3"
+    },
+    {
+      "en": "He is a 65-year-old chemistry professor backed by students.",
+      "zh": "他是一位65岁的化学教授，得到学生的支持。",
+      "words": {
+        "professor": {
+          "zh": "教授",
+          "pos": "n.",
+          "ipa": "/prəˈfesər/"
+        }
+      },
+      "explanation": "Saicic是贝尔格莱德大学化学教授，也是塞尔维亚科学与艺术学院的成员。",
+      "audio": "audio/2026-12-28-03-serbia-saicic-election/002.mp3"
+    },
+    {
+      "en": "His group, Students Win Again, said he won 86.6 percent of votes.",
+      "zh": "他的团体“学生再次获胜”称他赢得了86.6%的选票。",
+      "words": {},
+      "explanation": "该数据来自其所属公民团体自行公布的统计。",
+      "audio": "audio/2026-12-28-03-serbia-saicic-election/003.mp3"
+    },
+    {
+      "en": "The election watchdog CRTA projected Saicic would win 83.7 percent.",
+      "zh": "选举观察机构CRTA预测萨伊契奇将赢得83.7%的选票。",
+      "words": {
+        "watchdog": {
+          "zh": "（选举）监督机构",
+          "pos": "n."
+        },
+        "projected": {
+          "zh": "预测",
+          "pos": "v.",
+          "ipa": "/prəˈdʒektɪd/"
+        }
+      },
+      "explanation": "CRTA是独立的选举观察组织。",
+      "audio": "audio/2026-12-28-03-serbia-saicic-election/004.mp3"
+    },
+    {
+      "en": "Ivica Dacic came second with 9.2 percent, CRTA projected.",
+      "zh": "CRTA预测，伊维察·达契奇以9.2%的得票率位居第二。",
+      "words": {
+        "second": {
+          "zh": "第二名",
+          "pos": "adv."
+        }
+      },
+      "explanation": "达契奇是即将卸任的内政部长、塞尔维亚社会党领袖。",
+      "audio": "audio/2026-12-28-03-serbia-saicic-election/005.mp3"
+    },
+    {
+      "en": "Businessman Bogoljub Karic followed with 4 percent, it projected.",
+      "zh": "该机构预测，商人博戈柳布·卡里奇以4%的得票率紧随其后。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2026-12-28-03-serbia-saicic-election/006.mp3"
+    },
+    {
+      "en": "Turnout was estimated at 33.2 percent, less than half the October vote.",
+      "zh": "投票率估计为33.2%，不到10月议会选举的一半。",
+      "words": {
+        "turnout": {
+          "zh": "投票率",
+          "pos": "n.",
+          "ipa": "/ˈtɜːrnaʊt/"
+        }
+      },
+      "explanation": "10月的议会选举投票率约为69%。",
+      "audio": "audio/2026-12-28-03-serbia-saicic-election/007.mp3"
+    },
+    {
+      "en": "The Republic Electoral Commission has not yet announced final results.",
+      "zh": "共和国选举委员会尚未公布最终结果。",
+      "words": {
+        "commission": {
+          "zh": "委员会",
+          "pos": "n.",
+          "ipa": "/kəˈmɪʃn/"
+        }
+      },
+      "explanation": "根据塞尔维亚选举法，候选人获得超过半数选票即可首轮当选，没有最低投票率要求。",
+      "audio": "audio/2026-12-28-03-serbia-saicic-election/008.mp3"
+    },
+    {
+      "en": "Former President Aleksandar Vucic's party boycotted the election.",
+      "zh": "前总统亚历山大·武契奇的政党抵制了这次选举。",
+      "words": {
+        "boycotted": {
+          "zh": "抵制",
+          "pos": "v.",
+          "ipa": "/ˈbɔɪkɑːtɪd/"
+        }
+      },
+      "explanation": "武契奇领导的塞尔维亚进步党（SNS）没有参加投票。",
+      "audio": "audio/2026-12-28-03-serbia-saicic-election/009.mp3"
+    },
+    {
+      "en": "Vucic congratulated Saicic but said low turnout showed deep divisions.",
+      "zh": "武契奇祝贺萨伊契奇，但称低投票率反映了社会的深刻分歧。",
+      "words": {
+        "divisions": {
+          "zh": "分歧",
+          "pos": "n.",
+          "ipa": "/dɪˈvɪʒnz/"
+        }
+      },
+      "explanation": "武契奇还表示，SNS将尊重宪法和法律。",
+      "audio": "audio/2026-12-28-03-serbia-saicic-election/010.mp3"
+    },
+    {
+      "en": "Saicic pledged to maintain dialogue with Serbia's neighbors.",
+      "zh": "萨伊契奇承诺与塞尔维亚的邻国保持对话。",
+      "words": {
+        "pledged": {
+          "zh": "承诺",
+          "pos": "v.",
+          "ipa": "/pledʒd/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-28-03-serbia-saicic-election/011.mp3"
+    },
+    {
+      "en": "The election came two months after the Student List won a parliamentary majority.",
+      "zh": "此次选举发生在“学生名单”赢得议会多数席位两个月后。",
+      "words": {
+        "majority": {
+          "zh": "多数席位",
+          "pos": "n.",
+          "ipa": "/məˈdʒɔːrəti/"
+        }
+      },
+      "explanation": "10月25日的议会选举结束了SNS长达14年的主导地位，但新政府尚未组建。",
+      "audio": "audio/2026-12-28-03-serbia-saicic-election/012.mp3"
+    }
+  ]
+}
