@@ -810,7 +810,17 @@
       "title": "20261227 Bangladesh Shuts Border Port Before Return",
       "level": "B1",
       "file": "2026-12-27-04-hasina-border-traders.json"
+    },
+    {
+      "title": "20261227 Hezbollah Confirms Commander Killed in Lebanon",
+      "level": "B1",
+      "file": "2026-12-27-05-hezbollah-commander-killed.json"
+    },
+    {
+      "title": "20261227 Four Killed in Nepal Helicopter Crash",
+      "level": "B1",
+      "file": "2026-12-27-06-nepal-helicopter-crash.json"
     }
   ],
-  "articleCount": 162
+  "articleCount": 164
 }

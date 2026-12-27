@@ -1,0 +1,142 @@
+{
+  "title": "20261227 Hezbollah Confirms Commander Killed in Lebanon",
+  "pronunciation": {
+    "hezbollah": "hez-boh-LAH",
+    "sharaf": "shah-RAHF",
+    "hajj": "HAHJ"
+  },
+  "sentences": [
+    {
+      "en": "Hezbollah confirmed on Sunday that an Israeli airstrike killed a senior commander.",
+      "zh": "真主党周日证实，以色列的一次空袭打死了一名高级指挥官。",
+      "words": {
+        "confirmed": {
+          "zh": "证实",
+          "pos": "v."
+        },
+        "airstrike": {
+          "zh": "空袭",
+          "pos": "n."
+        }
+      },
+      "explanation": "来源：安纳杜卢通讯社（Anadolu Agency），2026-12-27\n真主党确认其高级军事指挥官在以色列空袭中身亡。",
+      "shot": "shots/2026-12-27-05-hezbollah-commander-killed/001.jpg",
+      "audio": "audio/2026-12-27-05-hezbollah-commander-killed/001.mp3"
+    },
+    {
+      "en": "The commander was Mohammad Ali Sharaf, also known as Hajj Abu Issa.",
+      "zh": "这名指挥官是穆罕默德·阿里·沙拉夫，又名哈吉·阿布·伊萨。",
+      "words": {
+        "commander": {
+          "zh": "指挥官",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-27-05-hezbollah-commander-killed/002.mp3"
+    },
+    {
+      "en": "Hezbollah said the attack targeted Doha al-Hoss on Saturday.",
+      "zh": "真主党称，袭击于周六针对多海特霍斯地区。",
+      "words": {
+        "targeted": {
+          "zh": "针对；袭击",
+          "pos": "v."
+        }
+      },
+      "shot": "shots/2026-12-27-05-hezbollah-commander-killed/001.jpg",
+      "audio": "audio/2026-12-27-05-hezbollah-commander-killed/003.mp3"
+    },
+    {
+      "en": "The area lies in Mount Lebanon, south of Beirut.",
+      "zh": "该地区位于贝鲁特以南的黎巴嫩山省。",
+      "words": {},
+      "audio": "audio/2026-12-27-05-hezbollah-commander-killed/004.mp3"
+    },
+    {
+      "en": "Israel's army said Saturday evening it had killed Hezbollah's chief of staff.",
+      "zh": "以色列军方周六晚间表示，已打死真主党参谋长。",
+      "words": {},
+      "audio": "audio/2026-12-27-05-hezbollah-commander-killed/005.mp3"
+    },
+    {
+      "en": "An Anadolu correspondent said the strike hit a residential apartment.",
+      "zh": "一名安纳杜卢通讯社记者说，袭击击中了一处住宅公寓。",
+      "words": {
+        "residential": {
+          "zh": "住宅的",
+          "pos": "adj."
+        },
+        "apartment": {
+          "zh": "公寓",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-27-05-hezbollah-commander-killed/006.mp3"
+    },
+    {
+      "en": "Lebanon's Health Ministry said three people died, including a woman.",
+      "zh": "黎巴嫩卫生部说，有三人死亡，其中包括一名女性。",
+      "words": {},
+      "audio": "audio/2026-12-27-05-hezbollah-commander-killed/007.mp3"
+    },
+    {
+      "en": "Two others were injured: a child and his mother.",
+      "zh": "另有两人受伤：一名儿童和他的母亲。",
+      "words": {
+        "injured": {
+          "zh": "受伤的",
+          "pos": "adj."
+        }
+      },
+      "audio": "audio/2026-12-27-05-hezbollah-commander-killed/008.mp3"
+    },
+    {
+      "en": "Hezbollah said Sharaf was appointed military commander in 2025.",
+      "zh": "真主党表示，沙拉夫于2025年被任命为军事指挥官。",
+      "words": {
+        "appointed": {
+          "zh": "被任命",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-27-05-hezbollah-commander-killed/009.mp3"
+    },
+    {
+      "en": "He oversaw military planning and efforts to rebuild its capabilities.",
+      "zh": "他负责军事规划以及重建其军事能力的努力。",
+      "words": {
+        "oversaw": {
+          "zh": "负责；监督",
+          "pos": "v."
+        },
+        "capabilities": {
+          "zh": "能力",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-27-05-hezbollah-commander-killed/010.mp3"
+    },
+    {
+      "en": "The group suspended a sit-in on the airport road for the funeral.",
+      "zh": "该组织暂停了机场路上的静坐，以便举行葬礼。",
+      "words": {
+        "suspended": {
+          "zh": "暂停",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-27-05-hezbollah-commander-killed/011.mp3"
+    },
+    {
+      "en": "Sharaf's funeral will take place in Haret Hreik, in southern Beirut.",
+      "zh": "沙拉夫的葬礼将在贝鲁特南部的哈雷特赫雷克举行。",
+      "words": {
+        "funeral": {
+          "zh": "葬礼",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-27-05-hezbollah-commander-killed/012.mp3"
+    }
+  ]
+}

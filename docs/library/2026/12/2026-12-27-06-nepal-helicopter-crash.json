@@ -1,0 +1,130 @@
+{
+  "title": "20261227 Four Killed in Nepal Helicopter Crash",
+  "pronunciation": {
+    "dolakha": "DOH-lah-kah",
+    "lamabagar": "LAH-mah-BAH-gar",
+    "simrik": "SIM-rik"
+  },
+  "sentences": [
+    {
+      "en": "Four people died in a helicopter crash in Nepal on Sunday.",
+      "zh": "尼泊尔周日发生一起直升机坠毁事故，造成四人死亡。",
+      "words": {
+        "crash": {
+          "zh": "坠毁；坠机",
+          "pos": "n."
+        }
+      },
+      "explanation": "来源：塞托帕蒂新闻网（Setopati），2026-12-27\n尼泊尔多拉卡县一架直升机周日坠毁，机上四人全部遇难。",
+      "shot": "shots/2026-12-27-06-nepal-helicopter-crash/001.jpg",
+      "audio": "audio/2026-12-27-06-nepal-helicopter-crash/001.mp3"
+    },
+    {
+      "en": "The Simrik Air helicopter crashed in Bigu Rural Municipality, Dolakha district.",
+      "zh": "这架西姆里克航空的直升机坠毁在多拉卡县比古乡。",
+      "words": {
+        "municipality": {
+          "zh": "乡；市镇",
+          "pos": "n."
+        },
+        "district": {
+          "zh": "县",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-27-06-nepal-helicopter-crash/002.mp3"
+    },
+    {
+      "en": "It went down near Riku forest in the Lamabagar area on Sunday morning.",
+      "zh": "周日上午，它坠落在拉马巴加尔地区的里库森林附近。",
+      "words": {
+        "forest": {
+          "zh": "森林",
+          "pos": "n."
+        }
+      },
+      "shot": "shots/2026-12-27-06-nepal-helicopter-crash/001.jpg",
+      "audio": "audio/2026-12-27-06-nepal-helicopter-crash/003.mp3"
+    },
+    {
+      "en": "The four people on board were the pilot and three others.",
+      "zh": "机上四人包括飞行员和另外三人。",
+      "words": {
+        "pilot": {
+          "zh": "飞行员",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-27-06-nepal-helicopter-crash/004.mp3"
+    },
+    {
+      "en": "Police identified the pilot as Captain Bimal Sharma.",
+      "zh": "警方确认飞行员为比马尔·夏尔马机长。",
+      "words": {
+        "identified": {
+          "zh": "确认……的身份",
+          "pos": "v."
+        }
+      },
+      "audio": "audio/2026-12-27-06-nepal-helicopter-crash/005.mp3"
+    },
+    {
+      "en": "The others were technician Krishna Tamang and manager Bibek Lakandri.",
+      "zh": "另外两人是技术员克里希纳·塔芒和经理比贝克·拉坎德里。",
+      "words": {
+        "technician": {
+          "zh": "技术员",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-27-06-nepal-helicopter-crash/006.mp3"
+    },
+    {
+      "en": "The fourth was Nischal Narayan Magar, a JCB operator.",
+      "zh": "第四人是尼沙尔·纳拉扬·马加尔，一名挖掘机操作员。",
+      "words": {
+        "operator": {
+          "zh": "操作员",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-27-06-nepal-helicopter-crash/007.mp3"
+    },
+    {
+      "en": "The helicopter was flying to the Sipring Hydropower Plant.",
+      "zh": "这架直升机当时正飞往西普林水电站。",
+      "words": {
+        "hydropower": {
+          "zh": "水电",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-27-06-nepal-helicopter-crash/008.mp3"
+    },
+    {
+      "en": "Police said preliminary information suggests it became entangled in a bridge cable.",
+      "zh": "警方说，初步信息显示它缠上了桥梁的缆索。",
+      "words": {
+        "preliminary": {
+          "zh": "初步的",
+          "pos": "adj."
+        },
+        "entangled": {
+          "zh": "缠住；缠结",
+          "pos": "v."
+        },
+        "cable": {
+          "zh": "缆索",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-27-06-nepal-helicopter-crash/009.mp3"
+    },
+    {
+      "en": "The helicopter had flown from Kathmandu to Lamabagar that morning.",
+      "zh": "当天上午，这架直升机从加德满都飞往拉马巴加尔。",
+      "words": {},
+      "audio": "audio/2026-12-27-06-nepal-helicopter-crash/010.mp3"
+    }
+  ]
+}
