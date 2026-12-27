@@ -800,7 +800,17 @@
       "title": "20261227 Tribeca LOYAL Leads Sydney to Hobart",
       "level": "B1",
       "file": "2026-12-27-02-sydney-hobart-lead.json"
+    },
+    {
+      "title": "20261227 Cyclone Owen Nears Queensland Coast",
+      "level": "B1",
+      "file": "2026-12-27-03-cyclone-owen-queensland.json"
+    },
+    {
+      "title": "20261227 Bangladesh Shuts Border Port Before Return",
+      "level": "B1",
+      "file": "2026-12-27-04-hasina-border-traders.json"
     }
   ],
-  "articleCount": 160
+  "articleCount": 162
 }

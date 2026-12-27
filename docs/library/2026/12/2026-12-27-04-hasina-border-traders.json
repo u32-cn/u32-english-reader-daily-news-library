@@ -1,0 +1,130 @@
+{
+  "title": "20261227 Bangladesh Shuts Border Port Before Return",
+  "pronunciation": {
+    "hasina": "HAH-see-nah",
+    "benapole": "BEH-nah-pole",
+    "petrapole": "PEH-trah-pole"
+  },
+  "sentences": [
+    {
+      "en": "Traders feared border disruption as Bangladesh shut a key port for two days.",
+      "zh": "孟加拉国关闭一个重要港口两天，贸易商担心边境贸易受阻。",
+      "words": {
+        "traders": {
+          "zh": "贸易商",
+          "pos": "n."
+        },
+        "disruption": {
+          "zh": "中断；扰乱",
+          "pos": "n."
+        }
+      },
+      "explanation": "来源：法新社（The Economic Times），2026-12-27\n孟加拉国前总理哈西娜计划返回，边境口岸气氛紧张。",
+      "shot": "shots/2026-12-27-04-hasina-border-traders/001.jpg",
+      "audio": "audio/2026-12-27-04-hasina-border-traders/001.mp3"
+    },
+    {
+      "en": "The port, Benapole, sits across the border from India's Petrapole.",
+      "zh": "该港口贝纳波尔与印度的佩特拉波尔隔边境相望。",
+      "words": {},
+      "audio": "audio/2026-12-27-04-hasina-border-traders/002.mp3"
+    },
+    {
+      "en": "Bangladesh suspended import and export there on December 27 and 28.",
+      "zh": "孟加拉国在12月27日和28日暂停了那里的进出口业务。",
+      "words": {
+        "suspended": {
+          "zh": "暂停",
+          "pos": "v."
+        },
+        "import": {
+          "zh": "进口",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-27-04-hasina-border-traders/003.mp3"
+    },
+    {
+      "en": "The suspension came before Sheikh Hasina's planned return to Bangladesh.",
+      "zh": "暂停措施出台之际，正值谢赫·哈西娜计划返回孟加拉国。",
+      "words": {
+        "suspension": {
+          "zh": "暂停",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-27-04-hasina-border-traders/004.mp3"
+    },
+    {
+      "en": "Hasina is a former prime minister of Bangladesh.",
+      "zh": "哈西娜是孟加拉国前总理。",
+      "words": {},
+      "audio": "audio/2026-12-27-04-hasina-border-traders/005.mp3"
+    },
+    {
+      "en": "She has lived in exile in India since August 2024.",
+      "zh": "自2024年8月以来，她一直流亡印度。",
+      "words": {
+        "exile": {
+          "zh": "流亡",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-27-04-hasina-border-traders/006.mp3"
+    },
+    {
+      "en": "Her party said she would enter through the Benapole crossing on Monday.",
+      "zh": "她的政党表示，她将于周一经由贝纳波尔口岸入境。",
+      "words": {
+        "crossing": {
+          "zh": "口岸；过境处",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-27-04-hasina-border-traders/007.mp3"
+    },
+    {
+      "en": "She faces a death sentence for crimes against humanity.",
+      "zh": "她因危害人类罪被判处死刑。",
+      "words": {},
+      "audio": "audio/2026-12-27-04-hasina-border-traders/008.mp3"
+    },
+    {
+      "en": "A Petrapole customs union head told AFP there would be chaos.",
+      "zh": "佩特拉波尔海关工会负责人对法新社说，届时会出现混乱。",
+      "words": {
+        "customs": {
+          "zh": "海关",
+          "pos": "n."
+        },
+        "chaos": {
+          "zh": "混乱",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-27-04-hasina-border-traders/009.mp3"
+    },
+    {
+      "en": "A money exchanger said customer numbers had fallen by more than 50 percent.",
+      "zh": "一位换汇商说，顾客人数下降了50%以上。",
+      "words": {
+        "exchanger": {
+          "zh": "兑换商",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-27-04-hasina-border-traders/010.mp3"
+    },
+    {
+      "en": "Trade representatives on the Indian side said operations remained normal.",
+      "zh": "印度一侧的贸易代表表示，业务运营仍然正常。",
+      "words": {
+        "operations": {
+          "zh": "运营；业务",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-27-04-hasina-border-traders/011.mp3"
+    }
+  ]
+}

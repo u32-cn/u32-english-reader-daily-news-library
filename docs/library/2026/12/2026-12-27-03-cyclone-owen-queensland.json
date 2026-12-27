@@ -1,0 +1,146 @@
+{
+  "title": "20261227 Cyclone Owen Nears Queensland Coast",
+  "pronunciation": {
+    "owen": "OH-en",
+    "melville": "MEL-vil",
+    "tribulation": "trib-yoo-LAY-shun",
+    "wujal": "WOO-jahl"
+  },
+  "sentences": [
+    {
+      "en": "Australia's first tropical cyclone of the season is expected to form on Sunday.",
+      "zh": "澳大利亚本季第一个热带气旋预计将于周日形成。",
+      "words": {
+        "tropical": {
+          "zh": "热带的",
+          "pos": "adj."
+        },
+        "cyclone": {
+          "zh": "气旋",
+          "pos": "n."
+        }
+      },
+      "explanation": "来源：澳大利亚联合新闻社（The Canberra Times），2026-12-27\n澳大利亚气象局警告，昆士兰州远北海岸将迎来本季首个热带气旋。",
+      "shot": "shots/2026-12-27-03-cyclone-owen-queensland/001.jpg",
+      "audio": "audio/2026-12-27-03-cyclone-owen-queensland/001.mp3"
+    },
+    {
+      "en": "It will bring damaging winds, heavy rain and floods to Queensland.",
+      "zh": "它将给昆士兰州带来破坏性大风、暴雨和洪水。",
+      "words": {
+        "damaging": {
+          "zh": "破坏性的",
+          "pos": "adj."
+        }
+      },
+      "shot": "shots/2026-12-27-03-cyclone-owen-queensland/001.jpg",
+      "audio": "audio/2026-12-27-03-cyclone-owen-queensland/002.mp3"
+    },
+    {
+      "en": "The storm will likely be named Owen when it reaches cyclone strength.",
+      "zh": "这场风暴达到气旋强度时，可能会被命名为“欧文”。",
+      "words": {
+        "storm": {
+          "zh": "风暴",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-27-03-cyclone-owen-queensland/003.mp3"
+    },
+    {
+      "en": "The Bureau of Meteorology said it would form on Sunday evening.",
+      "zh": "气象局表示，它将在周日傍晚形成。",
+      "words": {},
+      "audio": "audio/2026-12-27-03-cyclone-owen-queensland/004.mp3"
+    },
+    {
+      "en": "It is expected to cross the coast on Monday morning near Cape Melville.",
+      "zh": "预计它将于周一上午在梅尔维尔角附近登陆。",
+      "words": {},
+      "shot": "shots/2026-12-27-03-cyclone-owen-queensland/001.jpg",
+      "audio": "audio/2026-12-27-03-cyclone-owen-queensland/005.mp3"
+    },
+    {
+      "en": "Wind gusts could reach up to 120 km/h as far south as Cooktown.",
+      "zh": "阵风风速最高可达每小时120公里，南至库克敦。",
+      "words": {
+        "gusts": {
+          "zh": "阵风",
+          "pos": "n."
+        }
+      },
+      "shot": "shots/2026-12-27-03-cyclone-owen-queensland/001.jpg",
+      "audio": "audio/2026-12-27-03-cyclone-owen-queensland/006.mp3"
+    },
+    {
+      "en": "The storm could also bring flash floods and very large storm surges.",
+      "zh": "这场风暴还可能引发山洪和非常大的风暴潮。",
+      "words": {
+        "flash": {
+          "zh": "急发的；突如其来的",
+          "pos": "adj."
+        },
+        "surges": {
+          "zh": "潮涌；风暴潮",
+          "pos": "n."
+        }
+      },
+      "shot": "shots/2026-12-27-03-cyclone-owen-queensland/001.jpg",
+      "audio": "audio/2026-12-27-03-cyclone-owen-queensland/007.mp3"
+    },
+    {
+      "en": "People between Cape Melville and Cape Tribulation should expect severe weather.",
+      "zh": "梅尔维尔角与特里布尤莱申角之间的人们预计将遭遇恶劣天气。",
+      "words": {
+        "severe": {
+          "zh": "严重的",
+          "pos": "adj."
+        }
+      },
+      "audio": "audio/2026-12-27-03-cyclone-owen-queensland/008.mp3"
+    },
+    {
+      "en": "This area includes Cooktown and Wujal Wujal, north of Cairns.",
+      "zh": "该地区包括凯恩斯以北的库克敦和伍贾尔伍贾尔。",
+      "words": {},
+      "audio": "audio/2026-12-27-03-cyclone-owen-queensland/009.mp3"
+    },
+    {
+      "en": "A bureau meteorologist warned that strong winds could bring down trees.",
+      "zh": "气象局一位气象学家警告说，强风可能刮倒树木。",
+      "words": {
+        "meteorologist": {
+          "zh": "气象学家",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-27-03-cyclone-owen-queensland/010.mp3"
+    },
+    {
+      "en": "It could cause damage for people on holiday in far north Queensland.",
+      "zh": "它可能给在昆士兰州远北地区度假的人们造成损失。",
+      "words": {
+        "holiday": {
+          "zh": "假期",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-27-03-cyclone-owen-queensland/011.mp3"
+    },
+    {
+      "en": "Residents were urged to take precautions and follow the next advice.",
+      "zh": "居民被敦促采取预防措施，并关注最新通知。",
+      "words": {
+        "urged": {
+          "zh": "敦促",
+          "pos": "v."
+        },
+        "precautions": {
+          "zh": "预防措施",
+          "pos": "n."
+        }
+      },
+      "audio": "audio/2026-12-27-03-cyclone-owen-queensland/012.mp3"
+    }
+  ]
+}
