@@ -1,0 +1,156 @@
+{
+  "title": "20261228 Asian Stocks Fall on Chip Curbs",
+  "pronunciation": {
+    "kospi": "KOH-skee",
+    "nikkei": "nee-KAY",
+    "hang": "hahng",
+    "seng": "seng"
+  },
+  "sentences": [
+    {
+      "en": "Asian stock markets fell on December 28, with South Korea leading the declines.",
+      "zh": "亚洲股市在12月28日下跌，其中韩国领跌。",
+      "words": {
+        "declines": {
+          "zh": "下跌",
+          "pos": "n.",
+          "ipa": "/dɪˈklaɪnz/"
+        }
+      },
+      "explanation": "来源：Kaohoon International（Kaohoon International），2026-12-28\n美国一项收紧对华先进芯片出口管制的立法即将生效，投资者担心北京会作出回应。",
+      "audio": "audio/2026-12-28-06-asian-stocks-chip-curbs/001.mp3"
+    },
+    {
+      "en": "The KOSPI index in South Korea dropped 1.35 percent to 5,175.59.",
+      "zh": "韩国综合股价指数（KOSPI）下跌1.35%，收于5,175.59点。",
+      "words": {
+        "index": {
+          "zh": "指数",
+          "pos": "n.",
+          "ipa": "/ˈɪndeks/"
+        },
+        "dropped": {
+          "zh": "下跌",
+          "pos": "v.",
+          "ipa": "/drɑːpt/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-28-06-asian-stocks-chip-curbs/002.mp3"
+    },
+    {
+      "en": "Japan's Nikkei 225 fell 0.50 percent to 59,943.50.",
+      "zh": "日本日经225指数下跌0.50%，收于59,943.50点。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2026-12-28-06-asian-stocks-chip-curbs/003.mp3"
+    },
+    {
+      "en": "Hong Kong's Hang Seng fell 0.95 percent to 22,481.75.",
+      "zh": "香港恒生指数下跌0.95%，收于22,481.75点。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2026-12-28-06-asian-stocks-chip-curbs/004.mp3"
+    },
+    {
+      "en": "The Shanghai Composite slipped 0.17 percent to 3,551.84.",
+      "zh": "上证综合指数微跌0.17%，收于3,551.84点。",
+      "words": {
+        "slipped": {
+          "zh": "小幅下跌",
+          "pos": "v.",
+          "ipa": "/slɪpt/"
+        }
+      },
+      "explanation": "深圳成分指数也下跌0.66%，收于10,241.68点。",
+      "audio": "audio/2026-12-28-06-asian-stocks-chip-curbs/005.mp3"
+    },
+    {
+      "en": "President Donald Trump said Sunday he would let a chip export bill become law.",
+      "zh": "总统唐纳德·特朗普周日表示，他将让一项芯片出口法案成为法律。",
+      "words": {},
+      "explanation": "特朗普表示不会签署该法案，但允许它生效。",
+      "audio": "audio/2026-12-28-06-asian-stocks-chip-curbs/006.mp3"
+    },
+    {
+      "en": "He would not sign the legislation tightening controls on advanced chip exports.",
+      "zh": "他不会签署这项收紧先进芯片出口管控的法案。",
+      "words": {
+        "legislation": {
+          "zh": "法案，立法",
+          "pos": "n.",
+          "ipa": "/ˌledʒɪsˈleɪʃn/"
+        },
+        "advanced": {
+          "zh": "先进的",
+          "pos": "adj.",
+          "ipa": "/ədˈvænst/"
+        }
+      },
+      "explanation": "特朗普称这项法案“有误导性”，但会允许它继续推进。",
+      "audio": "audio/2026-12-28-06-asian-stocks-chip-curbs/007.mp3"
+    },
+    {
+      "en": "The measure is set to become law on January 1.",
+      "zh": "该措施将于1月1日成为法律。",
+      "words": {
+        "measure": {
+          "zh": "措施，法案",
+          "pos": "n.",
+          "ipa": "/ˈmeʒər/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-28-06-asian-stocks-chip-curbs/008.mp3"
+    },
+    {
+      "en": "The report said investors feared possible retaliation from Beijing.",
+      "zh": "报道称，投资者担心北京可能采取报复措施。",
+      "words": {
+        "investors": {
+          "zh": "投资者",
+          "pos": "n.",
+          "ipa": "/ɪnˈvestərz/"
+        },
+        "retaliation": {
+          "zh": "报复",
+          "pos": "n.",
+          "ipa": "/rɪˌtæliˈeɪʃn/"
+        }
+      },
+      "explanation": "北京是中国的首都，这里指中国政府。",
+      "audio": "audio/2026-12-28-06-asian-stocks-chip-curbs/009.mp3"
+    },
+    {
+      "en": "The U.S. and China extended their tariff truce by six months.",
+      "zh": "美国和中国将关税休战延长了六个月。",
+      "words": {
+        "tariff": {
+          "zh": "关税",
+          "pos": "n.",
+          "ipa": "/ˈtærɪf/"
+        },
+        "truce": {
+          "zh": "休战",
+          "pos": "n.",
+          "ipa": "/truːs/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-28-06-asian-stocks-chip-curbs/010.mp3"
+    },
+    {
+      "en": "In oil trading, Brent crude dropped 0.22 percent to $90.60.",
+      "zh": "在石油交易中，布伦特原油下跌0.22%，至每桶90.60美元。",
+      "words": {
+        "crude": {
+          "zh": "原油",
+          "pos": "n.",
+          "ipa": "/kruːd/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-28-06-asian-stocks-chip-curbs/011.mp3"
+    }
+  ]
+}

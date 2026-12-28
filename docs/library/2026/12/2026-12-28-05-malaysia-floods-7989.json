@@ -1,0 +1,145 @@
+{
+  "title": "20261228 Malaysia Evacuates 7,989 as Floods Worsen",
+  "pronunciation": {
+    "terengganu": "teh-reng-GAH-noo",
+    "kemaman": "keh-MAH-mahn",
+    "dungun": "DOONG-goon",
+    "pahang": "pah-HAHNG",
+    "merang": "meh-RANG",
+    "kraai": "kry",
+    "betong": "beh-TONG"
+  },
+  "sentences": [
+    {
+      "en": "Malaysia evacuated 7,989 people to 51 relief centres across six states on December 28.",
+      "zh": "马来西亚在12月28日将7,989人疏散到六个州的51个救济中心。",
+      "words": {
+        "evacuated": {
+          "zh": "疏散",
+          "pos": "v.",
+          "ipa": "/ɪˈvækjueɪtɪd/"
+        },
+        "relief": {
+          "zh": "救济，救助",
+          "pos": "n.",
+          "ipa": "/rɪˈliːf/"
+        }
+      },
+      "explanation": "来源：马来西亚国家灾害管理署（New Straits Times），2026-12-28\n这是本轮洪水撤离人数的最新统计，比前一天大幅增加。",
+      "shot": "shots/2026-12-28-05-malaysia-floods-7989/001.jpg",
+      "audio": "audio/2026-12-28-05-malaysia-floods-7989/001.mp3"
+    },
+    {
+      "en": "The National Disaster Management Agency announced the figures in a statement.",
+      "zh": "国家灾害管理署在一份声明中公布了这些数字。",
+      "words": {
+        "agency": {
+          "zh": "机构，署",
+          "pos": "n.",
+          "ipa": "/ˈeɪdʒənsi/"
+        }
+      },
+      "explanation": "该机构英文简称为Nadma，负责协调全国救灾工作。",
+      "audio": "audio/2026-12-28-05-malaysia-floods-7989/002.mp3"
+    },
+    {
+      "en": "The affected states were Terengganu, Pahang, Johor, Kelantan, Perak and Sarawak.",
+      "zh": "受影响的州是登嘉楼、彭亨、柔佛、吉兰丹、霹雳和沙捞越。",
+      "words": {
+        "affected": {
+          "zh": "受影响的",
+          "pos": "adj.",
+          "ipa": "/əˈfektɪd/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-28-05-malaysia-floods-7989/003.mp3"
+    },
+    {
+      "en": "Terengganu had the most evacuees, with 7,066 people from 1,841 families.",
+      "zh": "登嘉楼州的撤离人数最多，共有1,841户家庭的7,066人。",
+      "words": {
+        "evacuees": {
+          "zh": "撤离人员",
+          "pos": "n.",
+          "ipa": "/ɪˌvækjuˈiːz/"
+        },
+        "families": {
+          "zh": "家庭，户",
+          "pos": "n.",
+          "ipa": "/ˈfæməliz/"
+        }
+      },
+      "explanation": "",
+      "shot": "shots/2026-12-28-05-malaysia-floods-7989/001.jpg",
+      "audio": "audio/2026-12-28-05-malaysia-floods-7989/004.mp3"
+    },
+    {
+      "en": "They are staying at 39 relief centres in Kemaman and Dungun.",
+      "zh": "他们暂住在甘马挽和龙运的39个救济中心。",
+      "words": {},
+      "explanation": "Kemaman和Dungun是登嘉楼州的两个县。",
+      "audio": "audio/2026-12-28-05-malaysia-floods-7989/005.mp3"
+    },
+    {
+      "en": "In Pahang, 409 people from 125 families stayed at five relief centres.",
+      "zh": "在彭亨州，来自125户的409人住在五个救济中心。",
+      "words": {},
+      "explanation": "这些中心位于关丹和而连突。",
+      "audio": "audio/2026-12-28-05-malaysia-floods-7989/006.mp3"
+    },
+    {
+      "en": "Johor recorded 204 evacuees from 57 families at two relief centres in Mersing.",
+      "zh": "柔佛州丰盛港的两个救济中心收容了57户共204名撤离者。",
+      "words": {
+        "recorded": {
+          "zh": "记录到，录得",
+          "pos": "v.",
+          "ipa": "/rɪˈkɔːrdɪd/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-28-05-malaysia-floods-7989/007.mp3"
+    },
+    {
+      "en": "Kelantan had 124 people from 45 families at three centres in Kuala Krai.",
+      "zh": "吉兰丹州瓜拉吉赖的三个中心有45户共124人。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2026-12-28-05-malaysia-floods-7989/008.mp3"
+    },
+    {
+      "en": "In Perak, 117 people from 29 families sheltered at one relief centre.",
+      "zh": "在霹雳州，29户共117人住在一个救济中心。",
+      "words": {
+        "sheltered": {
+          "zh": "避难，暂住",
+          "pos": "v.",
+          "ipa": "/ˈʃeltərd/"
+        }
+      },
+      "explanation": "该中心位于霹雳中部。",
+      "audio": "audio/2026-12-28-05-malaysia-floods-7989/009.mp3"
+    },
+    {
+      "en": "Sarawak recorded 69 evacuees from 21 families at one relief centre in Betong.",
+      "zh": "沙捞越木中的一个救济中心收容了21户共69名撤离者。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2026-12-28-05-malaysia-floods-7989/010.mp3"
+    },
+    {
+      "en": "The agency also recorded one death related to the floods.",
+      "zh": "该机构还记录到一起与洪水相关的死亡。",
+      "words": {
+        "death": {
+          "zh": "死亡",
+          "pos": "n.",
+          "ipa": "/deθ/"
+        }
+      },
+      "explanation": "声明没有给出死者的更多细节。",
+      "audio": "audio/2026-12-28-05-malaysia-floods-7989/011.mp3"
+    }
+  ]
+}

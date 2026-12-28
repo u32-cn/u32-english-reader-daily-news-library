@@ -840,7 +840,17 @@
       "title": "20261228 Ukraine Strikes Russia With Domestic Missiles",
       "level": "B1",
       "file": "2026-12-28-04-ukraine-domestic-missiles.json"
+    },
+    {
+      "title": "20261228 Malaysia Evacuates 7,989 as Floods Worsen",
+      "level": "B1",
+      "file": "2026-12-28-05-malaysia-floods-7989.json"
+    },
+    {
+      "title": "20261228 Asian Stocks Fall on Chip Curbs",
+      "level": "B1",
+      "file": "2026-12-28-06-asian-stocks-chip-curbs.json"
     }
   ],
-  "articleCount": 168
+  "articleCount": 170
 }
