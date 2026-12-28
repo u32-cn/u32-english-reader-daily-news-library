@@ -1,0 +1,160 @@
+{
+  "title": "20261228 US Launches Airstrikes Against Cuba",
+  "pronunciation": {
+    "hegseth": "HEG-seth",
+    "havana": "huh-VAH-nuh"
+  },
+  "sentences": [
+    {
+      "en": "The United States launched airstrikes against Cuba early on December 28.",
+      "zh": "美国于12月28日凌晨对古巴发动了空袭。",
+      "words": {
+        "airstrikes": {
+          "zh": "空袭",
+          "pos": "n.",
+          "ipa": "/ˈerˌstraɪks/"
+        }
+      },
+      "explanation": "来源：CBS News（CBS Miami），2026-12-28\n美国在数周酝酿之后对古巴动武，这是特朗普政府在西半球的一次重大军事升级。",
+      "audio": "audio/2026-12-28-07-us-strikes-cuba/001.mp3"
+    },
+    {
+      "en": "President Donald Trump announced the strikes on his Truth Social platform.",
+      "zh": "总统唐纳德·特朗普在其“真实社交”平台上宣布了这次打击。",
+      "words": {
+        "platform": {
+          "zh": "平台",
+          "pos": "n.",
+          "ipa": "/ˈplætfɔːrm/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-28-07-us-strikes-cuba/002.mp3"
+    },
+    {
+      "en": "He said the strikes destroyed a military facility and naval shipyard.",
+      "zh": "他说，打击摧毁了一处军事设施和一座海军造船厂。",
+      "words": {
+        "destroyed": {
+          "zh": "摧毁",
+          "pos": "v.",
+          "ipa": "/dɪˈstrɔɪd/"
+        }
+      },
+      "explanation": "",
+      "shot": "shots/2026-12-28-07-us-strikes-cuba/001.jpg",
+      "audio": "audio/2026-12-28-07-us-strikes-cuba/003.mp3"
+    },
+    {
+      "en": "The targets were in the Port of Havana, where Cuba built attack drones.",
+      "zh": "目标位于哈瓦那港，古巴曾在那里制造攻击型无人机。",
+      "words": {
+        "drones": {
+          "zh": "无人机",
+          "pos": "n.",
+          "ipa": "/droʊnz/"
+        }
+      },
+      "explanation": "特朗普称，古巴一直在哈瓦那港建造、组装和测试可能直接威胁美国的攻击型无人机。",
+      "shot": "shots/2026-12-28-07-us-strikes-cuba/001.jpg",
+      "audio": "audio/2026-12-28-07-us-strikes-cuba/004.mp3"
+    },
+    {
+      "en": "Trump said the drones could directly threaten the United States.",
+      "zh": "特朗普说，这些无人机可能直接威胁美国。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2026-12-28-07-us-strikes-cuba/005.mp3"
+    },
+    {
+      "en": "The operation began at 2 a.m. Eastern time on Monday.",
+      "zh": "行动于当地时间周一凌晨2点（美国东部时间）开始。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2026-12-28-07-us-strikes-cuba/006.mp3"
+    },
+    {
+      "en": "U.S. forces hit four warehouse units in Havana, officials said.",
+      "zh": "美国官员表示，美军击中了哈瓦那的四个仓库。",
+      "words": {
+        "warehouse": {
+          "zh": "仓库",
+          "pos": "n.",
+          "ipa": "/ˈwerhɑʊs/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-28-07-us-strikes-cuba/007.mp3"
+    },
+    {
+      "en": "The strikes came from positions outside Cuban airspace.",
+      "zh": "打击是从古巴领空之外的位置发起的。",
+      "words": {
+        "airspace": {
+          "zh": "领空",
+          "pos": "n.",
+          "ipa": "/ˈerspeɪs/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-28-07-us-strikes-cuba/008.mp3"
+    },
+    {
+      "en": "U.S. officials said the operation was limited and no more strikes were planned.",
+      "zh": "美国官员称，此次行动规模有限，目前没有进一步打击计划。",
+      "words": {
+        "limited": {
+          "zh": "有限的",
+          "pos": "adj.",
+          "ipa": "/ˈlɪmɪtɪd/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-28-07-us-strikes-cuba/009.mp3"
+    },
+    {
+      "en": "Defense Secretary Pete Hegseth said F-35 fighter jets carried out the strikes.",
+      "zh": "国防部长皮特·赫格塞思表示，F-35战斗机执行了此次打击。",
+      "words": {
+        "jets": {
+          "zh": "喷气式战机",
+          "pos": "n.",
+          "ipa": "/dʒets/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-28-07-us-strikes-cuba/010.mp3"
+    },
+    {
+      "en": "Hegseth said Cuba had been covertly procuring and storing these attack drones.",
+      "zh": "赫格塞思说，古巴一直在秘密采购和储存这些攻击型无人机。",
+      "words": {
+        "covertly": {
+          "zh": "秘密地",
+          "pos": "adv.",
+          "ipa": "/ˈkoʊvərtli/"
+        },
+        "procuring": {
+          "zh": "采购",
+          "pos": "v.",
+          "ipa": "/prəˈkjʊrɪŋ/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-28-07-us-strikes-cuba/011.mp3"
+    },
+    {
+      "en": "U.S. officials said they had spoken with Cuban officials about the strikes.",
+      "zh": "美国官员说，他们已就此次打击与古巴官员进行了沟通。",
+      "words": {
+        "officials": {
+          "zh": "官员",
+          "pos": "n.",
+          "ipa": "/əˈfɪʃlz/"
+        }
+      },
+      "explanation": "美国官员称，此举是为了说明打击范围有限。",
+      "audio": "audio/2026-12-28-07-us-strikes-cuba/012.mp3"
+    }
+  ]
+}

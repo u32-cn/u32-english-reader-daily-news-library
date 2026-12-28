@@ -850,7 +850,17 @@
       "title": "20261228 Asian Stocks Fall on Chip Curbs",
       "level": "B1",
       "file": "2026-12-28-06-asian-stocks-chip-curbs.json"
+    },
+    {
+      "title": "20261228 US Launches Airstrikes Against Cuba",
+      "level": "B1",
+      "file": "2026-12-28-07-us-strikes-cuba.json"
+    },
+    {
+      "title": "20261228 Hasina Turned Back at Border",
+      "level": "B1",
+      "file": "2026-12-28-08-hasina-turned-back-border.json"
     }
   ],
-  "articleCount": 170
+  "articleCount": 172
 }
