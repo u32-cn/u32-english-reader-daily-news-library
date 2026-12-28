@@ -1,0 +1,154 @@
+{
+  "title": "20261229 Putin Admits Russian Missile Violated Finland",
+  "pronunciation": {
+    "putin": "POO-tin",
+    "stubb": "stub"
+  },
+  "sentences": [
+    {
+      "en": "Russian President Vladimir Putin confirmed a Russian cruise missile entered Finland last week.",
+      "zh": "俄罗斯总统弗拉基米尔·普京证实，一枚俄罗斯巡航导弹上周进入了芬兰领空。",
+      "words": {
+        "confirmed": {
+          "zh": "证实",
+          "pos": "v.",
+          "ipa": "/kənˈfɜːrmd/"
+        }
+      },
+      "explanation": "来源：美联社（ABC News），2026-12-28\n芬兰方面称，其战机上周在芬兰境内击落了一枚俄罗斯巡航导弹。",
+      "shot": "shots/2026-12-29-02-putin-finland-missile/001.jpg",
+      "audio": "audio/2026-12-29-02-putin-finland-missile/001.mp3"
+    },
+    {
+      "en": "He called the incident \"unintentional\" and blamed a \"technical malfunction.\"",
+      "zh": "他称这起事件是“非故意的”，并将其归咎于“技术故障”。",
+      "words": {
+        "unintentional": {
+          "zh": "非故意的",
+          "pos": "adj.",
+          "ipa": "/ˌʌnɪnˈtenʃənl/"
+        },
+        "malfunction": {
+          "zh": "故障",
+          "pos": "n.",
+          "ipa": "/mælˈfʌŋkʃn/"
+        }
+      },
+      "explanation": "",
+      "shot": "shots/2026-12-29-02-putin-finland-missile/001.jpg",
+      "audio": "audio/2026-12-29-02-putin-finland-missile/002.mp3"
+    },
+    {
+      "en": "Putin spoke after a phone call with Finnish President Alexander Stubb.",
+      "zh": "普京是在与芬兰总统亚历山大·斯图布通电话后说这番话的。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2026-12-29-02-putin-finland-missile/003.mp3"
+    },
+    {
+      "en": "Stubb's office said Putin took the initiative to organize the call.",
+      "zh": "斯图布办公室称，这次通话由普京主动提出。",
+      "words": {
+        "initiative": {
+          "zh": "主动",
+          "pos": "n.",
+          "ipa": "/ɪˈnɪʃətɪv/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-29-02-putin-finland-missile/004.mp3"
+    },
+    {
+      "en": "Finnish fighter jets shot down the missile over a forested area on Wednesday.",
+      "zh": "芬兰战机周三在一片森林地区上空击落了这枚导弹。",
+      "words": {
+        "forested": {
+          "zh": "森林覆盖的",
+          "pos": "adj.",
+          "ipa": "/ˈfɒrɪstɪd/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-29-02-putin-finland-missile/005.mp3"
+    },
+    {
+      "en": "The missile was a Kh-101, a jet-powered cruise missile.",
+      "zh": "这枚导弹是Kh-101型，一种喷气动力的巡航导弹。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2026-12-29-02-putin-finland-missile/006.mp3"
+    },
+    {
+      "en": "Finland joined NATO in 2023, after decades of military nonalignment.",
+      "zh": "芬兰在数十年军事不结盟之后，于2023年加入了北约。",
+      "words": {
+        "nonalignment": {
+          "zh": "不结盟",
+          "pos": "n.",
+          "ipa": "/ˌnɒnəˈlaɪnmənt/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-29-02-putin-finland-missile/007.mp3"
+    },
+    {
+      "en": "Putin promised Russia would investigate and try to prevent similar incidents.",
+      "zh": "普京承诺俄方将展开调查，并设法防止类似事件再次发生。",
+      "words": {
+        "investigate": {
+          "zh": "调查",
+          "pos": "v.",
+          "ipa": "/ɪnˈvestɪɡeɪt/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-29-02-putin-finland-missile/008.mp3"
+    },
+    {
+      "en": "He said Russia understands its responsibility and the incident's seriousness.",
+      "zh": "他说俄方明白自己的责任以及这起事件的严重性。",
+      "words": {
+        "responsibility": {
+          "zh": "责任",
+          "pos": "n.",
+          "ipa": "/rɪˌspɒnsəˈbɪləti/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-29-02-putin-finland-missile/009.mp3"
+    },
+    {
+      "en": "Stubb said the incident was \"dangerous\" and Russia was responsible.",
+      "zh": "斯图布说这起事件“很危险”，俄罗斯负有责任。",
+      "words": {
+        "responsible": {
+          "zh": "负有责任的",
+          "pos": "adj.",
+          "ipa": "/rɪˈspɒnsəbl/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-29-02-putin-finland-missile/010.mp3"
+    },
+    {
+      "en": "He said Finland would soon decide on further measures with its allies.",
+      "zh": "他说芬兰将很快与盟友一起决定采取进一步措施。",
+      "words": {
+        "measures": {
+          "zh": "措施",
+          "pos": "n.",
+          "ipa": "/ˈmeʒərz/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-29-02-putin-finland-missile/011.mp3"
+    },
+    {
+      "en": "It was believed to be Finland's first such firing since World War II.",
+      "zh": "这被认为是芬兰自二战以来首次在本国境内开火。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2026-12-29-02-putin-finland-missile/012.mp3"
+    }
+  ]
+}
