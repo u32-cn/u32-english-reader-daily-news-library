@@ -1,0 +1,137 @@
+{
+  "title": "20261230 Two F-16 Jets Collide in Arizona",
+  "pronunciation": {
+    "tucson": "too-son"
+  },
+  "sentences": [
+    {
+      "en": "Two F-16 fighter jets collided on the ground at Tucson International Airport.",
+      "zh": "两架F-16战斗机在图森国际机场地面相撞。",
+      "words": {
+        "collided": {
+          "zh": "相撞",
+          "pos": "v.",
+          "ipa": "/kəˈlaɪdɪd/"
+        },
+        "fighter": {
+          "zh": "战斗机",
+          "pos": "n.",
+          "ipa": "/ˈfaɪtər/"
+        }
+      },
+      "explanation": "来源：安纳杜卢通讯社（Anadolu Agency），2026-12-30",
+      "audio": "audio/2026-12-30-04-f16-tucson-collision/001.mp3"
+    },
+    {
+      "en": "The jets belonged to the Arizona Air National Guard.",
+      "zh": "这两架飞机属于亚利桑那州空军国民警卫队。",
+      "words": {
+        "guard": {
+          "zh": "警卫队",
+          "pos": "n.",
+          "ipa": "/ɡɑːrd/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-30-04-f16-tucson-collision/002.mp3"
+    },
+    {
+      "en": "The collision happened at about 1 pm local time, or 2000 GMT.",
+      "zh": "碰撞发生在当地时间下午1点左右，即格林尼治标准时间20时。",
+      "words": {
+        "collision": {
+          "zh": "碰撞",
+          "pos": "n.",
+          "ipa": "/kəˈlɪʒn/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-30-04-f16-tucson-collision/003.mp3"
+    },
+    {
+      "en": "Emergency crews responded and put out fires after the collision.",
+      "zh": "应急人员赶到现场并在事后扑灭了火灾。",
+      "words": {
+        "crews": {
+          "zh": "工作人员；队",
+          "pos": "n.",
+          "ipa": "/kruːz/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-30-04-f16-tucson-collision/004.mp3"
+    },
+    {
+      "en": "Both pilots got out of their aircraft safely.",
+      "zh": "两名飞行员都安全地从飞机中撤出。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2026-12-30-04-f16-tucson-collision/005.mp3"
+    },
+    {
+      "en": "A US military official confirmed the collision, according to local media.",
+      "zh": "据当地媒体报道，一名美国军方官员证实了此次碰撞。",
+      "words": {
+        "confirmed": {
+          "zh": "证实",
+          "pos": "v.",
+          "ipa": "/kənˈfɜːrmd/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-30-04-f16-tucson-collision/006.mp3"
+    },
+    {
+      "en": "The pilots are now undergoing medical evaluations.",
+      "zh": "飞行员目前正在接受医疗评估。",
+      "words": {
+        "evaluations": {
+          "zh": "评估",
+          "pos": "n.",
+          "ipa": "/ɪˌvæljuˈeɪʃnz/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-30-04-f16-tucson-collision/007.mp3"
+    },
+    {
+      "en": "An Arizona National Guard spokesperson confirmed the incident to News 4 Tucson.",
+      "zh": "亚利桑那州国民警卫队的一名发言人向News 4 Tucson证实了这一事件。",
+      "words": {
+        "spokesperson": {
+          "zh": "发言人",
+          "pos": "n.",
+          "ipa": "/ˈspəʊkspɜːsn/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-30-04-f16-tucson-collision/008.mp3"
+    },
+    {
+      "en": "The aircraft were assigned to the 162nd Wing.",
+      "zh": "这些飞机隶属于第162联队。",
+      "words": {
+        "assigned": {
+          "zh": "隶属于；分配",
+          "pos": "v.",
+          "ipa": "/əˈsaɪnd/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-30-04-f16-tucson-collision/009.mp3"
+    },
+    {
+      "en": "The spokesperson said the pilots' safety and the community's well-being are the priority.",
+      "zh": "该发言人称，飞行员的安全和社区的福祉是首要任务。",
+      "words": {
+        "priority": {
+          "zh": "优先事项",
+          "pos": "n.",
+          "ipa": "/praɪˈɒrəti/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-30-04-f16-tucson-collision/010.mp3"
+    }
+  ]
+}

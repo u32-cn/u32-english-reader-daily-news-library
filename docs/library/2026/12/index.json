@@ -895,7 +895,17 @@
       "title": "20261230 California Braces for El Niño Storms",
       "level": "B1",
       "file": "2026-12-30-02-california-el-nino-storms.json"
+    },
+    {
+      "title": "20261230 Israel Attorney General Warns of Incitement",
+      "level": "B1",
+      "file": "2026-12-30-03-israel-ag-incitement.json"
+    },
+    {
+      "title": "20261230 Two F-16 Jets Collide in Arizona",
+      "level": "B1",
+      "file": "2026-12-30-04-f16-tucson-collision.json"
     }
   ],
-  "articleCount": 179
+  "articleCount": 181
 }
