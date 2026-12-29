@@ -1,0 +1,157 @@
+{
+  "title": "20261229 Standard Chartered Restores Banking Services",
+  "pronunciation": {
+    "standard": "stan-dard",
+    "chartered": "char-terd",
+    "kenya": "ken-yuh"
+  },
+  "sentences": [
+    {
+      "en": "Standard Chartered said it restored online and mobile banking services on Monday night.",
+      "zh": "渣打银行表示，已于周一晚间恢复网上银行和手机银行服务。",
+      "words": {
+        "restored": {
+          "zh": "恢复",
+          "pos": "v.",
+          "ipa": "/rɪˈstɔːrd/"
+        }
+      },
+      "explanation": "来源：路透社（中国日报亚洲版），2026-12-29\n渣打银行在亚洲和非洲部分市场的网上及手机银行服务一度中断，这是该行本月第二次出现此类故障。",
+      "shot": "shots/2026-12-29-05-standard-chartered-restores-banking/001.jpg",
+      "audio": "audio/2026-12-29-05-standard-chartered-restores-banking/001.mp3"
+    },
+    {
+      "en": "The services were disrupted in parts of Asia and Africa.",
+      "zh": "其服务在亚洲和非洲部分地区中断。",
+      "words": {
+        "disrupted": {
+          "zh": "中断",
+          "pos": "v.",
+          "ipa": "/dɪsˈrʌptɪd/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-29-05-standard-chartered-restores-banking/002.mp3"
+    },
+    {
+      "en": "The London-based bank said the problem was not related to cybersecurity.",
+      "zh": "这家总部位于伦敦的银行称，问题与网络安全无关。",
+      "words": {
+        "cybersecurity": {
+          "zh": "网络安全",
+          "pos": "n.",
+          "ipa": "/ˌsaɪbərsɪˈkjʊrəti/"
+        }
+      },
+      "explanation": "",
+      "shot": "shots/2026-12-29-05-standard-chartered-restores-banking/001.jpg",
+      "audio": "audio/2026-12-29-05-standard-chartered-restores-banking/003.mp3"
+    },
+    {
+      "en": "It was the bank's second disruption to digital banking this month.",
+      "zh": "这是该行本月第二次数字银行业务中断。",
+      "words": {
+        "disruption": {
+          "zh": "中断",
+          "pos": "n.",
+          "ipa": "/dɪsˈrʌpʃən/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-29-05-standard-chartered-restores-banking/004.mp3"
+    },
+    {
+      "en": "On Monday, its customers in Malaysia could not use online or mobile banking.",
+      "zh": "周一，该行马来西亚客户无法使用网上或手机银行。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2026-12-29-05-standard-chartered-restores-banking/005.mp3"
+    },
+    {
+      "en": "The bank said several services in Hong Kong had been restored.",
+      "zh": "该行称香港的多项服务已经恢复。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2026-12-29-05-standard-chartered-restores-banking/006.mp3"
+    },
+    {
+      "en": "It also confirmed services had resumed in Singapore and Kenya.",
+      "zh": "该行还确认新加坡和肯尼亚的服务已恢复。",
+      "words": {
+        "resumed": {
+          "zh": "恢复",
+          "pos": "v.",
+          "ipa": "/rɪˈzuːmd/"
+        },
+        "singapore": {
+          "zh": "新加坡",
+          "pos": "n.",
+          "ipa": "/ˈsɪŋəpɔːr/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-29-05-standard-chartered-restores-banking/007.mp3"
+    },
+    {
+      "en": "Singapore's central bank said it was told about the disruption on Monday afternoon.",
+      "zh": "新加坡央行称，周一下午获悉了这次服务中断。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2026-12-29-05-standard-chartered-restores-banking/008.mp3"
+    },
+    {
+      "en": "The Monetary Authority of Singapore said the outage was not a cyberattack.",
+      "zh": "新加坡金融管理局表示，此次故障不是网络攻击。",
+      "words": {
+        "outage": {
+          "zh": "故障",
+          "pos": "n.",
+          "ipa": "/ˈaʊtɪdʒ/"
+        },
+        "cyberattack": {
+          "zh": "网络攻击",
+          "pos": "n.",
+          "ipa": "/ˈsaɪbərətæk/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-29-05-standard-chartered-restores-banking/009.mp3"
+    },
+    {
+      "en": "The bank had suspended some services earlier this month as a precaution.",
+      "zh": "本月早些时候，该行曾为预防起见暂停了部分服务。",
+      "words": {
+        "suspended": {
+          "zh": "暂停",
+          "pos": "v.",
+          "ipa": "/səˈspendɪd/"
+        },
+        "precaution": {
+          "zh": "预防措施",
+          "pos": "n.",
+          "ipa": "/prɪˈkɔːʃən/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-29-05-standard-chartered-restores-banking/010.mp3"
+    },
+    {
+      "en": "Standard Chartered apologized and thanked customers for their patience.",
+      "zh": "渣打银行表示歉意，并感谢客户的耐心。",
+      "words": {
+        "apologized": {
+          "zh": "道歉",
+          "pos": "v.",
+          "ipa": "/əˈpɑːlədʒaɪzd/"
+        },
+        "patience": {
+          "zh": "耐心",
+          "pos": "n.",
+          "ipa": "/ˈpeɪʃəns/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-29-05-standard-chartered-restores-banking/011.mp3"
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "title": "20261229 Oil Rises on Hormuz Tanker Attacks",
+  "pronunciation": {
+    "hormuz": "hawr-mooz",
+    "brent": "brent",
+    "intermediate": "in-ter-mee-dee-it"
+  },
+  "sentences": [
+    {
+      "en": "Oil prices rose on Tuesday after attacks on ships in the Strait of Hormuz.",
+      "zh": "周二，霍尔木兹海峡船只遇袭后，油价上涨。",
+      "words": {},
+      "explanation": "来源：路透社（Emirates 24|7），2026-12-29\n霍尔木兹海峡油轮遇袭、海湾地缘紧张加剧，投资者重新关注供应风险，油价上涨。",
+      "shot": "shots/2026-12-29-04-oil-hormuz-tanker-attacks/001.jpg",
+      "audio": "audio/2026-12-29-04-oil-hormuz-tanker-attacks/001.mp3"
+    },
+    {
+      "en": "Brent crude futures rose $1.06, or 1.2%, to $91.21 a barrel.",
+      "zh": "布伦特原油期货上涨1.06美元，涨幅1.2%，至每桶91.21美元。",
+      "words": {
+        "crude": {
+          "zh": "原油",
+          "pos": "n.",
+          "ipa": "/kruːd/"
+        },
+        "futures": {
+          "zh": "期货",
+          "pos": "n.",
+          "ipa": "/ˈfjuːtʃərz/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-29-04-oil-hormuz-tanker-attacks/002.mp3"
+    },
+    {
+      "en": "US West Texas Intermediate futures rose $1, or 1.25%, to $80.90.",
+      "zh": "美国西得克萨斯中质原油期货上涨1美元，涨幅1.25%，至80.90美元。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2026-12-29-04-oil-hormuz-tanker-attacks/003.mp3"
+    },
+    {
+      "en": "The gains came by 0459 GMT on Tuesday.",
+      "zh": "这波涨势出现在周二格林尼治时间4时59分。",
+      "words": {
+        "gmt": {
+          "zh": "格林尼治时间",
+          "pos": "n.",
+          "ipa": "/ˌdʒiː em ˈtiː/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-29-04-oil-hormuz-tanker-attacks/004.mp3"
+    },
+    {
+      "en": "Brent had settled down 65 cents, or 0.7%, at $90.15 on Monday.",
+      "zh": "周一布伦特原油结算价下跌65美分，跌幅0.7%，收于每桶90.15美元。",
+      "words": {
+        "settled": {
+          "zh": "结算",
+          "pos": "v.",
+          "ipa": "/ˈsetld/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-29-04-oil-hormuz-tanker-attacks/005.mp3"
+    },
+    {
+      "en": "On Monday, the US military destroyed an Iranian sea drone near Hormuz.",
+      "zh": "周一，美军在霍尔木兹附近摧毁了一艘伊朗海上无人艇。",
+      "words": {
+        "drone": {
+          "zh": "无人艇",
+          "pos": "n.",
+          "ipa": "/droʊn/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-29-04-oil-hormuz-tanker-attacks/006.mp3"
+    },
+    {
+      "en": "It said the drone was suspected of trying to lay mines.",
+      "zh": "美军称该无人艇疑似企图布设水雷。",
+      "words": {
+        "mines": {
+          "zh": "水雷",
+          "pos": "n.",
+          "ipa": "/maɪnz/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-29-04-oil-hormuz-tanker-attacks/007.mp3"
+    },
+    {
+      "en": "Two tankers were struck on Monday near Oman, a British maritime agency said.",
+      "zh": "英国一家海事机构称，周一有两艘油轮在阿曼附近遇袭。",
+      "words": {
+        "tankers": {
+          "zh": "油轮",
+          "pos": "n.",
+          "ipa": "/ˈtæŋkərz/"
+        },
+        "maritime": {
+          "zh": "海事的",
+          "pos": "adj.",
+          "ipa": "/ˈmærɪtaɪm/"
+        }
+      },
+      "explanation": "",
+      "shot": "shots/2026-12-29-04-oil-hormuz-tanker-attacks/001.jpg",
+      "audio": "audio/2026-12-29-04-oil-hormuz-tanker-attacks/008.mp3"
+    },
+    {
+      "en": "Iran said Monday it would not negotiate unless sanctions are lifted.",
+      "zh": "伊朗周一表示，除非制裁解除，否则不会谈判。",
+      "words": {
+        "negotiate": {
+          "zh": "谈判",
+          "pos": "v.",
+          "ipa": "/nɪˈɡoʊʃieɪt/"
+        },
+        "sanctions": {
+          "zh": "制裁",
+          "pos": "n.",
+          "ipa": "/ˈsæŋkʃənz/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-29-04-oil-hormuz-tanker-attacks/009.mp3"
+    },
+    {
+      "en": "It also wants the American naval blockade to end.",
+      "zh": "伊朗还要求美国结束海上封锁。",
+      "words": {
+        "blockade": {
+          "zh": "封锁",
+          "pos": "n.",
+          "ipa": "/blɑːˈkeɪd/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-29-04-oil-hormuz-tanker-attacks/010.mp3"
+    },
+    {
+      "en": "Brent futures have risen nearly 50% so far this year.",
+      "zh": "今年以来布伦特原油期货已上涨近50%。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2026-12-29-04-oil-hormuz-tanker-attacks/011.mp3"
+    },
+    {
+      "en": "US emergency oil stocks fell to 255.7 million barrels, the lowest since 1982.",
+      "zh": "美国紧急石油储备降至2.557亿桶，为1982年以来最低。",
+      "words": {
+        "barrels": {
+          "zh": "桶",
+          "pos": "n.",
+          "ipa": "/ˈbærəlz/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-29-04-oil-hormuz-tanker-attacks/012.mp3"
+    }
+  ]
+}
