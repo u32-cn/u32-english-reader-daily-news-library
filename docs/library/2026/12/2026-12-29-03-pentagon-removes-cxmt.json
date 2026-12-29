@@ -1,0 +1,144 @@
+{
+  "title": "20261229 Pentagon Removes CXMT From Military List",
+  "pronunciation": {
+    "cxmt": "see-ex-em-tee",
+    "changxin": "chahng-shin"
+  },
+  "sentences": [
+    {
+      "en": "The Pentagon removed Chinese chipmaker CXMT from its list of Chinese military companies.",
+      "zh": "五角大楼将中国芯片制造商长鑫科技移出了“中国军事企业”名单。",
+      "words": {
+        "pentagon": {
+          "zh": "五角大楼",
+          "pos": "n.",
+          "ipa": "/ˈpentəɡən/"
+        },
+        "removed": {
+          "zh": "移除",
+          "pos": "v.",
+          "ipa": "/rɪˈmuːvd/"
+        },
+        "chipmaker": {
+          "zh": "芯片制造商",
+          "pos": "n.",
+          "ipa": "/ˈtʃɪpmeɪkər/"
+        }
+      },
+      "explanation": "来源：财新网（财新网），2026-12-29\n中国半导体公司长鑫科技被列入该名单近两年，于今年8月起诉美国国防部。",
+      "shot": "shots/2026-12-29-03-pentagon-removes-cxmt/001.jpg",
+      "audio": "audio/2026-12-29-03-pentagon-removes-cxmt/001.mp3"
+    },
+    {
+      "en": "The Defense Department announced the decision on December 28, local time.",
+      "zh": "美国国防部在当地时间12月28日宣布了这一决定。",
+      "words": {
+        "announced": {
+          "zh": "宣布",
+          "pos": "v.",
+          "ipa": "/əˈnaʊnst/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-29-03-pentagon-removes-cxmt/002.mp3"
+    },
+    {
+      "en": "The list is called the Chinese Military Companies list, or CMC list.",
+      "zh": "这份名单被称为“中国军事企业”名单，简称CMC名单。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2026-12-29-03-pentagon-removes-cxmt/003.mp3"
+    },
+    {
+      "en": "CXMT is a Chinese semiconductor company listed in Shanghai.",
+      "zh": "长鑫科技是一家在上海上市的中国半导体公司。",
+      "words": {
+        "semiconductor": {
+          "zh": "半导体",
+          "pos": "n.",
+          "ipa": "/ˌsemikənˈdʌktər/"
+        }
+      },
+      "explanation": "",
+      "shot": "shots/2026-12-29-03-pentagon-removes-cxmt/001.jpg",
+      "audio": "audio/2026-12-29-03-pentagon-removes-cxmt/004.mp3"
+    },
+    {
+      "en": "It had been on the list for nearly two years.",
+      "zh": "该公司上榜已将近两年。",
+      "words": {
+        "nearly": {
+          "zh": "将近",
+          "pos": "adv.",
+          "ipa": "/ˈnɪəli/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-29-03-pentagon-removes-cxmt/005.mp3"
+    },
+    {
+      "en": "The Pentagon added CXMT and several other companies on January 6, 2025.",
+      "zh": "五角大楼于2025年1月6日将长鑫科技等多家公司列入名单。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2026-12-29-03-pentagon-removes-cxmt/006.mp3"
+    },
+    {
+      "en": "The Pentagon said it may relist CXMT for other reasons later.",
+      "zh": "五角大楼表示，日后可能依据其他理由将长鑫科技重新列入名单。",
+      "words": {
+        "relist": {
+          "zh": "重新列入",
+          "pos": "v.",
+          "ipa": "/ˌriːˈlɪst/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-29-03-pentagon-removes-cxmt/007.mp3"
+    },
+    {
+      "en": "On August 28, 2026, CXMT sued the U.S. Defense Department.",
+      "zh": "2026年8月28日，长鑫科技起诉了美国国防部。",
+      "words": {
+        "sued": {
+          "zh": "起诉",
+          "pos": "v.",
+          "ipa": "/suːd/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-29-03-pentagon-removes-cxmt/008.mp3"
+    },
+    {
+      "en": "The company filed the lawsuit in a federal court in Washington.",
+      "zh": "该公司在华盛顿的一家联邦法院提起了诉讼。",
+      "words": {
+        "lawsuit": {
+          "zh": "诉讼",
+          "pos": "n.",
+          "ipa": "/ˈlɔːsuːt/"
+        },
+        "federal": {
+          "zh": "联邦的",
+          "pos": "adj.",
+          "ipa": "/ˈfedərəl/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-29-03-pentagon-removes-cxmt/009.mp3"
+    },
+    {
+      "en": "It named the defense secretary and deputy secretary as defendants.",
+      "zh": "它把国防部长和副部长等列为被告。",
+      "words": {
+        "defendants": {
+          "zh": "被告",
+          "pos": "n.",
+          "ipa": "/dɪˈfendənts/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-29-03-pentagon-removes-cxmt/010.mp3"
+    }
+  ]
+}
