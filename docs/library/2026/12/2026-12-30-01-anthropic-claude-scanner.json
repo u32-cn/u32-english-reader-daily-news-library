@@ -1,0 +1,165 @@
+{
+  "title": "20261230 Anthropic Removes Hidden Scanner From Claude",
+  "pronunciation": {
+    "anthropic": "an-throp-ik",
+    "claude": "klawd",
+    "umber finch": "um-ber finch"
+  },
+  "sentences": [
+    {
+      "en": "Anthropic shut down a hidden feature in its Claude desktop app.",
+      "zh": "Anthropic 关闭了其 Claude 桌面应用中的一项隐藏功能。",
+      "words": {
+        "shut": {
+          "zh": "关闭",
+          "pos": "v.",
+          "ipa": "/ʃʌt/"
+        }
+      },
+      "explanation": "来源：洛杉矶时报（Los Angeles Times），2026-12-29\nAnthropic 的 Claude 桌面应用被发现内置加密的设备扫描模块“Umber Finch”，公司已停用该测试并删除代码。",
+      "shot": "shots/2026-12-30-01-anthropic-claude-scanner/001.jpg",
+      "audio": "audio/2026-12-30-01-anthropic-claude-scanner/001.mp3"
+    },
+    {
+      "en": "The feature could take a detailed inventory of a user's computer.",
+      "zh": "该功能可以详细盘点用户电脑上的信息。",
+      "words": {
+        "inventory": {
+          "zh": "清单；详细盘点",
+          "pos": "n.",
+          "ipa": "/ˈɪnvəntri/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-30-01-anthropic-claude-scanner/002.mp3"
+    },
+    {
+      "en": "An outside developer published an analysis of it over the weekend.",
+      "zh": "一名外部开发者上周末公布了对其的分析。",
+      "words": {
+        "developer": {
+          "zh": "开发者",
+          "pos": "n.",
+          "ipa": "/dɪˈveləpər/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-30-01-anthropic-claude-scanner/003.mp3"
+    },
+    {
+      "en": "The encrypted device-scanning module was called “Umber Finch”.",
+      "zh": "这个加密的设备扫描模块名为“Umber Finch”。",
+      "words": {
+        "encrypted": {
+          "zh": "加密的",
+          "pos": "adj.",
+          "ipa": "/ɪnˈkrɪptɪd/"
+        },
+        "module": {
+          "zh": "模块",
+          "pos": "n.",
+          "ipa": "/ˈmɒdjuːl/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-30-01-anthropic-claude-scanner/004.mp3"
+    },
+    {
+      "en": "Anthropic said it ran the test from December 15 to 27.",
+      "zh": "Anthropic 表示，测试于12月15日至27日期间进行。",
+      "words": {
+        "test": {
+          "zh": "测试",
+          "pos": "n.",
+          "ipa": "/test/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-30-01-anthropic-claude-scanner/005.mp3"
+    },
+    {
+      "en": "It was testing ways to find people who create fake accounts.",
+      "zh": "公司当时在测试识别伪造账户者的方法。",
+      "words": {
+        "fake": {
+          "zh": "虚假的；伪造的",
+          "pos": "adj.",
+          "ipa": "/feɪk/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-30-01-anthropic-claude-scanner/006.mp3"
+    },
+    {
+      "en": "An Anthropic employee said it ran on some Claude Desktop accounts.",
+      "zh": "Anthropic 一名员工称，测试在部分 Claude Desktop 账户上运行。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2026-12-30-01-anthropic-claude-scanner/007.mp3"
+    },
+    {
+      "en": "The module checked hardware identifiers, security settings and usernames.",
+      "zh": "该模块检查硬件标识符、安全设置和用户名。",
+      "words": {
+        "identifiers": {
+          "zh": "标识符",
+          "pos": "n.",
+          "ipa": "/aɪˈdentɪfaɪərz/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-30-01-anthropic-claude-scanner/008.mp3"
+    },
+    {
+      "en": "It also tracked keyboard and mouse activity for five seconds.",
+      "zh": "它还追踪了五秒内的键盘和鼠标活动。",
+      "words": {
+        "tracked": {
+          "zh": "追踪",
+          "pos": "v.",
+          "ipa": "/trækt/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-30-01-anthropic-claude-scanner/009.mp3"
+    },
+    {
+      "en": "Anthropic said it ended the test and is deleting the collected data.",
+      "zh": "Anthropic 称已结束测试，正在删除收集到的数据。",
+      "words": {
+        "deleting": {
+          "zh": "删除",
+          "pos": "v.",
+          "ipa": "/dɪˈliːtɪŋ/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-30-01-anthropic-claude-scanner/010.mp3"
+    },
+    {
+      "en": "A San Francisco venture capitalist found the scanner on his Mac.",
+      "zh": "旧金山一位风险投资家在自己的 Mac 上发现了这个扫描器。",
+      "words": {
+        "venture": {
+          "zh": "风险投资（venture capitalist 指风险投资家）",
+          "pos": "n.",
+          "ipa": "/ˈventʃər/"
+        },
+        "scanner": {
+          "zh": "扫描器",
+          "pos": "n.",
+          "ipa": "/ˈskænər/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-30-01-anthropic-claude-scanner/011.mp3"
+    },
+    {
+      "en": "He pays $200 a month for Claude and said he would switch.",
+      "zh": "他每月为 Claude 支付200美元，并表示将改用其他产品。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2026-12-30-01-anthropic-claude-scanner/012.mp3"
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "title": "20261230 California Braces for El Niño Storms",
+  "pronunciation": {
+    "niño": "nee-nyo",
+    "pasadena": "pas-uh-dee-nuh",
+    "ventura": "ven-too-ruh",
+    "newsom": "noo-sum"
+  },
+  "sentences": [
+    {
+      "en": "New storms are expected to bring days of rain to California.",
+      "zh": "新一波风暴预计将给加利福尼亚州带来持续数日的降雨。",
+      "words": {
+        "expected": {
+          "zh": "预计；预期",
+          "pos": "v.",
+          "ipa": "/ɪkˈspektɪd/"
+        }
+      },
+      "explanation": "来源：洛杉矶时报（Los Angeles Times），2026-12-29\n受强厄尔尼诺影响，多场风暴将接连袭击加州，山区有暴风雪，南加州面临洪水和泥石流风险。",
+      "audio": "audio/2026-12-30-02-california-el-nino-storms/001.mp3"
+    },
+    {
+      "en": "Forecasters warned about flooding, coastal erosion and blizzard conditions in the Sierra.",
+      "zh": "预报员警告可能出现洪水、海岸侵蚀以及内华达山脉的暴风雪。",
+      "words": {
+        "erosion": {
+          "zh": "侵蚀",
+          "pos": "n.",
+          "ipa": "/ɪˈrəʊʒn/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-30-02-california-el-nino-storms/002.mp3"
+    },
+    {
+      "en": "The biggest storm will begin on Tuesday and last through the week.",
+      "zh": "最大的一场风暴将从周二开始，持续一整周。",
+      "words": {
+        "last": {
+          "zh": "持续",
+          "pos": "v.",
+          "ipa": "/lɑːst/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-30-02-california-el-nino-storms/003.mp3"
+    },
+    {
+      "en": "It threatens rain at Friday's Rose Parade in Pasadena.",
+      "zh": "它可能给帕萨迪纳周五的玫瑰花车游行带来降雨。",
+      "words": {
+        "threatens": {
+          "zh": "威胁；可能影响",
+          "pos": "v.",
+          "ipa": "/ˈθretnz/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-30-02-california-el-nino-storms/004.mp3"
+    },
+    {
+      "en": "In the Sierra Nevada, blizzards could drop 6 to 10 feet of snow.",
+      "zh": "在内华达山脉，暴风雪可能带来6到10英尺的降雪。",
+      "words": {
+        "blizzards": {
+          "zh": "暴风雪",
+          "pos": "n.",
+          "ipa": "/ˈblɪzədz/"
+        }
+      },
+      "explanation": "",
+      "shot": "shots/2026-12-30-02-california-el-nino-storms/005.jpg",
+      "audio": "audio/2026-12-30-02-california-el-nino-storms/005.mp3"
+    },
+    {
+      "en": "The National Weather Service issued a rare blizzard warning for the Sierra.",
+      "zh": "美国国家气象局向内华达山脉发布了罕见的暴风雪警告。",
+      "words": {
+        "warning": {
+          "zh": "警告",
+          "pos": "n.",
+          "ipa": "/ˈwɔːnɪŋ/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-30-02-california-el-nino-storms/006.mp3"
+    },
+    {
+      "en": "Southern California could see 3 to 8 inches of rain on the coast.",
+      "zh": "南加州沿海地区降雨量可能达到3到8英寸。",
+      "words": {
+        "inches": {
+          "zh": "英寸",
+          "pos": "n.",
+          "ipa": "/ˈɪntʃɪz/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-30-02-california-el-nino-storms/007.mp3"
+    },
+    {
+      "en": "Foothills and mountains could get up to 16 inches.",
+      "zh": "山麓和山区降雨量可能高达16英寸。",
+      "words": {
+        "foothills": {
+          "zh": "山麓小丘",
+          "pos": "n.",
+          "ipa": "/ˈfʊthɪlz/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-30-02-california-el-nino-storms/008.mp3"
+    },
+    {
+      "en": "The Pacific Coast Highway in Ventura County closed after a major landslide.",
+      "zh": "文图拉县的太平洋海岸公路在一场大型滑坡后关闭。",
+      "words": {
+        "landslide": {
+          "zh": "滑坡；山体滑坡",
+          "pos": "n.",
+          "ipa": "/ˈlændslaɪd/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-30-02-california-el-nino-storms/009.mp3"
+    },
+    {
+      "en": "Winds could reach 70 mph in the Bay Area and mountains.",
+      "zh": "湾区及山区的风速可能达到每小时70英里。",
+      "words": {
+        "reach": {
+          "zh": "达到",
+          "pos": "v.",
+          "ipa": "/riːtʃ/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-30-02-california-el-nino-storms/010.mp3"
+    },
+    {
+      "en": "Los Angeles faces the highest risk on New Year's Eve and New Year's Day.",
+      "zh": "洛杉矶在除夕和元旦面临最高风险。",
+      "words": {
+        "faces": {
+          "zh": "面临",
+          "pos": "v.",
+          "ipa": "/ˈfeɪsɪz/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-30-02-california-el-nino-storms/011.mp3"
+    },
+    {
+      "en": "Governor Gavin Newsom urged residents to prepare now and stay informed.",
+      "zh": "州长加文·纽森敦促居民立即准备并保持关注信息。",
+      "words": {
+        "urged": {
+          "zh": "敦促",
+          "pos": "v.",
+          "ipa": "/ɜːdʒd/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-30-02-california-el-nino-storms/012.mp3"
+    }
+  ]
+}

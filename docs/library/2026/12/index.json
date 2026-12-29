@@ -885,7 +885,17 @@
       "title": "20261229 Standard Chartered Restores Banking Services",
       "level": "B1",
       "file": "2026-12-29-05-standard-chartered-restores-banking.json"
+    },
+    {
+      "title": "20261230 Anthropic Removes Hidden Scanner From Claude",
+      "level": "B1",
+      "file": "2026-12-30-01-anthropic-claude-scanner.json"
+    },
+    {
+      "title": "20261230 California Braces for El Niño Storms",
+      "level": "B1",
+      "file": "2026-12-30-02-california-el-nino-storms.json"
     }
   ],
-  "articleCount": 177
+  "articleCount": 179
 }
