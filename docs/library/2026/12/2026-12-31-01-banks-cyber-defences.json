@@ -1,0 +1,153 @@
+{
+  "title": "20261231 Banks Tighten Cyber Defences",
+  "pronunciation": {
+    "sebastien": "seh-bas-TYEN",
+    "lecornu": "luh-kor-NYOO",
+    "valletta": "vuh-LET-uh"
+  },
+  "sentences": [
+    {
+      "en": "Banks around the world are tightening cybersecurity after attacks disrupted services.",
+      "zh": "世界各地银行在攻击扰乱服务后正加强网络安全。",
+      "words": {
+        "cybersecurity": {
+          "zh": "网络安全",
+          "pos": "n.",
+          "ipa": "/ˌsaɪbər sɪˈkjʊrəti/"
+        },
+        "disrupted": {
+          "zh": "扰乱",
+          "pos": "v.",
+          "ipa": "/dɪsˈrʌptɪd/"
+        }
+      },
+      "explanation": "来源：路透社（Global Banking & Finance Review），2026-12-30\n年终假期期间，多地银行服务遭网络攻击，金融机构和监管方加紧应对。",
+      "shot": "shots/2026-12-31-01-banks-cyber-defences/001.jpg",
+      "audio": "audio/2026-12-31-01-banks-cyber-defences/001.mp3"
+    },
+    {
+      "en": "The attacks hit financial services during the year-end holidays.",
+      "zh": "这些袭击发生在年终假期，打击了金融服务。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2026-12-31-01-banks-cyber-defences/002.mp3"
+    },
+    {
+      "en": "Some hackers used advanced AI, or artificial intelligence, to exploit software weaknesses.",
+      "zh": "一些黑客利用先进的人工智能（AI）来利用软件漏洞。",
+      "words": {
+        "hackers": {
+          "zh": "黑客",
+          "pos": "n.",
+          "ipa": "/ˈhækərz/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-31-01-banks-cyber-defences/003.mp3"
+    },
+    {
+      "en": "Pakistan's central bank warned that security upgrades could briefly disrupt digital banking.",
+      "zh": "巴基斯坦央行警告说，安全升级可能短暂干扰数字银行服务。",
+      "words": {
+        "upgrades": {
+          "zh": "升级",
+          "pos": "n.",
+          "ipa": "/ˈʌpɡreɪdz/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-31-01-banks-cyber-defences/004.mp3"
+    },
+    {
+      "en": "It said customers' funds and deposits remained safe.",
+      "zh": "它表示客户的资金和存款仍然安全。",
+      "words": {
+        "funds": {
+          "zh": "资金",
+          "pos": "n.",
+          "ipa": "/fʌndz/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-31-01-banks-cyber-defences/005.mp3"
+    },
+    {
+      "en": "Some Belgian and Dutch banks restricted online services for a second day.",
+      "zh": "一些比利时和荷兰银行连续第二天限制在线服务。",
+      "words": {
+        "restricted": {
+          "zh": "限制",
+          "pos": "v.",
+          "ipa": "/rɪˈstrɪktɪd/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-31-01-banks-cyber-defences/006.mp3"
+    },
+    {
+      "en": "Malta's Bank of Valletta said it had partly restored services after a suspected cyberattack.",
+      "zh": "马耳他瓦莱塔银行说，在疑似网络攻击后已部分恢复服务。",
+      "words": {
+        "cyberattack": {
+          "zh": "网络攻击",
+          "pos": "n.",
+          "ipa": "/ˈsaɪbərəˌtæk/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-31-01-banks-cyber-defences/007.mp3"
+    },
+    {
+      "en": "That attack exposed some customer data and disrupted payments for three days.",
+      "zh": "那次攻击泄露了一些客户数据，并扰乱了支付三天。",
+      "words": {
+        "exposed": {
+          "zh": "泄露",
+          "pos": "v.",
+          "ipa": "/ɪkˈspoʊzd/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-31-01-banks-cyber-defences/008.mp3"
+    },
+    {
+      "en": "India's central bank asked lenders to test more than two dozen attack scenarios.",
+      "zh": "印度央行要求银行测试二十多种攻击情景。",
+      "words": {
+        "scenarios": {
+          "zh": "情景",
+          "pos": "n.",
+          "ipa": "/səˈnɑːrioʊz/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-31-01-banks-cyber-defences/009.mp3"
+    },
+    {
+      "en": "French Prime Minister Sebastien Lecornu reported cyberattacks of \"unprecedented\" scope and intensity.",
+      "zh": "法国总理塞巴斯蒂安·勒科尔尼称网络攻击的范围和强度“前所未有”。",
+      "words": {
+        "unprecedented": {
+          "zh": "前所未有的",
+          "pos": "adj.",
+          "ipa": "/ʌnˈprɛsɪdɛntɪd/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-31-01-banks-cyber-defences/010.mp3"
+    },
+    {
+      "en": "France is working with companies, including Mistral, on AI-based cyberdefence.",
+      "zh": "法国正与包括Mistral在内的公司合作开发基于人工智能的网络防御。",
+      "words": {
+        "cyberdefence": {
+          "zh": "网络防御",
+          "pos": "n.",
+          "ipa": "/ˌsaɪbərdɪˈfɛns/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-31-01-banks-cyber-defences/011.mp3"
+    }
+  ]
+}

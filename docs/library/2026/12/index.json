@@ -925,7 +925,12 @@
       "title": "20261230 German Collapse Kills at Least 7",
       "level": "B1",
       "file": "2026-12-30-08-germany-leverkusen-collapse.json"
+    },
+    {
+      "title": "20261231 Banks Tighten Cyber Defences",
+      "level": "B1",
+      "file": "2026-12-31-01-banks-cyber-defences.json"
     }
   ],
-  "articleCount": 185
+  "articleCount": 186
 }
