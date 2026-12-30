@@ -1,0 +1,146 @@
+{
+  "title": "20261230 Turkey Says S-400 Systems Have Left",
+  "pronunciation": {
+    "erdogan": "er-doh-wahn",
+    "caatsa": "kat-sah"
+  },
+  "sentences": [
+    {
+      "en": "Turkey said Wednesday that its Russian-made S-400 air defense systems have left the country.",
+      "zh": "土耳其周三表示，其从俄罗斯购买的S-400防空系统已经离开该国。",
+      "words": {
+        "air defense": {
+          "zh": "防空",
+          "pos": "n.",
+          "ipa": "/er dɪˈfens/"
+        }
+      },
+      "explanation": "来源：美联社（AP News），2026-12-30",
+      "shot": "shots/2026-12-30-07-turkey-s400-leaves/001.jpg",
+      "audio": "audio/2026-12-30-07-turkey-s400-leaves/001.mp3"
+    },
+    {
+      "en": "The ministry sent a letter about it to the U.S. Secretary of War.",
+      "zh": "土耳其国防部就此致信美国战争部长。",
+      "words": {
+        "secretary of war": {
+          "zh": "战争部长",
+          "pos": "n."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-30-07-turkey-s400-leaves/002.mp3"
+    },
+    {
+      "en": "The statement did not say where the systems were sent.",
+      "zh": "声明没有说明这些系统被送往何处。",
+      "words": {
+        "statement": {
+          "zh": "声明",
+          "pos": "n.",
+          "ipa": "/ˈsteɪtmənt/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-30-07-turkey-s400-leaves/003.mp3"
+    },
+    {
+      "en": "The United States removed Turkey from the F-35 fighter jet program in 2019.",
+      "zh": "美国于2019年将土耳其逐出F-35战斗机项目。",
+      "words": {
+        "removed": {
+          "zh": "移除；逐出",
+          "pos": "v.",
+          "ipa": "/rɪˈmuːvd/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-30-07-turkey-s400-leaves/004.mp3"
+    },
+    {
+      "en": "Washington also sanctioned Turkey in 2020 under the CAATSA law.",
+      "zh": "华盛顿还在2020年依据《CAATSA》制裁法对土耳其实施制裁。",
+      "words": {
+        "sanctioned": {
+          "zh": "制裁",
+          "pos": "v.",
+          "ipa": "/ˈsæŋkʃənd/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-30-07-turkey-s400-leaves/005.mp3"
+    },
+    {
+      "en": "U.S. officials feared the system could collect data on the stealth fighter.",
+      "zh": "美国官员担心该系统可能收集这种隐形战机的数据。",
+      "words": {
+        "stealth fighter": {
+          "zh": "隐形战斗机",
+          "pos": "n."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-30-07-turkey-s400-leaves/006.mp3"
+    },
+    {
+      "en": "Congress has tied the F-35 sale to the removal of the S-400s.",
+      "zh": "美国国会已将F-35的出售与S-400的移除挂钩。",
+      "words": {
+        "tied": {
+          "zh": "把……与……挂钩",
+          "pos": "v.",
+          "ipa": "/taɪd/"
+        }
+      },
+      "explanation": "",
+      "shot": "shots/2026-12-30-07-turkey-s400-leaves/001.jpg",
+      "audio": "audio/2026-12-30-07-turkey-s400-leaves/007.mp3"
+    },
+    {
+      "en": "The State Department and Pentagon must confirm that Turkey no longer has the systems.",
+      "zh": "美国国务院和五角大楼必须确认土耳其已不再拥有这些系统。",
+      "words": {
+        "pentagon": {
+          "zh": "五角大楼（美国国防部）",
+          "pos": "n.",
+          "ipa": "/ˈpentəɡɒn/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-30-07-turkey-s400-leaves/008.mp3"
+    },
+    {
+      "en": "Erdogan has said Turkey invested $1.4 billion in the program before its removal.",
+      "zh": "埃尔多安曾表示，土耳其在被移除前已向该项目投入14亿美元。",
+      "words": {
+        "invested": {
+          "zh": "投资",
+          "pos": "v.",
+          "ipa": "/ɪnˈvestɪd/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-30-07-turkey-s400-leaves/009.mp3"
+    },
+    {
+      "en": "Earlier this month, Erdogan said Turkey was in talks with Indonesia about a transfer.",
+      "zh": "本月早些时候，埃尔多安称土耳其正与印度尼西亚商谈转让事宜。",
+      "words": {
+        "transfer": {
+          "zh": "转让",
+          "pos": "n.",
+          "ipa": "/ˈtrænsfɜːr/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-30-07-turkey-s400-leaves/010.mp3"
+    },
+    {
+      "en": "The move could also help Turkey buy more F-16 jets from the United States.",
+      "zh": "此举还可能帮助土耳其从美国购买更多F-16战机。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2026-12-30-07-turkey-s400-leaves/011.mp3"
+    }
+  ]
+}

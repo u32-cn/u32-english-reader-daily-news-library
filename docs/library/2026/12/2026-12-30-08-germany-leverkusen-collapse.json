@@ -1,0 +1,133 @@
+{
+  "title": "20261230 German Collapse Kills at Least 7",
+  "pronunciation": {
+    "leverkusen": "lay-ver-koo-zen"
+  },
+  "sentences": [
+    {
+      "en": "An explosion brought down a residential building in Leverkusen, Germany.",
+      "zh": "德国勒沃库森一栋住宅楼因爆炸而坍塌。",
+      "words": {
+        "residential": {
+          "zh": "住宅的",
+          "pos": "adj.",
+          "ipa": "/ˌrezɪˈdenʃl/"
+        }
+      },
+      "explanation": "来源：路透社（Internazionale），2026-12-30",
+      "shot": "shots/2026-12-30-08-germany-leverkusen-collapse/001.jpg",
+      "audio": "audio/2026-12-30-08-germany-leverkusen-collapse/001.mp3"
+    },
+    {
+      "en": "At least seven people died, the city's fire brigade said Wednesday.",
+      "zh": "该市消防部门周三表示，至少7人遇难。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2026-12-30-08-germany-leverkusen-collapse/002.mp3"
+    },
+    {
+      "en": "The blast happened on Monday and may have been deliberately caused by a resident.",
+      "zh": "这起爆炸发生在周一，可能是一名住户蓄意造成的。",
+      "words": {
+        "blast": {
+          "zh": "爆炸",
+          "pos": "n.",
+          "ipa": "/blæst/"
+        },
+        "deliberately": {
+          "zh": "蓄意地",
+          "pos": "adv.",
+          "ipa": "/dɪˈlɪbərətli/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-30-08-germany-leverkusen-collapse/003.mp3"
+    },
+    {
+      "en": "Prosecutors and police said they were investigating a 56-year-old resident.",
+      "zh": "检察官和警方表示，他们正在调查一名56岁的住户。",
+      "words": {
+        "prosecutors": {
+          "zh": "检察官",
+          "pos": "n.",
+          "ipa": "/ˈprɒsɪkjuːtərz/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-30-08-germany-leverkusen-collapse/004.mp3"
+    },
+    {
+      "en": "He was seriously injured in the collapse and could not be questioned.",
+      "zh": "他在坍塌中受重伤，无法接受讯问。",
+      "words": {
+        "injured": {
+          "zh": "受伤",
+          "pos": "adj.",
+          "ipa": "/ˈɪndʒərd/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-30-08-germany-leverkusen-collapse/005.mp3"
+    },
+    {
+      "en": "One person is still missing, and rescue work continued.",
+      "zh": "仍有一人失踪，救援工作仍在继续。",
+      "words": {
+        "missing": {
+          "zh": "失踪的",
+          "pos": "adj.",
+          "ipa": "/ˈmɪsɪŋ/"
+        }
+      },
+      "explanation": "",
+      "shot": "shots/2026-12-30-08-germany-leverkusen-collapse/001.jpg",
+      "audio": "audio/2026-12-30-08-germany-leverkusen-collapse/006.mp3"
+    },
+    {
+      "en": "A fire brigade spokesperson said they hoped to rescue that person today.",
+      "zh": "消防部门发言人称，他们希望今天能救出此人。",
+      "words": {
+        "spokesperson": {
+          "zh": "发言人",
+          "pos": "n.",
+          "ipa": "/ˈspoʊkspɜːrsn/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-30-08-germany-leverkusen-collapse/007.mp3"
+    },
+    {
+      "en": "Investigators searched the suspect's car and examined phones and a tablet.",
+      "zh": "调查人员搜查了嫌疑人的汽车，并检查了手机和平板电脑。",
+      "words": {
+        "tablet": {
+          "zh": "平板电脑",
+          "pos": "n.",
+          "ipa": "/ˈtæblət/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-30-08-germany-leverkusen-collapse/008.mp3"
+    },
+    {
+      "en": "They were also checking video that may show a fire glow before the collapse.",
+      "zh": "他们还在查看一段视频，其中可能显示坍塌前楼内有火光。",
+      "words": {
+        "glow": {
+          "zh": "光亮；火光",
+          "pos": "n.",
+          "ipa": "/ɡloʊ/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-30-08-germany-leverkusen-collapse/009.mp3"
+    },
+    {
+      "en": "The exact cause and a possible motive remain unclear, police said.",
+      "zh": "警方表示，确切原因和可能的动机仍不清楚。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2026-12-30-08-germany-leverkusen-collapse/010.mp3"
+    }
+  ]
+}

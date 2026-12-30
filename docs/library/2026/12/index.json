@@ -915,7 +915,17 @@
       "title": "20261230 Ukraine, Russia to Swap 1,400 POWs",
       "level": "B1",
       "file": "2026-12-30-06-ukraine-russia-pow-swap.json"
+    },
+    {
+      "title": "20261230 Turkey Says S-400 Systems Have Left",
+      "level": "B1",
+      "file": "2026-12-30-07-turkey-s400-leaves.json"
+    },
+    {
+      "title": "20261230 German Collapse Kills at Least 7",
+      "level": "B1",
+      "file": "2026-12-30-08-germany-leverkusen-collapse.json"
     }
   ],
-  "articleCount": 183
+  "articleCount": 185
 }
