@@ -1,0 +1,159 @@
+{
+  "title": "20261230 Judge Rules Against Trump Paid Access",
+  "pronunciation": {
+    "oetken": "oh-et-ken"
+  },
+  "sentences": [
+    {
+      "en": "A US judge ruled Tuesday that selling early access to Trump's posts is unconstitutional.",
+      "zh": "一名美国法官周二裁定，出售特朗普帖子的提前访问权可能违宪。",
+      "words": {
+        "unconstitutional": {
+          "zh": "违宪的",
+          "pos": "adj.",
+          "ipa": "/ˌʌnkɒnstɪˈtjuːʃənl/"
+        }
+      },
+      "explanation": "来源：路透社（The Jerusalem Post），2026-12-30",
+      "shot": "shots/2026-12-30-05-truth-api-ruling/001.jpg",
+      "audio": "audio/2026-12-30-05-truth-api-ruling/001.mp3"
+    },
+    {
+      "en": "Manhattan Judge Paul Oetken said the service likely violated the First and Fifth Amendments.",
+      "zh": "曼哈顿法官保罗·奥特肯表示，该服务可能违反了宪法第一和第五修正案。",
+      "words": {
+        "violated": {
+          "zh": "违反",
+          "pos": "v.",
+          "ipa": "/ˈvaɪəleɪtɪd/"
+        },
+        "amendments": {
+          "zh": "修正案",
+          "pos": "n.",
+          "ipa": "/əˈmendmənts/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-30-05-truth-api-ruling/002.mp3"
+    },
+    {
+      "en": "The service, called Truth API, charges up to $100,000 a month for faster access.",
+      "zh": "这项名为 Truth API 的服务每月收费高达10万美元，以换取更快的访问速度。",
+      "words": {
+        "charges": {
+          "zh": "收费",
+          "pos": "v.",
+          "ipa": "/ˈtʃɑːrdʒɪz/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-30-05-truth-api-ruling/003.mp3"
+    },
+    {
+      "en": "It covers posts from the 10 most influential accounts on Truth Social.",
+      "zh": "它涵盖 Truth Social 上最有影响力的10个账号发布的帖子。",
+      "words": {
+        "influential": {
+          "zh": "有影响力的",
+          "pos": "adj.",
+          "ipa": "/ˌɪnfluˈenʃl/"
+        }
+      },
+      "explanation": "",
+      "shot": "shots/2026-12-30-05-truth-api-ruling/001.jpg",
+      "audio": "audio/2026-12-30-05-truth-api-ruling/004.mp3"
+    },
+    {
+      "en": "The Intercept and the Freedom of the Press Foundation sued in August.",
+      "zh": "The Intercept 和新闻自由基金会于八月提起诉讼。",
+      "words": {
+        "sued": {
+          "zh": "起诉",
+          "pos": "v.",
+          "ipa": "/suːd/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-30-05-truth-api-ruling/005.mp3"
+    },
+    {
+      "en": "Oetken said he needed more briefings before deciding whether to block the White House.",
+      "zh": "奥特肯表示，在决定是否阻止白宫之前，他需要更多补充说明。",
+      "words": {
+        "briefings": {
+          "zh": "情况说明",
+          "pos": "n.",
+          "ipa": "/ˈbriːfɪŋz/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-30-05-truth-api-ruling/006.mp3"
+    },
+    {
+      "en": "Truth Social is owned by Trump Media and Technology Group.",
+      "zh": "Truth Social 归特朗普媒体与科技集团所有。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2026-12-30-05-truth-api-ruling/007.mp3"
+    },
+    {
+      "en": "The company is not a defendant in the case.",
+      "zh": "该公司不是该案的被告。",
+      "words": {
+        "defendant": {
+          "zh": "被告",
+          "pos": "n.",
+          "ipa": "/dɪˈfendənt/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-30-05-truth-api-ruling/008.mp3"
+    },
+    {
+      "en": "Trump Media shares closed down about 2.7% at $1.83 on Tuesday.",
+      "zh": "特朗普媒体股价周二收跌约2.7%，报1.83美元。",
+      "words": {
+        "shares": {
+          "zh": "股票",
+          "pos": "n.",
+          "ipa": "/ʃerz/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-30-05-truth-api-ruling/009.mp3"
+    },
+    {
+      "en": "The stock peaked at more than $14 a share in January.",
+      "zh": "该股今年一月曾涨至每股14美元以上。",
+      "words": {
+        "peaked": {
+          "zh": "达到峰值",
+          "pos": "v.",
+          "ipa": "/piːkt/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-30-05-truth-api-ruling/010.mp3"
+    },
+    {
+      "en": "The White House did not immediately respond to a request for comment.",
+      "zh": "白宫未立即回应置评请求。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2026-12-30-05-truth-api-ruling/011.mp3"
+    },
+    {
+      "en": "A TMTG spokesperson called the lawsuit an attempt to censor the president.",
+      "zh": "TMTG 的一位发言人称，这起诉讼是企图审查总统。",
+      "words": {
+        "spokesperson": {
+          "zh": "发言人",
+          "pos": "n.",
+          "ipa": "/ˈspoʊkspɜːrsn/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-30-05-truth-api-ruling/012.mp3"
+    }
+  ]
+}

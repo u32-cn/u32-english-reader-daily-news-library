@@ -905,7 +905,17 @@
       "title": "20261230 Two F-16 Jets Collide in Arizona",
       "level": "B1",
       "file": "2026-12-30-04-f16-tucson-collision.json"
+    },
+    {
+      "title": "20261230 Judge Rules Against Trump Paid Access",
+      "level": "B1",
+      "file": "2026-12-30-05-truth-api-ruling.json"
+    },
+    {
+      "title": "20261230 Ukraine, Russia to Swap 1,400 POWs",
+      "level": "B1",
+      "file": "2026-12-30-06-ukraine-russia-pow-swap.json"
     }
   ],
-  "articleCount": 181
+  "articleCount": 183
 }

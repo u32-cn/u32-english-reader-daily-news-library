@@ -1,0 +1,152 @@
+{
+  "title": "20261230 Ukraine, Russia to Swap 1,400 POWs",
+  "pronunciation": {
+    "lukashenko": "loo-kah-shen-koh",
+    "zelensky": "zeh-len-skee"
+  },
+  "sentences": [
+    {
+      "en": "Russia and Ukraine will exchange 1,400 prisoners of war on Dec. 30 and 31, Trump said.",
+      "zh": "特朗普表示，俄罗斯和乌克兰将于12月30日和31日交换1400名战俘。",
+      "words": {
+        "exchange": {
+          "zh": "交换",
+          "pos": "v.",
+          "ipa": "/ɪksˈtʃeɪndʒ/"
+        }
+      },
+      "explanation": "来源：路透社（The Kyiv Independent），2026-12-29",
+      "shot": "shots/2026-12-30-06-ukraine-russia-pow-swap/001.jpg",
+      "audio": "audio/2026-12-30-06-ukraine-russia-pow-swap/001.mp3"
+    },
+    {
+      "en": "Each side will release 700 prisoners in Belarus, he wrote on Truth Social.",
+      "zh": "他在 Truth Social 上写道，双方将各自在白俄罗斯释放700名被俘人员。",
+      "words": {
+        "release": {
+          "zh": "释放",
+          "pos": "v.",
+          "ipa": "/rɪˈliːs/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-30-06-ukraine-russia-pow-swap/002.mp3"
+    },
+    {
+      "en": "The swap completes the largest prisoner exchange since Russia's full-scale invasion in 2022.",
+      "zh": "此次交换完成了自2022年俄罗斯全面入侵以来规模最大的一次战俘交换。",
+      "words": {
+        "swap": {
+          "zh": "交换",
+          "pos": "n.",
+          "ipa": "/swɒp/"
+        },
+        "full-scale": {
+          "zh": "全面的",
+          "pos": "adj.",
+          "ipa": "/ˌfʊl ˈskeɪl/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-30-06-ukraine-russia-pow-swap/003.mp3"
+    },
+    {
+      "en": "The agreement was reached at talks in Abu Dhabi in November.",
+      "zh": "该协议是十一月在阿布扎比会谈中达成的。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2026-12-30-06-ukraine-russia-pow-swap/004.mp3"
+    },
+    {
+      "en": "The deal provides for the release of 1,702 prisoners from each side.",
+      "zh": "协议规定双方各释放1702名被俘人员。",
+      "words": {
+        "provides": {
+          "zh": "规定；约定",
+          "pos": "v.",
+          "ipa": "/prəˈvaɪdz/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-30-06-ukraine-russia-pow-swap/005.mp3"
+    },
+    {
+      "en": "Ukraine brought home 1,002 service members on Dec. 15 and 16.",
+      "zh": "乌克兰已于12月15日和16日接回1002名军人。",
+      "words": {
+        "service members": {
+          "zh": "军人",
+          "pos": "n.",
+          "ipa": "/ˈsɜːrvɪs ˈmembərz/"
+        }
+      },
+      "explanation": "",
+      "shot": "shots/2026-12-30-06-ukraine-russia-pow-swap/001.jpg",
+      "audio": "audio/2026-12-30-06-ukraine-russia-pow-swap/006.mp3"
+    },
+    {
+      "en": "A New Year ceasefire will begin at 11:01 p.m. Kyiv time on Dec. 30.",
+      "zh": "新年停火将于12月30日基辅时间晚11点01分开始。",
+      "words": {
+        "ceasefire": {
+          "zh": "停火",
+          "pos": "n.",
+          "ipa": "/ˈsiːsfaɪər/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-30-06-ukraine-russia-pow-swap/007.mp3"
+    },
+    {
+      "en": "Trump said he expected both sides to fully honor their commitments.",
+      "zh": "特朗普说，他期望双方全面履行各自的承诺。",
+      "words": {
+        "commitments": {
+          "zh": "承诺",
+          "pos": "n.",
+          "ipa": "/kəˈmɪtmənts/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-30-06-ukraine-russia-pow-swap/008.mp3"
+    },
+    {
+      "en": "Trump thanked Belarusian leader Alexander Lukashenko for hosting the exchange.",
+      "zh": "特朗普感谢白俄罗斯领导人亚历山大·卢卡申科主办此次交换。",
+      "words": {
+        "hosting": {
+          "zh": "主办",
+          "pos": "v.",
+          "ipa": "/ˈhoʊstɪŋ/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-30-06-ukraine-russia-pow-swap/009.mp3"
+    },
+    {
+      "en": "He also thanked Putin and Zelensky for their commitment to the agreement.",
+      "zh": "他还感谢普京和泽连斯基对该协议的承诺。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2026-12-30-06-ukraine-russia-pow-swap/010.mp3"
+    },
+    {
+      "en": "Ukraine's ombudsman says nearly 11,000 people have returned from captivity.",
+      "zh": "乌克兰监察专员称，已有近1.1万人从被囚禁中返回。",
+      "words": {
+        "ombudsman": {
+          "zh": "监察专员",
+          "pos": "n.",
+          "ipa": "/ˈɑːmbʊdzmən/"
+        },
+        "captivity": {
+          "zh": "囚禁",
+          "pos": "n.",
+          "ipa": "/kæpˈtɪvəti/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-30-06-ukraine-russia-pow-swap/011.mp3"
+    }
+  ]
+}
