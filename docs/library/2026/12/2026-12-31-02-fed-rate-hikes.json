@@ -1,0 +1,151 @@
+{
+  "title": "20261231 Fed Signals More Rate Hikes",
+  "pronunciation": {},
+  "sentences": [
+    {
+      "en": "Federal Reserve officials expect more interest rate hikes, minutes released Wednesday showed.",
+      "zh": "美联储周三公布的会议纪要显示，官员们预计还会进一步加息。",
+      "words": {
+        "minutes": {
+          "zh": "会议纪要",
+          "pos": "n.",
+          "ipa": "/ˈmɪnɪts/"
+        }
+      },
+      "explanation": "来源：CNBC（CNBC），2026-12-31\n美联储公布12月8-9日货币政策会议纪要：官员担忧通胀顽固，认为有进一步加息必要。",
+      "shot": "shots/2026-12-31-02-fed-rate-hikes/001.jpg",
+      "audio": "audio/2026-12-31-02-fed-rate-hikes/001.mp3"
+    },
+    {
+      "en": "The minutes described the central bank's December 8-9 meeting.",
+      "zh": "纪要介绍了央行12月8日至9日的会议情况。",
+      "words": {
+        "meeting": {
+          "zh": "会议",
+          "pos": "n.",
+          "ipa": "/ˈmiːtɪŋ/"
+        }
+      },
+      "explanation": "",
+      "shot": "shots/2026-12-31-02-fed-rate-hikes/001.jpg",
+      "audio": "audio/2026-12-31-02-fed-rate-hikes/002.mp3"
+    },
+    {
+      "en": "Almost all participants judged further increases would likely be appropriate.",
+      "zh": "几乎所有与会者都认为，进一步加息可能是合适的。",
+      "words": {
+        "participants": {
+          "zh": "与会者",
+          "pos": "n.",
+          "ipa": "/pɑːrˈtɪsɪpənts/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-31-02-fed-rate-hikes/003.mp3"
+    },
+    {
+      "en": "A couple of officials saw merit in a bigger half-point increase.",
+      "zh": "有几位官员认为，一次加息半个百分点也有其道理。",
+      "words": {
+        "merit": {
+          "zh": "道理",
+          "pos": "n.",
+          "ipa": "/ˈmɛrɪt/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-31-02-fed-rate-hikes/004.mp3"
+    },
+    {
+      "en": "They still decided that a quarter-point increase was appropriate this time.",
+      "zh": "但他们仍决定这次加息25个基点。",
+      "words": {
+        "quarter-point": {
+          "zh": "25个基点",
+          "pos": "adj.",
+          "ipa": "/ˈkwɔːrtər pɔɪnt/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-31-02-fed-rate-hikes/005.mp3"
+    },
+    {
+      "en": "The Fed unanimously raised its key rate to 4%-4.25%.",
+      "zh": "美联储一致同意将基准利率上调至4%至4.25%。",
+      "words": {
+        "unanimously": {
+          "zh": "一致地",
+          "pos": "adv.",
+          "ipa": "/juˈnænɪməsli/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-31-02-fed-rate-hikes/006.mp3"
+    },
+    {
+      "en": "Its projections showed at least two more increases in 2027.",
+      "zh": "其预测显示2027年至少还会加息两次。",
+      "words": {
+        "projections": {
+          "zh": "预测",
+          "pos": "n.",
+          "ipa": "/prəˈdʒɛkʃənz/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-31-02-fed-rate-hikes/007.mp3"
+    },
+    {
+      "en": "Officials said inflation was broad based and progress had stalled.",
+      "zh": "官员们表示，通胀是普遍性的，回落进展已经停滞。",
+      "words": {
+        "stalled": {
+          "zh": "停滞",
+          "pos": "v.",
+          "ipa": "/stɔːld/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-31-02-fed-rate-hikes/008.mp3"
+    },
+    {
+      "en": "Inflation has stayed above the Fed's 2% target for nearly six years.",
+      "zh": "通胀率已有近六年高于美联储2%的目标。",
+      "words": {
+        "inflation": {
+          "zh": "通胀",
+          "pos": "n.",
+          "ipa": "/ɪnˈfleɪʃən/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-31-02-fed-rate-hikes/009.mp3"
+    },
+    {
+      "en": "They raised their estimate of the neutral rate to 3.4%.",
+      "zh": "他们把中性利率的估计值上调至3.4%。",
+      "words": {
+        "neutral": {
+          "zh": "中性的",
+          "pos": "adj.",
+          "ipa": "/ˈnuːtrəl/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-31-02-fed-rate-hikes/010.mp3"
+    },
+    {
+      "en": "Markets expect another quarter-point hike at the January meeting.",
+      "zh": "市场预计美联储在1月的会议上还会加息25个基点。",
+      "words": {
+        "hike": {
+          "zh": "加息",
+          "pos": "n.",
+          "ipa": "/haɪk/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-31-02-fed-rate-hikes/011.mp3"
+    }
+  ]
+}

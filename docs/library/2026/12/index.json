@@ -930,7 +930,12 @@
       "title": "20261231 Banks Tighten Cyber Defences",
       "level": "B1",
       "file": "2026-12-31-01-banks-cyber-defences.json"
+    },
+    {
+      "title": "20261231 Fed Signals More Rate Hikes",
+      "level": "B1",
+      "file": "2026-12-31-02-fed-rate-hikes.json"
     }
   ],
-  "articleCount": 186
+  "articleCount": 187
 }
