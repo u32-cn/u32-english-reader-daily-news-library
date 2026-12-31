@@ -935,7 +935,12 @@
       "title": "20261231 Fed Signals More Rate Hikes",
       "level": "B1",
       "file": "2026-12-31-02-fed-rate-hikes.json"
+    },
+    {
+      "title": "20261231 Stocks Slip, Dollar Rises",
+      "level": "B1",
+      "file": "2026-12-31-03-stocks-slip-dollar-rises.json"
     }
   ],
-  "articleCount": 187
+  "articleCount": 188
 }

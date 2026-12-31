@@ -1,0 +1,160 @@
+{
+  "title": "20261231 Stocks Slip, Dollar Rises",
+  "pronunciation": {
+    "msci": "em-es-see-eye"
+  },
+  "sentences": [
+    {
+      "en": "Global stocks slipped on the final trading day of 2026.",
+      "zh": "2026年最后一个交易日，全球股市下跌。",
+      "words": {
+        "slipped": {
+          "zh": "下跌",
+          "pos": "v.",
+          "ipa": "/slɪpt/"
+        }
+      },
+      "explanation": "来源：路透社（Global Banking & Finance Review），2026-12-31\n2026年最后一个交易日，全球股市走低，美元接近十年来最大年度涨幅。",
+      "shot": "shots/2026-12-31-03-stocks-slip-dollar-rises/001.jpg",
+      "audio": "audio/2026-12-31-03-stocks-slip-dollar-rises/001.mp3"
+    },
+    {
+      "en": "Investors weighed AI spending risks and the prospect of more Fed rate hikes.",
+      "zh": "投资者在权衡人工智能支出风险以及美联储进一步加息的前景。",
+      "words": {
+        "rate hikes": {
+          "zh": "加息",
+          "pos": "n.",
+          "ipa": "/ˈreɪt haɪks/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-31-03-stocks-slip-dollar-rises/002.mp3"
+    },
+    {
+      "en": "MSCI's Asia-Pacific share index dipped 0.4% on Thursday.",
+      "zh": "MSCI亚太股指周四下跌0.4%。",
+      "words": {
+        "dipped": {
+          "zh": "下跌",
+          "pos": "v.",
+          "ipa": "/dɪpt/"
+        }
+      },
+      "explanation": "",
+      "shot": "shots/2026-12-31-03-stocks-slip-dollar-rises/001.jpg",
+      "audio": "audio/2026-12-31-03-stocks-slip-dollar-rises/003.mp3"
+    },
+    {
+      "en": "The index is still set for a gain of about 7% in 2026.",
+      "zh": "该指数2026年仍有望上涨约7%。",
+      "words": {
+        "gain": {
+          "zh": "涨幅",
+          "pos": "n.",
+          "ipa": "/ɡeɪn/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-31-03-stocks-slip-dollar-rises/004.mp3"
+    },
+    {
+      "en": "The dollar index stood at 106.97, on pace for a nearly 9% annual rise.",
+      "zh": "美元指数报106.97，全年有望上涨近9%。",
+      "words": {
+        "pace": {
+          "zh": "进度",
+          "pos": "n.",
+          "ipa": "/peɪs/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-31-03-stocks-slip-dollar-rises/005.mp3"
+    },
+    {
+      "en": "That would be its biggest yearly jump since 2015.",
+      "zh": "这将是2015年以来最大的年度涨幅。",
+      "words": {
+        "jump": {
+          "zh": "涨幅",
+          "pos": "n.",
+          "ipa": "/dʒʌmp/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-31-03-stocks-slip-dollar-rises/006.mp3"
+    },
+    {
+      "en": "The yen was at 162.30 per dollar, heading for a 4% yearly decline.",
+      "zh": "日元报162.30兑1美元，全年将下跌约4%。",
+      "words": {
+        "yen": {
+          "zh": "日元",
+          "pos": "n.",
+          "ipa": "/jɛn/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-31-03-stocks-slip-dollar-rises/007.mp3"
+    },
+    {
+      "en": "Brent crude was last at $86.34 per barrel, up nearly 3%.",
+      "zh": "布伦特原油最新报每桶86.34美元，上涨近3%。",
+      "words": {
+        "barrel": {
+          "zh": "桶",
+          "pos": "n.",
+          "ipa": "/ˈbærəl/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-31-03-stocks-slip-dollar-rises/008.mp3"
+    },
+    {
+      "en": "Brent is set for a yearly rise of about 43%.",
+      "zh": "布伦特原油全年涨幅预计约为43%。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2026-12-31-03-stocks-slip-dollar-rises/009.mp3"
+    },
+    {
+      "en": "Fed minutes showed officials remained worried about inflation.",
+      "zh": "美联储会议纪要显示，官员们仍担忧通胀。",
+      "words": {
+        "inflation": {
+          "zh": "通胀",
+          "pos": "n.",
+          "ipa": "/ɪnˈfleɪʃən/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-31-03-stocks-slip-dollar-rises/010.mp3"
+    },
+    {
+      "en": "Traders now price an 85% chance of a January rate hike.",
+      "zh": "交易员目前认为1月加息的可能性为85%。",
+      "words": {
+        "hike": {
+          "zh": "加息",
+          "pos": "n.",
+          "ipa": "/haɪk/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-31-03-stocks-slip-dollar-rises/011.mp3"
+    },
+    {
+      "en": "Gold is headed for its biggest annual fall since 2013.",
+      "zh": "黄金将创下2013年以来最大年度跌幅。",
+      "words": {
+        "gold": {
+          "zh": "黄金",
+          "pos": "n.",
+          "ipa": "/ɡoʊld/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-31-03-stocks-slip-dollar-rises/012.mp3"
+    }
+  ]
+}
