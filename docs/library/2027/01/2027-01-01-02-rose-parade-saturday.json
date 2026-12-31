@@ -1,0 +1,165 @@
+{
+  "title": "20270101 Rose Parade Set for Saturday",
+  "pronunciation": {
+    "pasadena": "pas-uh-dee-nuh",
+    "gordo": "gor-doh"
+  },
+  "sentences": [
+    {
+      "en": "Rose Parade organizers said Thursday the parade will go ahead on Saturday.",
+      "zh": "玫瑰游行组织者周四表示，游行将于周六举行。",
+      "words": {
+        "organizers": {
+          "zh": "组织者",
+          "pos": "n.",
+          "ipa": "/ˈɔːrɡənaɪzərz/"
+        }
+      },
+      "explanation": "来源：美联社（KAAL），2026-12-31\n美国帕萨迪纳玫瑰游行因暴雨大风首次延期，组织者周四宣布游行改于周六上午举行。",
+      "audio": "audio/2027-01-01-02-rose-parade-saturday/001.mp3"
+    },
+    {
+      "en": "The parade was postponed from New Year's Day because of heavy rain and wind.",
+      "zh": "由于暴雨和大风，游行被推迟，原定于元旦举行。",
+      "words": {
+        "postponed": {
+          "zh": "推迟",
+          "pos": "v.",
+          "ipa": "/poʊˈspoʊnd/"
+        }
+      },
+      "explanation": "",
+      "shot": "shots/2027-01-01-02-rose-parade-saturday/001.jpg",
+      "audio": "audio/2027-01-01-02-rose-parade-saturday/002.mp3"
+    },
+    {
+      "en": "It is the first weather-related postponement in the parade's history.",
+      "zh": "这是该游行历史上首次因天气原因延期。",
+      "words": {
+        "postponement": {
+          "zh": "延期",
+          "pos": "n.",
+          "ipa": "/poʊˈspoʊnmənt/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-01-02-rose-parade-saturday/003.mp3"
+    },
+    {
+      "en": "The parade will begin at 8 a.m. Pacific time on Saturday.",
+      "zh": "游行将于周六太平洋时间上午8点开始。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2027-01-01-02-rose-parade-saturday/004.mp3"
+    },
+    {
+      "en": "All scheduled floats, marching bands and equestrian units will take part.",
+      "zh": "所有原定的花车、行进乐队和骑手队都将参加。",
+      "words": {
+        "floats": {
+          "zh": "花车",
+          "pos": "n.",
+          "ipa": "/floʊts/"
+        },
+        "equestrian": {
+          "zh": "骑手队的",
+          "pos": "adj.",
+          "ipa": "/ɪˈkwɛstriən/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-01-02-rose-parade-saturday/005.mp3"
+    },
+    {
+      "en": "The Rose Bowl football game remains scheduled for 5 p.m. Friday.",
+      "zh": "玫瑰碗橄榄球赛仍定于周五下午5点举行。",
+      "words": {
+        "scheduled": {
+          "zh": "安排",
+          "pos": "v.",
+          "ipa": "/ˈskɛdʒuːld/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-01-02-rose-parade-saturday/006.mp3"
+    },
+    {
+      "en": "Pasadena Mayor Victor Gordo said he expected a dry morning.",
+      "zh": "帕萨迪纳市长维克多·戈多表示，他预计当天上午天气干燥。",
+      "words": {
+        "mayor": {
+          "zh": "市长",
+          "pos": "n.",
+          "ipa": "/ˈmeɪər/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-01-02-rose-parade-saturday/007.mp3"
+    },
+    {
+      "en": "Forecasters warned of wind gusts up to 45 mph on Friday.",
+      "zh": "预报员警告，周五阵风可达每小时45英里。",
+      "words": {
+        "gusts": {
+          "zh": "阵风",
+          "pos": "n.",
+          "ipa": "/ɡʌsts/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-01-02-rose-parade-saturday/008.mp3"
+    },
+    {
+      "en": "They also warned of heavy rain and a risk of flooding.",
+      "zh": "他们还警告将有暴雨和洪水风险。",
+      "words": {
+        "flooding": {
+          "zh": "洪水",
+          "pos": "n.",
+          "ipa": "/ˈflʌdɪŋ/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-01-02-rose-parade-saturday/009.mp3"
+    },
+    {
+      "en": "About 2,000 officers usually secure the 5.5-mile parade route.",
+      "zh": "通常约有2,000名警员负责5.5英里游行路线的安保。",
+      "words": {
+        "secure": {
+          "zh": "保障",
+          "pos": "v.",
+          "ipa": "/sɪˈkjʊr/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-01-02-rose-parade-saturday/010.mp3"
+    },
+    {
+      "en": "Organizers said wind was a main reason for the delay.",
+      "zh": "组织者表示，大风是延期的主要原因。",
+      "words": {
+        "delay": {
+          "zh": "延期",
+          "pos": "n.",
+          "ipa": "/dɪˈleɪ/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-01-02-rose-parade-saturday/011.mp3"
+    },
+    {
+      "en": "The annual parade has taken place since 1890, except during World War II.",
+      "zh": "这项年度游行自1890年起举办，二战期间除外。",
+      "words": {
+        "annual": {
+          "zh": "年度的",
+          "pos": "adj.",
+          "ipa": "/ˈænjuəl/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-01-02-rose-parade-saturday/012.mp3"
+    }
+  ]
+}

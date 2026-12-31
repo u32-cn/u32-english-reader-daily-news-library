@@ -5,7 +5,12 @@
       "title": "20270101 World Prepares to Welcome 2027",
       "level": "B1",
       "file": "2027-01-01-01-world-welcomes-2027.json"
+    },
+    {
+      "title": "20270101 Rose Parade Set for Saturday",
+      "level": "B1",
+      "file": "2027-01-01-02-rose-parade-saturday.json"
     }
   ],
-  "articleCount": 1
+  "articleCount": 2
 }
