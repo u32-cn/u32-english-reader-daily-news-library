@@ -1,0 +1,12 @@
+{
+  "name": "2027年",
+  "books": [
+    {
+      "name": "1月",
+      "index": "01/index.json",
+      "articleCount": 1
+    }
+  ],
+  "bookCount": 1,
+  "articleCount": 1
+}
