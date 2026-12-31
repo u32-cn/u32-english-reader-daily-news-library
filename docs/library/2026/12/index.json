@@ -940,7 +940,12 @@
       "title": "20261231 Stocks Slip, Dollar Rises",
       "level": "B1",
       "file": "2026-12-31-03-stocks-slip-dollar-rises.json"
+    },
+    {
+      "title": "20261231 US Sets 15% Copper Tariff",
+      "level": "B1",
+      "file": "2026-12-31-04-us-copper-tariff.json"
     }
   ],
-  "articleCount": 188
+  "articleCount": 189
 }

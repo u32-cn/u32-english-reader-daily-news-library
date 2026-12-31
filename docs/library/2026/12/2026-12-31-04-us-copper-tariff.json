@@ -1,0 +1,165 @@
+{
+  "title": "20261231 US Sets 15% Copper Tariff",
+  "pronunciation": {},
+  "sentences": [
+    {
+      "en": "Copper prices jumped more than 8% on Thursday.",
+      "zh": "周四铜价上涨超过8%。",
+      "words": {
+        "jumped": {
+          "zh": "上涨",
+          "pos": "v.",
+          "ipa": "/dʒʌmpt/"
+        }
+      },
+      "explanation": "来源：The National（The National），2026-12-31\n美国对精炼铜进口征收15%关税，全球铜价大涨，并宣布一年后税率翻倍。",
+      "shot": "shots/2026-12-31-04-us-copper-tariff/001.jpg",
+      "audio": "audio/2026-12-31-04-us-copper-tariff/001.mp3"
+    },
+    {
+      "en": "President Donald Trump imposed a 15% tariff on refined copper imports.",
+      "zh": "美国总统唐纳德·特朗普对精炼铜进口征收15%的关税。",
+      "words": {
+        "imposed": {
+          "zh": "征收",
+          "pos": "v.",
+          "ipa": "/ɪmˈpoʊzd/"
+        }
+      },
+      "explanation": "",
+      "shot": "shots/2026-12-31-04-us-copper-tariff/001.jpg",
+      "audio": "audio/2026-12-31-04-us-copper-tariff/002.mp3"
+    },
+    {
+      "en": "The duty takes effect on January 1 and includes copper alloys.",
+      "zh": "该关税于1月1日生效，并涵盖铜合金。",
+      "words": {
+        "duty": {
+          "zh": "关税",
+          "pos": "n.",
+          "ipa": "/ˈduːti/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-31-04-us-copper-tariff/003.mp3"
+    },
+    {
+      "en": "It will double to 30% a year later.",
+      "zh": "一年后税率将翻倍至30%。",
+      "words": {
+        "double": {
+          "zh": "翻倍",
+          "pos": "v.",
+          "ipa": "/ˈdʌbəl/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-31-04-us-copper-tariff/004.mp3"
+    },
+    {
+      "en": "London copper rose as much as 8.1% to $12,974.50 a tonne.",
+      "zh": "伦敦铜价一度上涨8.1%，至每吨12,974.50美元。",
+      "words": {
+        "tonne": {
+          "zh": "吨",
+          "pos": "n.",
+          "ipa": "/tʌn/"
+        }
+      },
+      "explanation": "",
+      "shot": "shots/2026-12-31-04-us-copper-tariff/001.jpg",
+      "audio": "audio/2026-12-31-04-us-copper-tariff/005.mp3"
+    },
+    {
+      "en": "It later pared its gain to $12,788 a tonne.",
+      "zh": "随后涨幅收窄至每吨12,788美元。",
+      "words": {
+        "pared": {
+          "zh": "削减",
+          "pos": "v.",
+          "ipa": "/pɛrd/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-31-04-us-copper-tariff/006.mp3"
+    },
+    {
+      "en": "In Shanghai, the main copper contract briefly hit its daily limit.",
+      "zh": "在上海，主力铜合约一度触及每日涨停板。",
+      "words": {
+        "limit": {
+          "zh": "涨停板",
+          "pos": "n.",
+          "ipa": "/ˈlɪmɪt/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-31-04-us-copper-tariff/007.mp3"
+    },
+    {
+      "en": "The tariff follows a national security investigation Trump launched in February 2025.",
+      "zh": "此前特朗普于2025年2月启动了一项国家安全调查。",
+      "words": {
+        "investigation": {
+          "zh": "调查",
+          "pos": "n.",
+          "ipa": "/ɪnˌvɛstɪˈɡeɪʃən/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-31-04-us-copper-tariff/008.mp3"
+    },
+    {
+      "en": "The prospect of tariffs had drawn large amounts of copper into the US.",
+      "zh": "关税预期此前吸引了大量铜流入美国。",
+      "words": {
+        "prospect": {
+          "zh": "预期",
+          "pos": "n.",
+          "ipa": "/ˈprɑːspɛkt/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-31-04-us-copper-tariff/009.mp3"
+    },
+    {
+      "en": "That left supplies tight in China, the world's biggest copper consumer.",
+      "zh": "这使全球最大铜消费国中国的供应趋紧。",
+      "words": {
+        "tight": {
+          "zh": "紧张的",
+          "pos": "adj.",
+          "ipa": "/taɪt/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-31-04-us-copper-tariff/010.mp3"
+    },
+    {
+      "en": "Copper hit a record high of $14,694 a tonne in September.",
+      "zh": "铜价曾在9月创下每吨14,694美元的历史新高。",
+      "words": {
+        "record": {
+          "zh": "创纪录的",
+          "pos": "adj.",
+          "ipa": "/ˈrɛkərd/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-31-04-us-copper-tariff/011.mp3"
+    },
+    {
+      "en": "Trump also signed a law barring Chinese-owned carmakers from the US until 2042.",
+      "zh": "特朗普还签署法律，禁止中资车企进入美国市场直至2042年。",
+      "words": {
+        "barring": {
+          "zh": "禁止",
+          "pos": "v.",
+          "ipa": "/ˈbɑːrɪŋ/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2026-12-31-04-us-copper-tariff/012.mp3"
+    }
+  ]
+}
