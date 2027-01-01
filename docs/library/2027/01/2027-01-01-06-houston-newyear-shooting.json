@@ -1,0 +1,131 @@
+{
+  "title": "20270101 Houston Shooting Injures Six at Party",
+  "pronunciation": {},
+  "sentences": [
+    {
+      "en": "Six people were shot during New Year's celebrations in Houston, police said.",
+      "zh": "休斯敦警方表示，新年庆祝活动期间有六人遭枪击。",
+      "words": {},
+      "explanation": "来源：KPRC Click2Houston（Click2Houston），2027-01-01\n休斯敦西北部一处公寓小区在新年庆祝活动中发生枪击，六人受伤，其中一名8岁儿童和一名男子伤势危重。",
+      "shot": "shots/2027-01-01-06-houston-newyear-shooting/001.jpg",
+      "audio": "audio/2027-01-01-06-houston-newyear-shooting/001.mp3"
+    },
+    {
+      "en": "The shooting happened at an apartment complex in northwest Houston.",
+      "zh": "枪击发生在休斯敦西北部的一个公寓小区。",
+      "words": {
+        "complex": {
+          "zh": "小区；建筑群",
+          "pos": "n.",
+          "ipa": "/ˈkɑːmpleks/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-01-06-houston-newyear-shooting/002.mp3"
+    },
+    {
+      "en": "The victims included an 8-year-old child and a 14-year-old girl.",
+      "zh": "伤者中包括一名8岁儿童和一名14岁女孩。",
+      "words": {
+        "victims": {
+          "zh": "受害者",
+          "pos": "n.",
+          "ipa": "/ˈvɪktɪmz/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-01-06-houston-newyear-shooting/003.mp3"
+    },
+    {
+      "en": "Police said the shooting involved fireworks and celebratory gunfire.",
+      "zh": "警方称枪击事件涉及烟花和庆祝性鸣枪。",
+      "words": {
+        "celebratory": {
+          "zh": "庆祝性的",
+          "pos": "adj.",
+          "ipa": "/ˈseləbrətɔːri/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-01-06-houston-newyear-shooting/004.mp3"
+    },
+    {
+      "en": "An 8-year-old child and a 29-year-old man are in critical condition.",
+      "zh": "一名8岁儿童和一名29岁男子伤势危重。",
+      "words": {
+        "critical": {
+          "zh": "危重的",
+          "pos": "adj.",
+          "ipa": "/ˈkrɪtɪkl/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-01-06-houston-newyear-shooting/005.mp3"
+    },
+    {
+      "en": "A 14-year-old girl who was shot in the chest is stable.",
+      "zh": "一名胸部中枪的14岁女孩情况稳定。",
+      "words": {
+        "stable": {
+          "zh": "稳定的",
+          "pos": "adj.",
+          "ipa": "/ˈsteɪbl/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-01-06-houston-newyear-shooting/006.mp3"
+    },
+    {
+      "en": "All six victims were taken to area hospitals.",
+      "zh": "六名伤者均被送往当地医院。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2027-01-01-06-houston-newyear-shooting/007.mp3"
+    },
+    {
+      "en": "Police believe one suspect is responsible for the six injuries.",
+      "zh": "警方认为一名嫌疑人应对这六人的受伤负责。",
+      "words": {
+        "suspect": {
+          "zh": "嫌疑人",
+          "pos": "n.",
+          "ipa": "/ˈsʌspekt/"
+        },
+        "injuries": {
+          "zh": "伤",
+          "pos": "n.",
+          "ipa": "/ˈɪndʒəriz/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-01-06-houston-newyear-shooting/008.mp3"
+    },
+    {
+      "en": "They described him as a man in his early to mid-20s.",
+      "zh": "他们描述他为一名二十岁出头的男子。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2027-01-01-06-houston-newyear-shooting/009.mp3"
+    },
+    {
+      "en": "The suspect was still at large, police said.",
+      "zh": "警方表示，嫌疑人仍在逃。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2027-01-01-06-houston-newyear-shooting/010.mp3"
+    },
+    {
+      "en": "Police warned residents that celebratory gunfire is dangerous.",
+      "zh": "警方警告居民，庆祝性鸣枪十分危险。",
+      "words": {
+        "dangerous": {
+          "zh": "危险的",
+          "pos": "adj.",
+          "ipa": "/ˈdeɪndʒərəs/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-01-06-houston-newyear-shooting/011.mp3"
+    }
+  ]
+}

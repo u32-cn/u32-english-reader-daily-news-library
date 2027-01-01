@@ -1,0 +1,153 @@
+{
+  "title": "20270101 California Storm Brings Floods, Snow",
+  "pronunciation": {
+    "altadena": "al-tuh-dee-nuh",
+    "topanga": "tuh-pang-guh"
+  },
+  "sentences": [
+    {
+      "en": "A powerful winter storm hit California on New Year's Day with heavy rain.",
+      "zh": "一场强烈的冬季风暴在元旦当天袭击加利福尼亚州，带来暴雨。",
+      "words": {
+        "powerful": {
+          "zh": "强烈的",
+          "pos": "adj.",
+          "ipa": "/ˈpaʊərfl/"
+        }
+      },
+      "explanation": "来源：美联社（The Independent），2027-01-01\n另一场强力冬季风暴在元旦袭击加州，南部暴雨引发洪水和泥石流，山区则降下大雪。",
+      "shot": "shots/2027-01-01-05-california-storm-floods/001.jpg",
+      "audio": "audio/2027-01-01-05-california-storm-floods/001.mp3"
+    },
+    {
+      "en": "Floods and mudslides hit southern areas, while heavy snow fell in the mountains.",
+      "zh": "南部地区遭遇洪水和泥石流，山区则降下大雪。",
+      "words": {
+        "mudslides": {
+          "zh": "泥石流",
+          "pos": "n.",
+          "ipa": "/ˈmʌdslaɪdz/"
+        }
+      },
+      "explanation": "",
+      "shot": "shots/2027-01-01-05-california-storm-floods/001.jpg",
+      "audio": "audio/2027-01-01-05-california-storm-floods/002.mp3"
+    },
+    {
+      "en": "The storm followed three days of thunderstorms in the state.",
+      "zh": "这场风暴到来之前，该州刚经历了三天的雷暴天气。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2027-01-01-05-california-storm-floods/003.mp3"
+    },
+    {
+      "en": "Forecasters said the strongest rain began around midnight.",
+      "zh": "预报员表示，最强的降雨在午夜前后开始。",
+      "words": {
+        "forecasters": {
+          "zh": "预报员",
+          "pos": "n.",
+          "ipa": "/ˈfɔːrkæstərz/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-01-05-california-storm-floods/004.mp3"
+    },
+    {
+      "en": "Los Angeles residents were preparing for up to 10 inches of rain.",
+      "zh": "洛杉矶居民预计降雨量最高可达10英寸。",
+      "words": {
+        "residents": {
+          "zh": "居民",
+          "pos": "n.",
+          "ipa": "/ˈrezɪdənts/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-01-05-california-storm-floods/005.mp3"
+    },
+    {
+      "en": "Higher areas could get as much as 16 inches of rain.",
+      "zh": "地势较高地区的降雨量可能多达16英寸。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2027-01-01-05-california-storm-floods/006.mp3"
+    },
+    {
+      "en": "The weather service confirmed a tornado touched down Thursday in Altadena.",
+      "zh": "气象部门证实，一场龙卷风周四在阿尔塔迪纳着陆。",
+      "words": {
+        "confirmed": {
+          "zh": "证实",
+          "pos": "v.",
+          "ipa": "/kənˈfɜːrmd/"
+        },
+        "tornado": {
+          "zh": "龙卷风",
+          "pos": "n.",
+          "ipa": "/tɔːrˈneɪdoʊ/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-01-05-california-storm-floods/007.mp3"
+    },
+    {
+      "en": "In Topanga Canyon, crews rescued several families trapped by a landslide and floodwaters.",
+      "zh": "在托潘加峡谷，救援人员救出了几户被山体滑坡和洪水困住的家庭。",
+      "words": {
+        "rescued": {
+          "zh": "救出",
+          "pos": "v.",
+          "ipa": "/ˈreskjuːd/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-01-05-california-storm-floods/008.mp3"
+    },
+    {
+      "en": "Mandatory evacuation orders remained for more than 200 vulnerable properties.",
+      "zh": "200多处易受灾房产仍处于强制疏散令之下。",
+      "words": {
+        "evacuation": {
+          "zh": "疏散",
+          "pos": "n.",
+          "ipa": "/ɪˌvækjuˈeɪʃn/"
+        },
+        "vulnerable": {
+          "zh": "易受灾的",
+          "pos": "adj.",
+          "ipa": "/ˈvʌlnərəbl/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-01-05-california-storm-floods/009.mp3"
+    },
+    {
+      "en": "In Ventura County, mud swept down a slope burned in 2024, flooding roads.",
+      "zh": "在文图拉县，泥浆从2024年被火烧过的山坡冲下，淹没了道路。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2027-01-01-05-california-storm-floods/010.mp3"
+    },
+    {
+      "en": "Snowfall closed Interstate 80 over Donner Summit, the transport department said.",
+      "zh": "交通部门表示，降雪导致唐纳山口路段的80号州际公路关闭。",
+      "words": {
+        "snowfall": {
+          "zh": "降雪",
+          "pos": "n.",
+          "ipa": "/ˈsnoʊfɔːl/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-01-05-california-storm-floods/011.mp3"
+    },
+    {
+      "en": "Some areas could see 6 to 12 feet of snow by the end of the week.",
+      "zh": "到本周末，部分地区降雪量可能达到6到12英尺。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2027-01-01-05-california-storm-floods/012.mp3"
+    }
+  ]
+}
