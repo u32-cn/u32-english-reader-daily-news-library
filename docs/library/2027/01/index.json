@@ -40,7 +40,17 @@
       "title": "20270102 Ukraine Reports Ceasefire Violations",
       "level": "B1",
       "file": "2027-01-02-02-ukraine-ceasefire.json"
+    },
+    {
+      "title": "20270102 Avalanches Kill 72 in Kashmir",
+      "level": "B1",
+      "file": "2027-01-02-03-kashmir-avalanches.json"
+    },
+    {
+      "title": "20270102 Jeffries Calls for AI Pause",
+      "level": "B1",
+      "file": "2027-01-02-04-jeffries-ai-pause.json"
     }
   ],
-  "articleCount": 8
+  "articleCount": 10
 }

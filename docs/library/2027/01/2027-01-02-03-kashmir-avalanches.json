@@ -1,0 +1,144 @@
+{
+  "title": "20270102 Avalanches Kill 72 in Kashmir",
+  "pronunciation": {
+    "gurez": "guh-rez",
+    "bandipora": "bun-dee-poh-ruh",
+    "abdulahan": "ab-doo-lah-hahn"
+  },
+  "sentences": [
+    {
+      "en": "Avalanches in Gurez, in Indian-administered Kashmir, have killed 72 people.",
+      "zh": "印控克什米尔古雷兹地区的雪崩已造成72人死亡。",
+      "words": {
+        "avalanches": {
+          "zh": "雪崩",
+          "pos": "n."
+        }
+      },
+      "explanation": "来源：印度报业托拉斯（Onmanorama），2027-01-01\n印度警方周五说，古雷兹山谷多起雪崩遇难人数升至72人，另有10人失踪。",
+      "audio": "audio/2027-01-02-03-kashmir-avalanches/001.mp3"
+    },
+    {
+      "en": "Police said on Friday that 10 people are still missing.",
+      "zh": "警方周五表示，仍有10人失踪。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2027-01-02-03-kashmir-avalanches/002.mp3"
+    },
+    {
+      "en": "The avalanches hit the Gurez and Tulail valleys in Bandipora district.",
+      "zh": "雪崩袭击了班迪波拉县的古雷兹和杜莱尔山谷。",
+      "words": {
+        "valleys": {
+          "zh": "山谷",
+          "pos": "n."
+        },
+        "district": {
+          "zh": "县；区",
+          "pos": "n."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-02-03-kashmir-avalanches/003.mp3"
+    },
+    {
+      "en": "At least 47 people died in the village of Gund Gul Sheikh.",
+      "zh": "贡德古尔谢赫村至少47人死亡。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2027-01-02-03-kashmir-avalanches/004.mp3"
+    },
+    {
+      "en": "Thirteen people died in the neighbouring village of Abdulahan.",
+      "zh": "邻近的阿卜杜拉汉村有13人死亡。",
+      "words": {
+        "neighbouring": {
+          "zh": "邻近的",
+          "pos": "adj."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-02-03-kashmir-avalanches/005.mp3"
+    },
+    {
+      "en": "A huge avalanche buried Gund Gul Sheikh on December 27.",
+      "zh": "12月27日，一场巨大的雪崩掩埋了贡德古尔谢赫村。",
+      "words": {
+        "buried": {
+          "zh": "掩埋",
+          "pos": "v."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-02-03-kashmir-avalanches/006.mp3"
+    },
+    {
+      "en": "The area received its heaviest snowfall since 1990.",
+      "zh": "该地区遭遇了1990年以来最大的降雪。",
+      "words": {
+        "heaviest": {
+          "zh": "最大的；最重的",
+          "pos": "adj."
+        },
+        "snowfall": {
+          "zh": "降雪",
+          "pos": "n."
+        }
+      },
+      "explanation": "",
+      "shot": "shots/2027-01-02-03-kashmir-avalanches/007.jpg",
+      "audio": "audio/2027-01-02-03-kashmir-avalanches/007.mp3"
+    },
+    {
+      "en": "Rescue work stopped on Friday because of darkness and bad weather.",
+      "zh": "由于天黑和恶劣天气，救援工作周五暂停。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2027-01-02-03-kashmir-avalanches/008.mp3"
+    },
+    {
+      "en": "Omar Abdullah, the region's chief minister, ordered an inquiry into a delay.",
+      "zh": "该地区首席部长奥马尔·阿卜杜拉下令调查一起延误。",
+      "words": {
+        "inquiry": {
+          "zh": "调查",
+          "pos": "n."
+        },
+        "delay": {
+          "zh": "延误",
+          "pos": "n."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-02-03-kashmir-avalanches/009.mp3"
+    },
+    {
+      "en": "He said a forestry official rejected a plan to protect the village.",
+      "zh": "他说，一名林业官员否决了保护该村的计划。",
+      "words": {
+        "forestry": {
+          "zh": "林业",
+          "pos": "n."
+        },
+        "rejected": {
+          "zh": "否决；拒绝",
+          "pos": "v."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-02-03-kashmir-avalanches/010.mp3"
+    },
+    {
+      "en": "The inquiry will be completed within seven days.",
+      "zh": "调查将在七天内完成。",
+      "words": {
+        "completed": {
+          "zh": "完成",
+          "pos": "v."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-02-03-kashmir-avalanches/011.mp3"
+    }
+  ]
+}

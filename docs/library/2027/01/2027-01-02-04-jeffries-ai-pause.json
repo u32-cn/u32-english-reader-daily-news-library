@@ -1,0 +1,141 @@
+{
+  "title": "20270102 Jeffries Calls for AI Pause",
+  "pronunciation": {
+    "jeffries": "jef-reez"
+  },
+  "sentences": [
+    {
+      "en": "Hakeem Jeffries called for a pause on developing advanced AI, or artificial intelligence.",
+      "zh": "哈基姆·杰弗里斯呼吁暂停开发先进的人工智能（AI）模型。",
+      "words": {
+        "pause": {
+          "zh": "暂停",
+          "pos": "n."
+        },
+        "advanced": {
+          "zh": "先进的",
+          "pos": "adj."
+        }
+      },
+      "explanation": "来源：路透社（Yahoo News Malaysia），2027-01-01\n美国候任众议院议长杰弗里斯在接受《金融时报》采访时说，先进模型的安全得到保障前应暂停开发。",
+      "audio": "audio/2027-01-02-04-jeffries-ai-pause/001.mp3"
+    },
+    {
+      "en": "Jeffries is set to become speaker of the US House of Representatives.",
+      "zh": "杰弗里斯即将就任美国众议院议长。",
+      "words": {
+        "representatives": {
+          "zh": "代表（众议院）",
+          "pos": "n."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-02-04-jeffries-ai-pause/002.mp3"
+    },
+    {
+      "en": "He made the call in an interview with the Financial Times.",
+      "zh": "他在接受《金融时报》采访时提出了这一呼吁。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2027-01-02-04-jeffries-ai-pause/003.mp3"
+    },
+    {
+      "en": "The newspaper published the interview on Friday, January 1.",
+      "zh": "该报于1月1日星期五刊登了这篇采访。",
+      "words": {
+        "published": {
+          "zh": "刊登；发表",
+          "pos": "v."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-02-04-jeffries-ai-pause/004.mp3"
+    },
+    {
+      "en": "He said he was closely following concerns about an \"AI bubble\" in markets.",
+      "zh": "他说他正密切关注市场对“AI泡沫”的担忧。",
+      "words": {
+        "bubble": {
+          "zh": "泡沫",
+          "pos": "n."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-02-04-jeffries-ai-pause/005.mp3"
+    },
+    {
+      "en": "Democrats take control of Congress from Trump's Republican Party on Sunday.",
+      "zh": "民主党将于周日从特朗普的共和党手中接管国会。",
+      "words": {
+        "congress": {
+          "zh": "国会",
+          "pos": "n."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-02-04-jeffries-ai-pause/006.mp3"
+    },
+    {
+      "en": "They won November's midterm elections.",
+      "zh": "他们赢得了11月的中期选举。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2027-01-02-04-jeffries-ai-pause/007.mp3"
+    },
+    {
+      "en": "Last month, Jeffries backed mandatory safety testing for advanced AI models.",
+      "zh": "上个月，杰弗里斯支持对先进AI模型进行强制性安全测试。",
+      "words": {
+        "backed": {
+          "zh": "支持",
+          "pos": "v."
+        },
+        "mandatory": {
+          "zh": "强制性的",
+          "pos": "adj."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-02-04-jeffries-ai-pause/008.mp3"
+    },
+    {
+      "en": "His party has put AI regulation at the centre of its agenda.",
+      "zh": "他的政党已将AI监管置于议程的核心。",
+      "words": {
+        "regulation": {
+          "zh": "监管",
+          "pos": "n."
+        },
+        "agenda": {
+          "zh": "议程",
+          "pos": "n."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-02-04-jeffries-ai-pause/009.mp3"
+    },
+    {
+      "en": "Tech leaders are due to testify before a House committee next month.",
+      "zh": "科技界领袖定于下个月在众议院一个委员会作证。",
+      "words": {
+        "testify": {
+          "zh": "作证",
+          "pos": "v."
+        },
+        "committee": {
+          "zh": "委员会",
+          "pos": "n."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-02-04-jeffries-ai-pause/010.mp3"
+    },
+    {
+      "en": "They include Sam Altman, Elon Musk and Mark Zuckerberg.",
+      "zh": "他们包括萨姆·奥尔特曼、埃隆·马斯克和马克·扎克伯格。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2027-01-02-04-jeffries-ai-pause/011.mp3"
+    }
+  ]
+}
