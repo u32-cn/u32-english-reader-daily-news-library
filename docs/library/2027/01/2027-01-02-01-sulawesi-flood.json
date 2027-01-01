@@ -1,0 +1,149 @@
+{
+  "title": "20270102 Four Dead in Sulawesi Floods",
+  "pronunciation": {
+    "parigi": "pah-ree-gee",
+    "moutong": "moh-tohng",
+    "bobalo": "boh-bah-loh",
+    "pebounang": "peh-boo-nahng"
+  },
+  "sentences": [
+    {
+      "en": "Floods in Central Sulawesi killed at least four people, leaving 13 missing.",
+      "zh": "印尼中苏拉威西省的洪水造成至少4人死亡、13人失踪。",
+      "words": {},
+      "explanation": "来源：Bernama（Bernama），2027-01-01\n印尼中苏拉威西省帕里吉莫乌通县周四发生洪水，至少4人死亡、13人失踪，搜救人员周五继续搜寻失踪者。",
+      "audio": "audio/2027-01-02-01-sulawesi-flood/001.mp3"
+    },
+    {
+      "en": "Rescuers are still searching for the 13 missing people.",
+      "zh": "救援人员仍在搜寻这13名失踪者。",
+      "words": {
+        "rescuers": {
+          "zh": "救援人员",
+          "pos": "n."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-02-01-sulawesi-flood/002.mp3"
+    },
+    {
+      "en": "The floods hit two villages in Parigi Moutong regency on Thursday.",
+      "zh": "洪水周四袭击了帕里吉莫乌通县的两个村庄。",
+      "words": {
+        "regency": {
+          "zh": "县",
+          "pos": "n."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-02-01-sulawesi-flood/003.mp3"
+    },
+    {
+      "en": "Heavy rain caused a river to overflow and flooded several houses.",
+      "zh": "暴雨导致河水泛滥，淹没了数座房屋。",
+      "words": {
+        "overflow": {
+          "zh": "泛滥；溢出",
+          "pos": "v."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-02-01-sulawesi-flood/004.mp3"
+    },
+    {
+      "en": "The flood also cut off access by damaging a bridge.",
+      "zh": "洪水还损坏了一座桥梁，切断了通路。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2027-01-02-01-sulawesi-flood/005.mp3"
+    },
+    {
+      "en": "About 300 personnel have been deployed for the search.",
+      "zh": "已部署约300名人员参与搜寻。",
+      "words": {
+        "personnel": {
+          "zh": "人员",
+          "pos": "n."
+        },
+        "deployed": {
+          "zh": "部署",
+          "pos": "v."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-02-01-sulawesi-flood/006.mp3"
+    },
+    {
+      "en": "Search teams began work at 6:30 a.m. on Friday.",
+      "zh": "搜救队于周五早上6点30分开始工作。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2027-01-02-01-sulawesi-flood/007.mp3"
+    },
+    {
+      "en": "They divided into five teams to cover a one-kilometre area.",
+      "zh": "他们分成五组，覆盖约一公里的范围。",
+      "words": {
+        "divided": {
+          "zh": "分成",
+          "pos": "v."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-02-01-sulawesi-flood/008.mp3"
+    },
+    {
+      "en": "Rescuers recovered the first body at 4:40 p.m. on Thursday.",
+      "zh": "救援人员周四下午4点40分找到第一具遗体。",
+      "words": {
+        "recovered": {
+          "zh": "找回；找到",
+          "pos": "v."
+        }
+      },
+      "explanation": "",
+      "shot": "shots/2027-01-02-01-sulawesi-flood/009.jpg",
+      "audio": "audio/2027-01-02-01-sulawesi-flood/009.mp3"
+    },
+    {
+      "en": "They found three more bodies on Friday afternoon.",
+      "zh": "周五下午他们又找到了三具遗体。",
+      "words": {},
+      "explanation": "",
+      "shot": "shots/2027-01-02-01-sulawesi-flood/009.jpg",
+      "audio": "audio/2027-01-02-01-sulawesi-flood/010.mp3"
+    },
+    {
+      "en": "At least 76 people from 20 households in Bobalo were affected.",
+      "zh": "博巴洛村至少20户共76人受到影响。",
+      "words": {
+        "households": {
+          "zh": "家庭；户",
+          "pos": "n."
+        },
+        "affected": {
+          "zh": "受影响",
+          "pos": "adj."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-02-01-sulawesi-flood/011.mp3"
+    },
+    {
+      "en": "Floodwaters have receded, and emergency food is being prepared.",
+      "zh": "洪水已经退去，应急食品正在准备中。",
+      "words": {
+        "receded": {
+          "zh": "退去",
+          "pos": "v."
+        },
+        "emergency": {
+          "zh": "紧急的",
+          "pos": "adj."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-02-01-sulawesi-flood/012.mp3"
+    }
+  ]
+}

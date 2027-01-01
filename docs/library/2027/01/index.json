@@ -30,7 +30,17 @@
       "title": "20270101 Houston Shooting Injures Six at Party",
       "level": "B1",
       "file": "2027-01-01-06-houston-newyear-shooting.json"
+    },
+    {
+      "title": "20270102 Four Dead in Sulawesi Floods",
+      "level": "B1",
+      "file": "2027-01-02-01-sulawesi-flood.json"
+    },
+    {
+      "title": "20270102 Ukraine Reports Ceasefire Violations",
+      "level": "B1",
+      "file": "2027-01-02-02-ukraine-ceasefire.json"
     }
   ],
-  "articleCount": 6
+  "articleCount": 8
 }

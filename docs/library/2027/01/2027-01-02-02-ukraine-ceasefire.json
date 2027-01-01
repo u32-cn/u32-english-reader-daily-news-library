@@ -1,0 +1,135 @@
+{
+  "title": "20270102 Ukraine Reports Ceasefire Violations",
+  "pronunciation": {
+    "orthodox": "awr-thuh-doks"
+  },
+  "sentences": [
+    {
+      "en": "Russian attacks killed six people and wounded 15 during a New Year ceasefire.",
+      "zh": "在元旦停火期间，俄罗斯的袭击造成6人死亡、15人受伤。",
+      "words": {
+        "wounded": {
+          "zh": "使受伤",
+          "pos": "v."
+        }
+      },
+      "explanation": "来源：美联社（CBS News），2027-01-01\n乌克兰总参谋部周五称，美国斡旋的新年停火开始后，俄军袭击造成6人死亡、15人受伤，双方互相指责对方违反停火。",
+      "audio": "audio/2027-01-02-02-ukraine-ceasefire/001.mp3"
+    },
+    {
+      "en": "Ukraine's military said the attacks violated a U.S.-brokered truce.",
+      "zh": "乌克兰军方称这些袭击违反了美国斡旋的停火。",
+      "words": {
+        "violated": {
+          "zh": "违反",
+          "pos": "v."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-02-02-ukraine-ceasefire/002.mp3"
+    },
+    {
+      "en": "The truce began on Thursday and ends at midnight on Jan. 2.",
+      "zh": "停火从周四开始，将于1月2日午夜结束。",
+      "words": {
+        "truce": {
+          "zh": "停火",
+          "pos": "n."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-02-02-ukraine-ceasefire/003.mp3"
+    },
+    {
+      "en": "Both sides accused each other of breaking the ceasefire.",
+      "zh": "双方互相指责对方破坏停火。",
+      "words": {
+        "accused": {
+          "zh": "指责",
+          "pos": "v."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-02-02-ukraine-ceasefire/004.mp3"
+    },
+    {
+      "en": "Ukraine's General Staff said Russia broke the truce more than 5,700 times.",
+      "zh": "乌克兰总参谋部称俄罗斯违反停火超过5700次。",
+      "words": {
+        "staff": {
+          "zh": "参谋部；全体人员",
+          "pos": "n."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-02-02-ukraine-ceasefire/005.mp3"
+    },
+    {
+      "en": "Most of these attacks were drone attacks along the front line.",
+      "zh": "这些袭击大多是沿前线的无人机袭击。",
+      "words": {
+        "drone": {
+          "zh": "无人机",
+          "pos": "n."
+        }
+      },
+      "explanation": "",
+      "shot": "shots/2027-01-02-02-ukraine-ceasefire/006.jpg",
+      "audio": "audio/2027-01-02-02-ukraine-ceasefire/006.mp3"
+    },
+    {
+      "en": "Russia's Defense Ministry said Ukrainian troops breached the truce more than 4,000 times.",
+      "zh": "俄罗斯国防部称乌军违反停火超过4000次。",
+      "words": {
+        "breached": {
+          "zh": "违反；突破",
+          "pos": "v."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-02-02-ukraine-ceasefire/007.mp3"
+    },
+    {
+      "en": "An earlier Christmas truce also ended with both sides trading accusations.",
+      "zh": "早先的圣诞停火也在双方互相指责中结束。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2027-01-02-02-ukraine-ceasefire/008.mp3"
+    },
+    {
+      "en": "A third truce is scheduled from Jan. 6 to Jan. 8 for Orthodox Christmas.",
+      "zh": "第三次停火定于1月6日至8日，以迎接东正教圣诞节。",
+      "words": {
+        "scheduled": {
+          "zh": "安排；定于",
+          "pos": "v."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-02-02-ukraine-ceasefire/009.mp3"
+    },
+    {
+      "en": "The war will enter its sixth year in February.",
+      "zh": "这场战争将在2月进入第六个年头。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2027-01-02-02-ukraine-ceasefire/010.mp3"
+    },
+    {
+      "en": "There is still no sign the fighting is coming to an end.",
+      "zh": "目前仍没有迹象表明战斗即将结束。",
+      "words": {
+        "sign": {
+          "zh": "迹象",
+          "pos": "n."
+        },
+        "fighting": {
+          "zh": "战斗",
+          "pos": "n."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-02-02-ukraine-ceasefire/011.mp3"
+    }
+  ]
+}
