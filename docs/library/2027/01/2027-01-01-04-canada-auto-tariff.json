@@ -1,0 +1,152 @@
+{
+  "title": "20270101 US Raises Canadian Car Tariff",
+  "pronunciation": {
+    "usmca": "you-ess-em-see-ay"
+  },
+  "sentences": [
+    {
+      "en": "President Trump signed a proclamation Thursday raising tariffs on Canadian cars.",
+      "zh": "特朗普总统周四签署公告，提高对加拿大汽车的关税。",
+      "words": {
+        "proclamation": {
+          "zh": "公告",
+          "pos": "n.",
+          "ipa": "/ˌprɑːkləˈmeɪʃn/"
+        },
+        "tariffs": {
+          "zh": "关税",
+          "pos": "n.",
+          "ipa": "/ˈtærɪfs/"
+        }
+      },
+      "explanation": "来源：CBT News（CBT News），2026-12-31\n特朗普周四签署公告，将加拿大乘用车及核心汽车零部件附加关税从25%上调至35%，低于此前威胁的50%。",
+      "shot": "shots/2027-01-01-04-canada-auto-tariff/001.jpg",
+      "audio": "audio/2027-01-01-04-canada-auto-tariff/001.mp3"
+    },
+    {
+      "en": "The tariff on Canadian passenger vehicles will rise from 25% to 35%.",
+      "zh": "加拿大乘用车的关税将从25%提高到35%。",
+      "words": {
+        "passenger": {
+          "zh": "载人的；客运的",
+          "pos": "adj.",
+          "ipa": "/ˈpæsɪndʒər/"
+        }
+      },
+      "explanation": "",
+      "shot": "shots/2027-01-01-04-canada-auto-tariff/001.jpg",
+      "audio": "audio/2027-01-01-04-canada-auto-tariff/002.mp3"
+    },
+    {
+      "en": "The new rate is below the 50% that Trump had threatened.",
+      "zh": "新税率低于特朗普此前威胁的50%。",
+      "words": {
+        "threatened": {
+          "zh": "威胁",
+          "pos": "v.",
+          "ipa": "/ˈθretnd/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-01-04-canada-auto-tariff/003.mp3"
+    },
+    {
+      "en": "Pickups are not included in the increase.",
+      "zh": "皮卡不在这次加税范围内。",
+      "words": {
+        "pickups": {
+          "zh": "皮卡",
+          "pos": "n.",
+          "ipa": "/ˈpɪkʌps/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-01-04-canada-auto-tariff/004.mp3"
+    },
+    {
+      "en": "The higher tariff also covers core parts, including engines and transmissions.",
+      "zh": "更高的关税也涵盖核心零部件，包括发动机和变速箱。",
+      "words": {
+        "transmissions": {
+          "zh": "变速箱",
+          "pos": "n.",
+          "ipa": "/trænzˈmɪʃnz/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-01-04-canada-auto-tariff/005.mp3"
+    },
+    {
+      "en": "The new rate has no start date yet.",
+      "zh": "新税率目前还没有生效日期。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2027-01-01-04-canada-auto-tariff/006.mp3"
+    },
+    {
+      "en": "It starts no more than one week after the Commerce Department publishes a notice.",
+      "zh": "它将在商务部发布通知后不超过一周内开始生效。",
+      "words": {
+        "commerce": {
+          "zh": "商业",
+          "pos": "n.",
+          "ipa": "/ˈkɑːmɜːrs/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-01-04-canada-auto-tariff/007.mp3"
+    },
+    {
+      "en": "Cars that have already cleared customs will not pay the higher rate.",
+      "zh": "已经清关的汽车将不用缴纳更高的税率。",
+      "words": {
+        "customs": {
+          "zh": "海关",
+          "pos": "n.",
+          "ipa": "/ˈkʌstəmz/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-01-04-canada-auto-tariff/008.mp3"
+    },
+    {
+      "en": "Under the USMCA trade pact, qualifying cars pay only on non-U.S. content.",
+      "zh": "根据《美墨加协定》，符合条件的汽车仅按其非美国成分缴纳关税。",
+      "words": {
+        "qualifying": {
+          "zh": "符合条件的",
+          "pos": "adj.",
+          "ipa": "/ˈkwɑːlɪfaɪɪŋ/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-01-04-canada-auto-tariff/009.mp3"
+    },
+    {
+      "en": "Popular models built in Canada include the Honda CR-V and Toyota RAV4.",
+      "zh": "在加拿大生产的常见车型包括本田CR-V和丰田RAV4。",
+      "words": {
+        "models": {
+          "zh": "车型",
+          "pos": "n.",
+          "ipa": "/ˈmɑːdlz/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-01-04-canada-auto-tariff/010.mp3"
+    },
+    {
+      "en": "The tariff applies to vehicles that enter the country on or after that date.",
+      "zh": "该关税适用于在生效日当天或之后进入美国的车辆。",
+      "words": {
+        "applies": {
+          "zh": "适用",
+          "pos": "v.",
+          "ipa": "/əˈplaɪz/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-01-04-canada-auto-tariff/011.mp3"
+    }
+  ]
+}

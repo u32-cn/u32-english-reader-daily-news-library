@@ -1,0 +1,165 @@
+{
+  "title": "20270101 Zeldin Named Acting UN Ambassador",
+  "pronunciation": {
+    "zeldin": "zel-din",
+    "waltz": "wawlts"
+  },
+  "sentences": [
+    {
+      "en": "President Trump said Thursday that Lee Zeldin will be acting UN ambassador.",
+      "zh": "特朗普总统周四表示，李·泽尔丁将担任美国常驻联合国代理代表。",
+      "words": {
+        "ambassador": {
+          "zh": "大使",
+          "pos": "n.",
+          "ipa": "/æmˈbæsədər/"
+        }
+      },
+      "explanation": "来源：美联社（CBS News），2026-12-31\n特朗普周四在社交媒体宣布，任命环境保护局局长泽尔丁兼任美国常驻联合国代理代表，即刻生效。",
+      "shot": "shots/2027-01-01-03-zeldin-acting-un-ambassador/001.jpg",
+      "audio": "audio/2027-01-01-03-zeldin-acting-un-ambassador/001.mp3"
+    },
+    {
+      "en": "Zeldin is also the head of the Environmental Protection Agency.",
+      "zh": "泽尔丁同时也是美国环境保护局局长。",
+      "words": {
+        "environmental": {
+          "zh": "环境的",
+          "pos": "adj.",
+          "ipa": "/ɪnˌvaɪrənˈmentl/"
+        }
+      },
+      "explanation": "",
+      "shot": "shots/2027-01-01-03-zeldin-acting-un-ambassador/001.jpg",
+      "audio": "audio/2027-01-01-03-zeldin-acting-un-ambassador/002.mp3"
+    },
+    {
+      "en": "He will keep both jobs, Trump said.",
+      "zh": "特朗普表示，他将同时保留这两个职位。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2027-01-01-03-zeldin-acting-un-ambassador/003.mp3"
+    },
+    {
+      "en": "Zeldin replaces Mike Waltz, who becomes White House press secretary.",
+      "zh": "泽尔丁接替迈克·华尔兹，后者将出任白宫新闻秘书。",
+      "words": {
+        "replaces": {
+          "zh": "接替",
+          "pos": "v.",
+          "ipa": "/rɪˈpleɪsɪz/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-01-03-zeldin-acting-un-ambassador/004.mp3"
+    },
+    {
+      "en": "Waltz starts that job on Friday.",
+      "zh": "华尔兹将于周五开始担任这一职务。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2027-01-01-03-zeldin-acting-un-ambassador/005.mp3"
+    },
+    {
+      "en": "Trump announced the change on social media, effective immediately.",
+      "zh": "特朗普在社交媒体上宣布了这一人事变动，即刻生效。",
+      "words": {
+        "announced": {
+          "zh": "宣布",
+          "pos": "v.",
+          "ipa": "/əˈnaʊnst/"
+        },
+        "immediately": {
+          "zh": "立即",
+          "pos": "adv.",
+          "ipa": "/ɪˈmiːdiətli/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-01-03-zeldin-acting-un-ambassador/006.mp3"
+    },
+    {
+      "en": "Zeldin said he will defend American sovereignty at the United Nations.",
+      "zh": "泽尔丁表示，他将在联合国捍卫美国主权。",
+      "words": {
+        "sovereignty": {
+          "zh": "主权",
+          "pos": "n.",
+          "ipa": "/ˈsɑːvrənti/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-01-03-zeldin-acting-un-ambassador/007.mp3"
+    },
+    {
+      "en": "He also promised to hold the UN accountable for U.S. taxpayer money.",
+      "zh": "他还承诺就美国纳税人的钱向联合国问责。",
+      "words": {
+        "accountable": {
+          "zh": "负有责任的",
+          "pos": "adj.",
+          "ipa": "/əˈkaʊntəbl/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-01-03-zeldin-acting-un-ambassador/008.mp3"
+    },
+    {
+      "en": "Zeldin is a former New York congressman and an Army veteran.",
+      "zh": "泽尔丁曾任纽约州联邦众议员，也是一名陆军退伍军人。",
+      "words": {
+        "veteran": {
+          "zh": "退伍军人",
+          "pos": "n.",
+          "ipa": "/ˈvetərən/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-01-03-zeldin-acting-un-ambassador/009.mp3"
+    },
+    {
+      "en": "The law limits an acting ambassador to 210 days.",
+      "zh": "法律规定，代理代表的任期最长为210天。",
+      "words": {
+        "limits": {
+          "zh": "限制",
+          "pos": "v.",
+          "ipa": "/ˈlɪmɪts/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-01-03-zeldin-acting-un-ambassador/010.mp3"
+    },
+    {
+      "en": "Trump could nominate him formally, but the Senate must confirm him.",
+      "zh": "特朗普可以正式提名他，但须经参议院确认。",
+      "words": {
+        "nominate": {
+          "zh": "提名",
+          "pos": "v.",
+          "ipa": "/ˈnɑːmɪneɪt/"
+        },
+        "confirm": {
+          "zh": "确认",
+          "pos": "v.",
+          "ipa": "/kənˈfɜːrm/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-01-03-zeldin-acting-un-ambassador/011.mp3"
+    },
+    {
+      "en": "Democrats take control of the Senate on January 3.",
+      "zh": "民主党将于1月3日接管参议院。",
+      "words": {
+        "democrats": {
+          "zh": "民主党人",
+          "pos": "n.",
+          "ipa": "/ˈdeməkræts/"
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-01-03-zeldin-acting-un-ambassador/012.mp3"
+    }
+  ]
+}

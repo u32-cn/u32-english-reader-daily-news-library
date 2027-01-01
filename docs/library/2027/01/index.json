@@ -10,7 +10,17 @@
       "title": "20270101 Rose Parade Set for Saturday",
       "level": "B1",
       "file": "2027-01-01-02-rose-parade-saturday.json"
+    },
+    {
+      "title": "20270101 Zeldin Named Acting UN Ambassador",
+      "level": "B1",
+      "file": "2027-01-01-03-zeldin-acting-un-ambassador.json"
+    },
+    {
+      "title": "20270101 US Raises Canadian Car Tariff",
+      "level": "B1",
+      "file": "2027-01-01-04-canada-auto-tariff.json"
     }
   ],
-  "articleCount": 2
+  "articleCount": 4
 }
