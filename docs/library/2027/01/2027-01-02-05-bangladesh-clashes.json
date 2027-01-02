@@ -1,0 +1,151 @@
+{
+  "title": "20270102 Six Killed in Bangladesh Clashes",
+  "pronunciation": {
+    "gopalganj": "goh-pal-gunj",
+    "tungipara": "toon-ghee-pah-rah",
+    "awami": "ah-wah-mee",
+    "hasina": "hah-see-nah"
+  },
+  "sentences": [
+    {
+      "en": "At least six people died in clashes in Gopalganj, Bangladesh, on Friday.",
+      "zh": "孟加拉国戈帕尔甘杰周五发生冲突，至少六人死亡。",
+      "words": {
+        "clashes": {
+          "zh": "冲突",
+          "pos": "n."
+        }
+      },
+      "explanation": "来源：bdnews24（bdnews24），2027-01-01\n孟加拉国戈帕尔甘杰县通吉帕拉周五晚发生冲突，联合部队与原总理哈西娜领导的政党人士对峙，至少六人死亡。",
+      "audio": "audio/2027-01-02-05-bangladesh-clashes/001.mp3"
+    },
+    {
+      "en": "The clashes happened in Tungipara, the home area of Sheikh Hasina.",
+      "zh": "冲突发生在谢赫·哈西娜的家乡通吉帕拉。",
+      "words": {
+        "home": {
+          "zh": "家乡；发源地",
+          "pos": "n."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-02-05-bangladesh-clashes/002.mp3"
+    },
+    {
+      "en": "Sheikh Hasina is the former prime minister, living in exile.",
+      "zh": "谢赫·哈西娜是前总理，目前流亡在外。",
+      "words": {
+        "former": {
+          "zh": "前任的",
+          "pos": "adj."
+        },
+        "exile": {
+          "zh": "流亡",
+          "pos": "n."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-02-05-bangladesh-clashes/003.mp3"
+    },
+    {
+      "en": "On Friday evening, joint forces stopped a procession by her Awami League party.",
+      "zh": "周五晚上，联合部队拦下了她的阿瓦米联盟党举行的游行。",
+      "words": {
+        "joint": {
+          "zh": "联合的",
+          "pos": "adj."
+        },
+        "procession": {
+          "zh": "游行队伍",
+          "pos": "n."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-02-05-bangladesh-clashes/004.mp3"
+    },
+    {
+      "en": "Clashes broke out near Patgati Bus Stand and Khalek Bazar.",
+      "zh": "冲突在帕特加蒂汽车站和哈莱克巴扎附近爆发。",
+      "words": {
+        "broke": {
+          "zh": "爆发（break out）",
+          "pos": "v."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-02-05-bangladesh-clashes/005.mp3"
+    },
+    {
+      "en": "Twenty-six people were taken to Gopalganj Medical College Hospital.",
+      "zh": "26人被送往戈帕尔甘杰医学院医院。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2027-01-02-05-bangladesh-clashes/006.mp3"
+    },
+    {
+      "en": "Six of them were dead on arrival, a hospital doctor said.",
+      "zh": "医院的一位医生说，其中六人到院时已经死亡。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2027-01-02-05-bangladesh-clashes/007.mp3"
+    },
+    {
+      "en": "The other 20 people are being treated.",
+      "zh": "其余20人正在接受治疗。",
+      "words": {
+        "treated": {
+          "zh": "治疗",
+          "pos": "v."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-02-05-bangladesh-clashes/008.mp3"
+    },
+    {
+      "en": "The doctor said all the dead had gunshot wounds.",
+      "zh": "该医生说，所有死者都有枪伤。",
+      "words": {
+        "gunshot": {
+          "zh": "枪击的",
+          "pos": "n."
+        },
+        "wounds": {
+          "zh": "伤口",
+          "pos": "n."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-02-05-bangladesh-clashes/009.mp3"
+    },
+    {
+      "en": "Officials banned gatherings of five or more people across the district.",
+      "zh": "官员禁止在该县举行五人及以上的集会。",
+      "words": {
+        "gatherings": {
+          "zh": "集会",
+          "pos": "n."
+        },
+        "district": {
+          "zh": "县；区",
+          "pos": "n."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-02-05-bangladesh-clashes/010.mp3"
+    },
+    {
+      "en": "The district has seen repeated clashes since November.",
+      "zh": "自11月以来，该县已多次发生冲突。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2027-01-02-05-bangladesh-clashes/011.mp3"
+    },
+    {
+      "en": "Hasina has said she plans to return to Bangladesh from India.",
+      "zh": "哈西娜曾表示计划从印度返回孟加拉国。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2027-01-02-05-bangladesh-clashes/012.mp3"
+    }
+  ]
+}

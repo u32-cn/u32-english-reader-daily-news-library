@@ -50,7 +50,12 @@
       "title": "20270102 Jeffries Calls for AI Pause",
       "level": "B1",
       "file": "2027-01-02-04-jeffries-ai-pause.json"
+    },
+    {
+      "title": "20270102 Six Killed in Bangladesh Clashes",
+      "level": "B1",
+      "file": "2027-01-02-05-bangladesh-clashes.json"
     }
   ],
-  "articleCount": 10
+  "articleCount": 11
 }
