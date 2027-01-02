@@ -1,0 +1,154 @@
+{
+  "title": "20270102 Storm Eric Cuts French Power",
+  "pronunciation": {
+    "enedis": "en-nay-dees",
+    "bourgogne": "boor-gon-yuh",
+    "gironde": "zhee-rond",
+    "meteo": "may-tay-oh",
+    "garonne": "gah-ron"
+  },
+  "sentences": [
+    {
+      "en": "About 350,000 households in France were still without electricity on Saturday.",
+      "zh": "周六，法国仍有约35万户家庭没有电。",
+      "words": {
+        "households": {
+          "zh": "家庭；住户",
+          "pos": "n."
+        },
+        "electricity": {
+          "zh": "电；电力",
+          "pos": "n."
+        }
+      },
+      "explanation": "来源：法新社（France 24），2027-01-02\n风暴“埃里克”1月1日袭击法国，造成大范围停电，多地发布洪水、积雪预警。",
+      "audio": "audio/2027-01-02-06-storm-eric-france/001.mp3"
+    },
+    {
+      "en": "Storm Eric had left 550,000 homes without power on Friday evening.",
+      "zh": "周五傍晚，风暴“埃里克”一度让55万户家庭断电。",
+      "words": {
+        "power": {
+          "zh": "电力",
+          "pos": "n."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-02-06-storm-eric-france/002.mp3"
+    },
+    {
+      "en": "On Friday, Storm Eric swept across France from west to east.",
+      "zh": "周五，风暴“埃里克”自西向东横扫法国。",
+      "words": {
+        "swept": {
+          "zh": "横扫（sweep）",
+          "pos": "v."
+        }
+      },
+      "explanation": "",
+      "shot": "shots/2027-01-02-06-storm-eric-france/003.jpg",
+      "audio": "audio/2027-01-02-06-storm-eric-france/003.mp3"
+    },
+    {
+      "en": "Grid operator Enedis said Bourgogne-Franche-Comté was the worst-affected region.",
+      "zh": "电网运营商Enedis表示，勃艮第-弗朗什-孔泰是受影响最严重的地区。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2027-01-02-06-storm-eric-france/004.mp3"
+    },
+    {
+      "en": "Some power was restored remotely, the company said.",
+      "zh": "该公司表示，部分电力已通过远程操作恢复。",
+      "words": {
+        "restored": {
+          "zh": "恢复（供电）",
+          "pos": "v."
+        },
+        "remotely": {
+          "zh": "远程地",
+          "pos": "adv."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-02-06-storm-eric-france/005.mp3"
+    },
+    {
+      "en": "Météo-France lifted its red alert for Landes and Gironde on Saturday morning.",
+      "zh": "法国气象局周六上午解除了朗德省和吉伦特省的红色预警。",
+      "words": {
+        "lifted": {
+          "zh": "解除",
+          "pos": "v."
+        },
+        "alert": {
+          "zh": "预警",
+          "pos": "n."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-02-06-storm-eric-france/006.mp3"
+    },
+    {
+      "en": "It kept 13 departments on orange alert for rain, snow and avalanches.",
+      "zh": "另有13个省因暴雨、降雪和雪崩维持橙色预警。",
+      "words": {
+        "avalanches": {
+          "zh": "雪崩",
+          "pos": "n."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-02-06-storm-eric-france/007.mp3"
+    },
+    {
+      "en": "Heavy rain made rivers burst their banks in Gironde overnight.",
+      "zh": "暴雨导致吉伦特省的河流夜间漫堤。",
+      "words": {
+        "burst": {
+          "zh": "冲破；决口",
+          "pos": "v."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-02-06-storm-eric-france/008.mp3"
+    },
+    {
+      "en": "Several towns along the Garonne River opened emergency shelters.",
+      "zh": "加龙河沿岸的几个城镇开放了紧急避难所。",
+      "words": {
+        "emergency": {
+          "zh": "紧急情况",
+          "pos": "n."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-02-06-storm-eric-france/009.mp3"
+    },
+    {
+      "en": "Between 500 and 700 trees fell onto railway tracks on Friday.",
+      "zh": "周五，有500至700棵树倒在线路上。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2027-01-02-06-storm-eric-france/010.mp3"
+    },
+    {
+      "en": "Five people were injured, two seriously, in Manche and Gironde.",
+      "zh": "芒什省和吉伦特省有5人受伤，其中2人伤势严重。",
+      "words": {
+        "injured": {
+          "zh": "受伤",
+          "pos": "adj."
+        }
+      },
+      "explanation": "",
+      "audio": "audio/2027-01-02-06-storm-eric-france/011.mp3"
+    },
+    {
+      "en": "The storm moved towards Germany overnight, Météo-France said.",
+      "zh": "法国气象局说，风暴夜间移向德国。",
+      "words": {},
+      "explanation": "",
+      "audio": "audio/2027-01-02-06-storm-eric-france/012.mp3"
+    }
+  ]
+}

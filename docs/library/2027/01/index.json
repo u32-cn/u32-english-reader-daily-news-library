@@ -55,7 +55,12 @@
       "title": "20270102 Six Killed in Bangladesh Clashes",
       "level": "B1",
       "file": "2027-01-02-05-bangladesh-clashes.json"
+    },
+    {
+      "title": "20270102 Storm Eric Cuts French Power",
+      "level": "B1",
+      "file": "2027-01-02-06-storm-eric-france.json"
     }
   ],
-  "articleCount": 11
+  "articleCount": 12
 }
